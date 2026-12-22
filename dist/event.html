@@ -1,0 +1,2085 @@
+<!DOCTYPE html>
+<html lang="ru">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<meta
+			name="description"
+			content="Семинар «Управление производством I-DS/PC»: расписание, описание и регистрация."
+		/>
+		<title>Управление производством I-DS/PC — ИндаСофт</title>
+		<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+		<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+		<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+		<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+		<link rel="stylesheet" href="assets/global.css" />
+		<link rel="stylesheet" href="assets/components.css" />
+		<style>
+			/* Компонент: src\components\event\Hero.vue */
+			.hero[data-v-df1ac3a7] {
+				padding-top: 40px;
+				padding-bottom: 80px;
+				overflow: hidden;
+				background: var(--bg);
+			}
+			.hero .art[data-v-df1ac3a7] {
+				position: absolute;
+				top: 0;
+				left: 50%;
+				z-index: 0;
+				width: 875px;
+				max-width: none;
+				height: 987px;
+				pointer-events: none;
+				transform: translate(15%, -12%);
+			}
+			.hero .wrap[data-v-df1ac3a7] {
+				position: relative;
+				z-index: 1;
+			}
+			.crumbs[data-v-df1ac3a7] {
+				font-family: "JetBrains Mono", monospace;
+				font-size: 16px;
+				font-weight: 400;
+				line-height: 150%;
+				letter-spacing: 1px;
+				text-transform: uppercase;
+				color: var(--dark);
+			}
+			.back[data-v-df1ac3a7] {
+				display: inline-flex;
+				align-items: center;
+				gap: 12px;
+				margin-top: 40px;
+				font-family: "JetBrains Mono", monospace;
+				font-size: 16px;
+				font-weight: 700;
+				line-height: 140%;
+				text-transform: uppercase;
+				color: var(--dark);
+			}
+			.back img[data-v-df1ac3a7] {
+				display: block;
+				width: 24px;
+				height: 24px;
+				transition: transform 0.25s;
+			}
+			@media (hover: hover) {
+				.back[data-v-df1ac3a7]:hover {
+					color: var(--green);
+				}
+				.back:hover img[data-v-df1ac3a7] {
+					transform: translateX(-4px);
+				}
+			}
+			.hero .title[data-v-df1ac3a7] {
+				max-width: 800px;
+				margin-top: 24px;
+				font-family: "Jura", sans-serif;
+				font-size: 50px;
+				font-weight: 700;
+				line-height: 110%;
+				text-transform: uppercase;
+				color: var(--green);
+			}
+			.hero .lead[data-v-df1ac3a7] {
+				max-width: 860px;
+				margin-top: 46px;
+				font-family: "Jura", sans-serif;
+				font-size: 30px;
+				font-weight: 700;
+				line-height: 120%;
+				text-transform: uppercase;
+				color: var(--dark);
+			}
+			@media (max-width: 1280px) {
+				.hero .title[data-v-df1ac3a7] {
+					font-size: 42px;
+				}
+				.hero .lead[data-v-df1ac3a7] {
+					font-size: 26px;
+				}
+			}
+			@media (max-width: 960px) {
+				.hero[data-v-df1ac3a7] {
+					padding-top: 24px;
+					padding-bottom: 300px;
+				}
+				.hero .art[data-v-df1ac3a7] {
+					left: 50%;
+					top: 100%;
+					width: 492px;
+					height: 555px;
+					transform: translate(-50%, -65%);
+				}
+				.crumbs[data-v-df1ac3a7] {
+					font-size: 12px;
+					line-height: 150%;
+				}
+				.back[data-v-df1ac3a7] {
+					display: none;
+				}
+				.hero .title[data-v-df1ac3a7] {
+					margin-top: 24px;
+					font-size: 32px;
+					line-height: 115%;
+				}
+				.hero .lead[data-v-df1ac3a7] {
+					margin-top: 16px;
+					font-size: 18px;
+					line-height: 130%;
+				}
+			}
+
+			/* Компонент: src\components\event\Content.vue */
+			.content[data-v-575bcf6a] {
+				padding: 80px 0;
+				background: #ffffff;
+			}
+			.schedule[data-v-575bcf6a] {
+				grid-area: Schedule;
+			}
+			.wrap[data-v-575bcf6a] {
+				display: grid;
+				grid-template-areas: "Schedule Facts" "About Facts" "Files Facts" "Link Facts";
+				grid-template-columns: 1fr 440px;
+				grid-gap: 50px 120px;
+			}
+			.schedule .heading[data-v-575bcf6a] {
+				font-family: "Manrope", sans-serif;
+				font-size: 48px;
+				font-weight: 700;
+				line-height: 115%;
+				letter-spacing: -0.48px;
+				color: var(--green);
+			}
+			.calendar[data-v-575bcf6a] {
+				display: grid;
+				gap: 20px;
+				margin-top: 32px;
+			}
+			.year[data-v-575bcf6a] {
+				font-family: "JetBrains Mono", monospace;
+				font-size: 14px;
+				font-weight: 400;
+				line-height: 140%;
+				letter-spacing: 1px;
+				color: var(--muted);
+			}
+			.dates[data-v-575bcf6a] {
+				display: flex;
+				flex-wrap: wrap;
+				gap: 12px;
+				margin-top: 12px;
+			}
+			.date[data-v-575bcf6a] {
+				display: inline-flex;
+				align-items: center;
+				height: 44px;
+				padding: 0 16px;
+				border-radius: 8px;
+				background: #e5f9ef;
+				font-family: "JetBrains Mono", monospace;
+				font-size: 20px;
+				font-weight: 400;
+				line-height: 140%;
+				letter-spacing: 1px;
+				color: var(--dark);
+				white-space: nowrap;
+				transition:
+					background 0.2s,
+					transform 0.2s;
+				text-transform: uppercase;
+			}
+			@media (hover: hover) {
+				.date[data-v-575bcf6a]:hover {
+					background: #c9f2df;
+					transform: translateY(-2px);
+				}
+			}
+			.date.current[data-v-575bcf6a] {
+				background: #ccf3df;
+			}
+			.date.soon[data-v-575bcf6a] {
+				text-transform: uppercase;
+			}
+			.button[data-v-575bcf6a] {
+				display: inline-flex;
+				align-items: center;
+				justify-content: center;
+				min-width: 313px;
+				min-height: 64px;
+				margin-top: 40px;
+				padding: 0 34px;
+				border-radius: 12px;
+				background: var(--green);
+				color: #ffffff;
+				font-family: "JetBrains Mono", monospace;
+				font-size: 20px;
+				font-weight: 700;
+				line-height: 140%;
+				letter-spacing: 1px;
+				text-transform: uppercase;
+				transition:
+					background 0.25s,
+					transform 0.25s;
+			}
+			@media (hover: hover) {
+				.button[data-v-575bcf6a]:hover {
+					background: #00b356;
+					transform: translateY(-2px);
+				}
+			}
+			.details[data-v-575bcf6a] {
+				grid-area: Details;
+				display: grid;
+				grid-gap: 32px;
+			}
+			.eyebrow[data-v-575bcf6a] {
+				font-family: "JetBrains Mono", monospace;
+				font-size: 20px;
+				font-weight: 400;
+				line-height: 140%;
+				letter-spacing: 1px;
+				text-transform: uppercase;
+				color: var(--dark);
+			}
+			.eyebrow .brace[data-v-575bcf6a] {
+				color: var(--green);
+			}
+			.paragraphs[data-v-575bcf6a] {
+				display: grid;
+				gap: 16px;
+				margin-top: 32px;
+			}
+			.paragraphs p[data-v-575bcf6a] {
+				font-family: "Manrope", sans-serif;
+				font-size: 18px;
+				font-weight: 500;
+				line-height: 145%;
+				color: var(--dark);
+			}
+			.facts[data-v-575bcf6a] {
+				grid-area: Facts;
+			}
+			.facts .card[data-v-575bcf6a] {
+				position: sticky;
+				top: 80px;
+				display: grid;
+				gap: 24px;
+				padding: 32px;
+				border-radius: 16px;
+				background: var(--card);
+			}
+			.fact .label[data-v-575bcf6a] {
+				font-family: "JetBrains Mono", monospace;
+				font-size: 14px;
+				font-weight: 400;
+				line-height: 140%;
+				letter-spacing: 1px;
+				text-transform: uppercase;
+				color: var(--muted);
+			}
+			.fact .value[data-v-575bcf6a] {
+				margin-top: 8px;
+				font-family: "Manrope", sans-serif;
+				font-size: 20px;
+				font-weight: 400;
+				line-height: 120%;
+				color: var(--dark);
+			}
+			.facts .line[data-v-575bcf6a] {
+				height: 1px;
+				background: var(--green);
+			}
+			.about[data-v-575bcf6a] {
+				grid-area: About;
+			}
+			.files[data-v-575bcf6a] {
+				grid-area: Files;
+			}
+			.files .title[data-v-575bcf6a] {
+				font-family: "Manrope", sans-serif;
+				font-size: 24px;
+				font-weight: 600;
+				line-height: 130%;
+				letter-spacing: -0.5px;
+				color: var(--green);
+			}
+			.file[data-v-575bcf6a] {
+				display: flex;
+				align-items: center;
+				gap: 17px;
+				min-height: 106px;
+				margin-top: 20px;
+				padding: 24px 25px;
+				border: 1px solid var(--border);
+				border-radius: 12px;
+				background: #ffffff;
+			}
+			.file .icon[data-v-575bcf6a] {
+				flex-shrink: 0;
+				width: 32px;
+				height: 32px;
+			}
+			.file .info[data-v-575bcf6a] {
+				display: flex;
+				flex: 1;
+				flex-direction: column;
+				gap: 8px;
+				min-width: 0;
+			}
+			.file .name[data-v-575bcf6a] {
+				font-family: "Manrope", sans-serif;
+				font-size: 20px;
+				font-weight: 500;
+				line-height: 140%;
+				letter-spacing: 0.3px;
+				color: var(--dark);
+			}
+			.file .meta[data-v-575bcf6a] {
+				font-family: "Manrope", sans-serif;
+				font-size: 14px;
+				font-weight: 500;
+				line-height: 140%;
+				letter-spacing: 0.3px;
+				color: var(--muted);
+			}
+			.file .download[data-v-575bcf6a] {
+				display: block;
+				flex-shrink: 0;
+				width: 24px;
+				height: 24px;
+			}
+			.file .download img[data-v-575bcf6a] {
+				display: block;
+				width: 24px;
+				height: 24px;
+				transition: transform 0.25s;
+			}
+			@media (hover: hover) {
+				.file .download:hover img[data-v-575bcf6a] {
+					transform: translateY(3px);
+				}
+			}
+			.bottomlink[data-v-575bcf6a] {
+				grid-area: Link;
+				justify-self: start;
+				display: inline-flex;
+				align-items: center;
+				gap: 12px;
+				margin-top: 18px;
+				font-family: "JetBrains Mono", monospace;
+				font-size: 16px;
+				font-weight: 700;
+				line-height: 140%;
+				text-transform: uppercase;
+				color: var(--dark);
+			}
+			.bottomlink img[data-v-575bcf6a] {
+				display: block;
+				width: 24px;
+				height: 24px;
+				transition: transform 0.25s;
+			}
+			@media (hover: hover) {
+				.bottomlink[data-v-575bcf6a]:hover {
+					color: var(--green);
+				}
+				.bottomlink:hover img[data-v-575bcf6a] {
+					transform: translateX(-4px);
+				}
+			}
+			@media (max-width: 1280px) {
+				.wrap[data-v-575bcf6a] {
+					grid-gap: 40px;
+					grid-template-columns: 1fr 320px;
+				}
+				.schedule .heading[data-v-575bcf6a] {
+					font-size: 40px;
+				}
+			}
+			@media (max-width: 960px) {
+				.wrap[data-v-575bcf6a] {
+					grid-template-columns: 1fr;
+					grid-template-areas: "Schedule" "About" "Facts" "Files" "Link";
+					grid-gap: 24px;
+				}
+				.content[data-v-575bcf6a] {
+					padding: 48px 0;
+				}
+				.schedule .heading[data-v-575bcf6a] {
+					font-size: 28px;
+				}
+				.calendar[data-v-575bcf6a] {
+					gap: 16px;
+					margin-top: 24px;
+				}
+				.dates[data-v-575bcf6a] {
+					gap: 8px;
+					margin-top: 10px;
+				}
+				.date[data-v-575bcf6a] {
+					height: 36px;
+					padding: 0 12px;
+					font-size: 16px;
+				}
+				.button[data-v-575bcf6a] {
+					width: 100%;
+					min-width: 0;
+					min-height: 56px;
+					margin-top: 28px;
+					font-size: 18px;
+				}
+				.details[data-v-575bcf6a] {
+					display: flex;
+					flex-direction: column;
+					gap: 28px;
+					margin-top: 40px;
+				}
+				.eyebrow[data-v-575bcf6a] {
+					font-size: 16px;
+				}
+				.paragraphs[data-v-575bcf6a] {
+					gap: 16px;
+					margin-top: 24px;
+				}
+				.paragraphs p[data-v-575bcf6a] {
+					font-size: 15px;
+					line-height: 145%;
+				}
+				.about[data-v-575bcf6a] {
+					margin-top: 24px;
+				}
+				.facts .card[data-v-575bcf6a] {
+					gap: 16px;
+					padding: 24px;
+				}
+				.fact .value[data-v-575bcf6a] {
+					font-size: 18px;
+				}
+				.files .title[data-v-575bcf6a] {
+					font-size: 20px;
+				}
+				.file[data-v-575bcf6a] {
+					min-height: 100px;
+					margin-top: 16px;
+					padding: 20px 16px;
+					gap: 12px;
+				}
+				.file .name[data-v-575bcf6a] {
+					font-size: 16px;
+				}
+				.bottomlink[data-v-575bcf6a] {
+					margin-top: 24px;
+				}
+			}
+
+			/* Компонент: src\components\event\Further.vue */
+			.further[data-v-b69989f7] {
+				padding: 80px 0;
+				background: var(--card);
+			}
+			.further .heading[data-v-b69989f7] {
+				max-width: 1140px;
+				font-family: "Manrope", sans-serif;
+				font-size: 48px;
+				font-weight: 700;
+				line-height: 115%;
+				letter-spacing: -0.48px;
+				color: var(--green);
+			}
+			.list[data-v-b69989f7] {
+				display: grid;
+				gap: 16px;
+				margin-top: 40px;
+			}
+			.card[data-v-b69989f7] {
+				display: block;
+				padding: 32px;
+				border-radius: 16px;
+				background: #ffffff;
+				transition:
+					transform 0.25s,
+					box-shadow 0.25s;
+			}
+			@media (hover: hover) {
+				.card[data-v-b69989f7]:hover {
+					transform: translateY(-3px);
+					box-shadow: 0 18px 40px rgba(0, 2, 17, 0.08);
+				}
+				.card:hover .link[data-v-b69989f7] {
+					color: var(--green);
+				}
+				.card:hover .link img[data-v-b69989f7] {
+					transform: translateX(5px);
+				}
+			}
+			.code[data-v-b69989f7] {
+				font-family: "Manrope", sans-serif;
+				font-size: 18px;
+				font-weight: 500;
+				line-height: 120%;
+				color: var(--green);
+			}
+			.name[data-v-b69989f7] {
+				margin-top: 10px;
+				font-family: "Manrope", sans-serif;
+				font-size: 24px;
+				font-weight: 600;
+				line-height: 130%;
+				letter-spacing: -0.5px;
+				color: var(--dark);
+			}
+			.link[data-v-b69989f7] {
+				display: inline-flex;
+				align-items: center;
+				gap: 8px;
+				margin-top: 24px;
+				font-family: "JetBrains Mono", monospace;
+				font-size: 16px;
+				font-weight: 700;
+				line-height: 140%;
+				letter-spacing: 0.9px;
+				text-transform: uppercase;
+				color: var(--dark);
+				transition: color 0.2s;
+			}
+			.link img[data-v-b69989f7] {
+				display: block;
+				width: 24px;
+				height: 24px;
+				transition: transform 0.25s;
+			}
+			@media (max-width: 1280px) {
+				.further .heading[data-v-b69989f7] {
+					font-size: 40px;
+				}
+			}
+			@media (max-width: 960px) {
+				.further[data-v-b69989f7] {
+					padding: 48px 0;
+				}
+				.further .heading[data-v-b69989f7] {
+					font-size: 32px;
+				}
+				.list[data-v-b69989f7] {
+					gap: 16px;
+					margin-top: 32px;
+				}
+				.card[data-v-b69989f7] {
+					padding: 24px;
+				}
+				.code[data-v-b69989f7] {
+					font-size: 16px;
+				}
+				.name[data-v-b69989f7] {
+					margin-top: 10px;
+					font-size: 18px;
+				}
+				.link[data-v-b69989f7] {
+					margin-top: 24px;
+					font-size: 16px;
+				}
+			}
+
+			/* Компонент: src\components\Registration.vue */
+			.registration[data-v-4a2b7d67] {
+				position: fixed;
+				inset: 0;
+				z-index: 300;
+				pointer-events: none;
+			}
+			.curtain[data-v-4a2b7d67] {
+				position: fixed;
+				inset: 0;
+				background: rgba(0, 2, 17, 0.45);
+				opacity: 0;
+				visibility: hidden;
+				transition:
+					opacity 0.3s,
+					visibility 0.3s;
+			}
+			.window[data-v-4a2b7d67] {
+				position: fixed;
+				top: 50%;
+				left: 50%;
+				width: 960px;
+				max-width: calc(100vw - 32px);
+				max-height: 94vh;
+				padding: 32px;
+				overflow-y: auto;
+				background: var(--bg);
+				border-radius: 24px;
+				color: var(--dark);
+				opacity: 0;
+				visibility: hidden;
+				transform: translate(-50%, -46%) scale(0.98);
+				transition:
+					opacity 0.3s,
+					transform 0.3s,
+					visibility 0.3s;
+			}
+			.registration.open[data-v-4a2b7d67] {
+				pointer-events: auto;
+			}
+			.registration.open .curtain[data-v-4a2b7d67] {
+				opacity: 1;
+				visibility: visible;
+			}
+			.registration.open .window[data-v-4a2b7d67] {
+				opacity: 1;
+				visibility: visible;
+				transform: translate(-50%, -50%);
+			}
+			.close[data-v-4a2b7d67] {
+				position: absolute;
+				top: 32px;
+				right: 32px;
+				width: 24px;
+				height: 24px;
+			}
+			.close img[data-v-4a2b7d67] {
+				display: block;
+				width: 24px;
+				height: 24px;
+			}
+			.title[data-v-4a2b7d67] {
+				padding-right: 44px;
+				font-family: "Manrope", sans-serif;
+				font-size: 32px;
+				font-weight: 500;
+				line-height: 120%;
+				color: var(--dark);
+			}
+			.subtitle[data-v-4a2b7d67] {
+				margin-top: 12px;
+				font-family: "Manrope", sans-serif;
+				font-size: 24px;
+				font-weight: 600;
+				line-height: 130%;
+				letter-spacing: -0.5px;
+				color: var(--green);
+			}
+			form[data-v-4a2b7d67] {
+				display: grid;
+				gap: 12px;
+				margin-top: 24px;
+			}
+			.select[data-v-4a2b7d67] {
+				position: relative;
+			}
+			.select .arrow[data-v-4a2b7d67] {
+				position: absolute;
+				top: 50%;
+				right: 16px;
+				width: 24px;
+				height: 24px;
+				margin-top: -12px;
+				pointer-events: none;
+			}
+			select.field[data-v-4a2b7d67] {
+				padding-right: 52px;
+				color: var(--dark);
+				background-image: none;
+			}
+			select.field option[data-v-4a2b7d67] {
+				color: var(--dark);
+				background: #ffffff;
+			}
+			.seminar[data-v-4a2b7d67] {
+				height: 75px;
+				font-size: 16px;
+			}
+			.control[data-v-4a2b7d67] {
+				height: 56px;
+			}
+			.mailfield[data-v-4a2b7d67] {
+				height: 52px;
+			}
+			.area[data-v-4a2b7d67] {
+				height: 104px;
+				padding: 12px 16px;
+			}
+			.row[data-v-4a2b7d67] {
+				display: grid;
+				grid-template-columns: repeat(2, minmax(0, 1fr));
+				gap: 16px;
+			}
+			.group[data-v-4a2b7d67] {
+				display: grid;
+				gap: 8px;
+			}
+			.caption[data-v-4a2b7d67] {
+				font-family: "Manrope", sans-serif;
+				font-size: 14px;
+				font-weight: 500;
+				line-height: 140%;
+				letter-spacing: 0.3px;
+				color: var(--muted);
+			}
+			.verify[data-v-4a2b7d67] {
+				display: flex;
+				align-items: flex-start;
+				gap: 16px;
+				margin-top: 4px;
+			}
+			.check[data-v-4a2b7d67] {
+				position: relative;
+				display: flex;
+				align-items: flex-start;
+				gap: 12px;
+				cursor: pointer;
+				font-family: "Manrope", sans-serif;
+				font-size: 14px;
+				font-weight: 500;
+				line-height: 140%;
+				letter-spacing: 0.3px;
+				color: var(--dark);
+			}
+			.check input[data-v-4a2b7d67] {
+				position: absolute;
+				width: 0;
+				height: 0;
+				opacity: 0;
+			}
+			.check .box[data-v-4a2b7d67] {
+				position: relative;
+				flex-shrink: 0;
+				width: 22px;
+				height: 22px;
+				border: 1px solid var(--border);
+				border-radius: 4px;
+				background: rgba(255, 255, 255, 0.5);
+				transition:
+					background 0.2s,
+					border-color 0.2s;
+			}
+			.check input:checked + .box[data-v-4a2b7d67] {
+				background: var(--green);
+				border-color: var(--green);
+			}
+			.check input:checked + .box[data-v-4a2b7d67]::after {
+				content: "";
+				position: absolute;
+				top: 3px;
+				left: 7px;
+				width: 5px;
+				height: 10px;
+				border-right: 2px solid #ffffff;
+				border-bottom: 2px solid #ffffff;
+				transform: rotate(45deg);
+			}
+			.check a[data-v-4a2b7d67] {
+				color: var(--green);
+			}
+			@media (hover: hover) {
+				.check a[data-v-4a2b7d67]:hover {
+					text-decoration: underline;
+				}
+			}
+			.captcha[data-v-4a2b7d67] {
+				align-items: center;
+				width: 457px;
+				max-width: 100%;
+				height: 72px;
+				padding: 0 17px;
+				border: 1px solid var(--border);
+				background: #ffffff;
+			}
+			.captcha .text small[data-v-4a2b7d67] {
+				display: block;
+				margin-top: 2px;
+				font-size: 10px;
+				font-weight: 500;
+				letter-spacing: 0.3px;
+				color: var(--muted);
+			}
+			.agree[data-v-4a2b7d67] {
+				padding-top: 10px;
+			}
+			.submit[data-v-4a2b7d67] {
+				display: flex;
+				align-items: center;
+				justify-content: center;
+				width: 100%;
+				height: 64px;
+				margin-top: 8px;
+				border-radius: 12px;
+				background: var(--green);
+				color: #ffffff;
+				font-family: "JetBrains Mono", monospace;
+				font-size: 20px;
+				font-weight: 700;
+				line-height: 140%;
+				letter-spacing: 1px;
+				text-transform: uppercase;
+				transition:
+					background 0.2s,
+					transform 0.2s;
+			}
+			@media (hover: hover) {
+				.submit[data-v-4a2b7d67]:hover {
+					background: #00b356;
+					transform: translateY(-2px);
+				}
+			}
+			.note[data-v-4a2b7d67] {
+				font-family: "Manrope", sans-serif;
+				font-size: 12px;
+				font-weight: 500;
+				line-height: 140%;
+				letter-spacing: 0.3px;
+				color: var(--muted);
+			}
+			.done[data-v-4a2b7d67] {
+				display: none;
+				font-family: "JetBrains Mono", monospace;
+				font-size: 14px;
+				line-height: 140%;
+				color: var(--green);
+			}
+			.done.show[data-v-4a2b7d67] {
+				display: block;
+			}
+			@media (max-width: 960px) {
+				.window[data-v-4a2b7d67] {
+					top: auto;
+					bottom: 0;
+					left: 0;
+					width: 100%;
+					max-width: 100vw;
+					max-height: 94dvh;
+					padding: 24px 16px 28px;
+					border-radius: 24px 24px 0 0;
+					transform: translateY(100%);
+				}
+				.registration.open .window[data-v-4a2b7d67] {
+					transform: none;
+				}
+				.close[data-v-4a2b7d67] {
+					top: 24px;
+					right: 16px;
+				}
+				.title[data-v-4a2b7d67] {
+					font-size: 24px;
+				}
+				.subtitle[data-v-4a2b7d67] {
+					font-size: 18px;
+				}
+				form[data-v-4a2b7d67] {
+					margin-top: 20px;
+				}
+				.seminar[data-v-4a2b7d67] {
+					height: 84px;
+					font-size: 14px;
+				}
+				.row[data-v-4a2b7d67] {
+					grid-template-columns: 1fr;
+					gap: 12px;
+				}
+				.verify[data-v-4a2b7d67] {
+					flex-direction: column;
+				}
+				.captcha[data-v-4a2b7d67] {
+					width: 100%;
+				}
+				.agree[data-v-4a2b7d67] {
+					padding-top: 0;
+				}
+				.submit[data-v-4a2b7d67] {
+					height: 56px;
+					font-size: 18px;
+				}
+			}
+		</style>
+	</head>
+	<body>
+		<header class="header" data-v-27cc02d3="">
+			<div class="bar" data-v-27cc02d3="">
+				<div class="top" data-v-27cc02d3="">
+					<a class="logo" href="/" aria-label="ИндаСофт" data-v-27cc02d3=""
+						><img src="assets/images/logo.svg" alt="ИндаСофт" width="179" height="44" data-v-27cc02d3=""
+					/></a>
+					<div class="contacts" data-v-27cc02d3="">
+						<a class="phone" href="tel:+74993009987" data-v-27cc02d3=""
+							><svg
+								width="24"
+								height="24"
+								viewBox="0 0 24 24"
+								fill="none"
+								xmlns="http://www.w3.org/2000/svg"
+								data-v-27cc02d3=""
+							>
+								<path
+									d="M19.2232 15.2695L16.6832 14.9795C16.0732 14.9095 15.4732 15.1195 15.0432 15.5495L13.2032 17.3895C10.3732 15.9495 8.0532 13.6395 6.6132 10.7995L8.4632 8.94953C8.67595 8.737 8.83777 8.47902 8.93649 8.19497C9.03522 7.91092 9.06828 7.60819 9.0332 7.30953L8.7432 4.78953C8.6232 3.77953 7.7732 3.01953 6.7532 3.01953H5.0232C3.8932 3.01953 2.9532 3.95953 3.0232 5.08953C3.5532 13.6295 10.3832 20.4495 18.9132 20.9795C20.0432 21.0495 20.9832 20.1095 20.9832 18.9795V17.2495C20.9932 16.2395 20.2332 15.3895 19.2232 15.2695Z"
+									fill="white"
+									data-v-27cc02d3=""
+								></path>
+							</svg>
+							<span data-v-27cc02d3="">+7 499 300-99-87</span></a
+						><a
+							class="mail"
+							href="mailto:info@indusoft.ru"
+							aria-label="Написать на почту"
+							data-v-27cc02d3=""
+							><svg
+								width="24"
+								height="24"
+								viewBox="0 0 24 24"
+								fill="none"
+								xmlns="http://www.w3.org/2000/svg"
+								data-v-27cc02d3=""
+							>
+								<path
+									d="M22 7.53503V17C22 17.7652 21.7077 18.5015 21.1827 19.0583C20.6578 19.615 19.9399 19.9501 19.176 19.995L19 20H5C4.23479 20.0001 3.49849 19.7077 2.94174 19.1828C2.38499 18.6578 2.04989 17.9399 2.005 17.176L2 17V7.53503L11.445 13.832L11.561 13.898C11.6977 13.9648 11.8478 13.9995 12 13.9995C12.1522 13.9995 12.3023 13.9648 12.439 13.898L12.555 13.832L22 7.53503Z"
+									fill="white"
+									data-v-27cc02d3=""
+								></path>
+								<path
+									d="M19.0003 4C20.0803 4 21.0273 4.57 21.5553 5.427L12.0003 11.797L2.44531 5.427C2.6961 5.01982 3.0406 4.6785 3.45008 4.43149C3.85957 4.18448 4.32217 4.03894 4.79931 4.007L5.00031 4H19.0003Z"
+									fill="white"
+									data-v-27cc02d3=""
+								></path>
+							</svg>
+						</a>
+						<div class="city" data-v-27cc02d3="">
+							<button class="town" type="button" data-v-27cc02d3="">
+								Москва<img
+									src="assets/images/icon-chevron.svg"
+									alt=""
+									width="16"
+									height="16"
+									data-v-27cc02d3=""
+								/>
+							</button>
+							<div class="cities" data-v-27cc02d3="">
+								<button type="button" data-v-27cc02d3="">Москва</button
+								><button type="button" data-v-27cc02d3="">Санкт-Петербург</button
+								><button type="button" data-v-27cc02d3="">Пермь</button
+								><button type="button" data-v-27cc02d3="">Иваново</button
+								><button type="button" data-v-27cc02d3="">Волгоград</button
+								><button type="button" data-v-27cc02d3="">Томск</button
+								><button type="button" data-v-27cc02d3="">Иннополис</button>
+							</div>
+						</div>
+					</div>
+					<div class="tools" data-v-27cc02d3="">
+						<button class="english" type="button" data-v-27cc02d3="">EN</button
+						><button class="burger" type="button" aria-label="Открыть меню" data-v-27cc02d3="">
+							<img src="assets/images/icon-menu.svg" alt="" width="20" height="20" data-v-27cc02d3="" />
+						</button>
+					</div>
+				</div>
+				<div class="bottom" data-v-27cc02d3="">
+					<nav class="menu" data-v-27cc02d3="">
+						<div class="item" data-v-27cc02d3="">
+							<button class="link" type="button" data-v-27cc02d3="">
+								О компании<img
+									class="chevron"
+									src="assets/images/icon-chevron.svg"
+									alt=""
+									width="16"
+									height="16"
+									data-v-27cc02d3=""
+								/>
+							</button>
+							<div class="panel company" data-v-27cc02d3="">
+								<div class="columns" data-v-27cc02d3="">
+									<div class="column" data-v-27cc02d3="">
+										<a href="#" data-v-27cc02d3="">Новости</a><a href="#" data-v-27cc02d3="">Проекты</a
+										><a href="#" data-v-27cc02d3="">Заказчики</a><a href="#" data-v-27cc02d3="">Отрасли</a
+										><a href="#" data-v-27cc02d3="">Отзывы</a
+										><a href="#" data-v-27cc02d3="">Опыт работы с мировыми вендорами</a
+										><a href="#" data-v-27cc02d3="">Импортозамещение</a>
+									</div>
+									<div class="column" data-v-27cc02d3="">
+										<a href="#" data-v-27cc02d3="">Партнеры</a
+										><a href="#" data-v-27cc02d3="">Индасофт Инновации</a
+										><a href="#" data-v-27cc02d3="">Техническая поддержка</a
+										><a href="#" data-v-27cc02d3="">Вакансии</a
+										><a href="#" data-v-27cc02d3="">Политики обработки персональных данных</a
+										><a href="#" data-v-27cc02d3="">Лицензионное соглашение</a>
+									</div>
+								</div>
+								<div class="promo" data-v-27cc02d3="">
+									<div class="poster" data-v-27cc02d3=""><span data-v-27cc02d3="">i</span></div>
+									<div class="text" data-v-27cc02d3="">
+										<p class="heading" data-v-27cc02d3="">Семинар «Контроль качества I-DS/LDS»</p>
+										<p class="note" data-v-27cc02d3="">
+											Построение системы автоматизации контроля качества и внутрилабораторного контроля. 5
+											дней, онлайн и очно.
+										</p>
+									</div>
+								</div>
+							</div>
+						</div>
+						<div class="item" data-v-27cc02d3="">
+							<button class="link" type="button" data-v-27cc02d3="">
+								Продукты<img
+									class="chevron"
+									src="assets/images/icon-chevron.svg"
+									alt=""
+									width="16"
+									height="16"
+									data-v-27cc02d3=""
+								/>
+							</button>
+							<div class="panel products" data-v-27cc02d3="">
+								<div class="column" data-v-27cc02d3="">
+									<p class="caption" data-v-27cc02d3="">Цифровые сервисы I-DS</p>
+									<p class="caption" data-v-27cc02d3="">Прикладные цифровые сервисы I-DS</p>
+									<a href="#" data-v-27cc02d3="">Цифровой сервис I-DS/PC - Управление производством</a
+									><a href="#" data-v-27cc02d3="">Цифровой сервис I-DS/DR - Согласование данных</a
+									><a href="#" data-v-27cc02d3=""
+										>Цифровой сервис I-DS/LDS - Управление лабораторией/ Контроль качества</a
+									><a href="#" data-v-27cc02d3="">Цифровой сервис I-DS/PS - Календарное планирование</a>
+									<p class="caption" data-v-27cc02d3="">Базовые и Системные Цифровые сервисы I-DS</p>
+									<a href="#" data-v-27cc02d3="">Базовые цифровые сервисы</a
+									><a href="#" data-v-27cc02d3="">Системные цифровые сервисы</a>
+								</div>
+								<div class="column" data-v-27cc02d3="">
+									<p class="caption" data-v-27cc02d3="">Классические продукты</p>
+									<a href="#" data-v-27cc02d3="">Лабораторно-информационная система I-LDS</a
+									><a href="#" data-v-27cc02d3="">Система диспетчеризации I-DS</a
+									><a href="#" data-v-27cc02d3="">Система сведения материального баланса I-DRMS</a>
+								</div>
+							</div>
+						</div>
+						<div class="item" data-v-27cc02d3="">
+							<button class="link" type="button" data-v-27cc02d3="">
+								Решения<img
+									class="chevron"
+									src="assets/images/icon-chevron.svg"
+									alt=""
+									width="16"
+									height="16"
+									data-v-27cc02d3=""
+								/>
+							</button>
+							<div class="panel solutions" data-v-27cc02d3="">
+								<a href="#" data-v-27cc02d3="">Диспетчеризация производства</a
+								><a href="#" data-v-27cc02d3="">Управление качеством</a
+								><a href="#" data-v-27cc02d3="">Календарное планирование</a
+								><a href="#" data-v-27cc02d3="">Производственный учет</a
+								><a href="#" data-v-27cc02d3=""
+									>MES для предприятий с дискретными и периодическими процессами</a
+								>
+							</div>
+						</div>
+						<div class="item" data-v-27cc02d3="">
+							<button class="link" type="button" data-v-27cc02d3="">
+								Отрасли<img
+									class="chevron"
+									src="assets/images/icon-chevron.svg"
+									alt=""
+									width="16"
+									height="16"
+									data-v-27cc02d3=""
+								/>
+							</button>
+							<div class="panel industries" data-v-27cc02d3="">
+								<div class="column" data-v-27cc02d3="">
+									<p class="caption" data-v-27cc02d3="">Машиностроение</p>
+									<a href="#" data-v-27cc02d3="">Машиностроительные предприятия</a>
+									<p class="caption" data-v-27cc02d3="">Нефтяная промышленность</p>
+									<a href="#" data-v-27cc02d3="">Добыча нефти</a
+									><a href="#" data-v-27cc02d3="">Транспорт нефти</a
+									><a href="#" data-v-27cc02d3="">Переработка нефти</a
+									><a href="#" data-v-27cc02d3="">Реализация нефти</a>
+									<p class="caption" data-v-27cc02d3="">Водно-коммунальное хозяйство</p>
+									<a href="#" data-v-27cc02d3="">Водоканалы городов</a>
+								</div>
+								<div class="column" data-v-27cc02d3="">
+									<p class="caption" data-v-27cc02d3="">Пищевая промышленность</p>
+									<a href="#" data-v-27cc02d3="">Предприятия пищевой промышленности</a>
+									<p class="caption" data-v-27cc02d3="">Энергетика</p>
+									<a href="#" data-v-27cc02d3="">Тепловая генерация</a
+									><a href="#" data-v-27cc02d3="">Распределение</a>
+									<p class="caption" data-v-27cc02d3="">Атомная промышленность</p>
+									<a href="#" data-v-27cc02d3="">Ядерный энергетический комплекс</a
+									><a href="#" data-v-27cc02d3="">Производство углеродного волокна</a>
+								</div>
+								<div class="column" data-v-27cc02d3="">
+									<p class="caption" data-v-27cc02d3="">Целлюлозно-бумажная промышленность</p>
+									<a href="#" data-v-27cc02d3="">Целлюлозно-бумажные комбинаты</a
+									><a href="#" data-v-27cc02d3="">Производство фанеры</a>
+									<p class="caption" data-v-27cc02d3="">Металлургия</p>
+									<a href="#" data-v-27cc02d3="">Обогащение</a
+									><a href="#" data-v-27cc02d3="">Черная металлургия</a
+									><a href="#" data-v-27cc02d3="">Цветная металлургия</a
+									><a href="#" data-v-27cc02d3="">Комплектующие</a>
+								</div>
+								<div class="column" data-v-27cc02d3="">
+									<p class="caption" data-v-27cc02d3="">Газовая промышленность</p>
+									<a href="#" data-v-27cc02d3="">Добыча газа</a
+									><a href="#" data-v-27cc02d3="">Транспорт газа</a
+									><a href="#" data-v-27cc02d3="">Переработка газа</a
+									><a href="#" data-v-27cc02d3="">Реализация газа</a>
+									<p class="caption" data-v-27cc02d3="">Химическая промышленность</p>
+									<a href="#" data-v-27cc02d3="">Производство минеральных удобрений</a
+									><a href="#" data-v-27cc02d3="">Нефтехимия</a>
+								</div>
+							</div>
+						</div>
+						<a class="link" href="/training" data-v-27cc02d3="">Тренинг-центр</a>
+						<div class="item" data-v-27cc02d3="">
+							<button class="link" type="button" data-v-27cc02d3="">
+								Медиацентр<img
+									class="chevron"
+									src="assets/images/icon-chevron.svg"
+									alt=""
+									width="16"
+									height="16"
+									data-v-27cc02d3=""
+								/>
+							</button>
+							<div class="panel media" data-v-27cc02d3="">
+								<div class="columns" data-v-27cc02d3="">
+									<div class="column" data-v-27cc02d3="">
+										<a href="#" data-v-27cc02d3="">Онлайн- и офлайн- мероприятия</a
+										><a href="#" data-v-27cc02d3="">Записи прошедших вебинаров</a
+										><a href="#" data-v-27cc02d3="">Брошюры</a>
+									</div>
+									<div class="column" data-v-27cc02d3="">
+										<a href="#" data-v-27cc02d3="">Статьи</a><a href="#" data-v-27cc02d3="">Видео</a>
+									</div>
+								</div>
+								<div class="promo" data-v-27cc02d3="">
+									<div class="poster" data-v-27cc02d3=""><span data-v-27cc02d3="">i</span></div>
+									<div class="text" data-v-27cc02d3="">
+										<p class="heading" data-v-27cc02d3="">
+											Изменения в ПО Цифровые сервисы I-DS за 2 квартал 2026 года
+										</p>
+										<p class="note" data-v-27cc02d3="">
+											Изменения в системных и базовых цифровых сервисах I-DS, а так же прикладных цифровых
+											сервисах группы «Управление производством» I-DS/PC за 2 квартал 2026 года.
+										</p>
+									</div>
+								</div>
+							</div>
+						</div>
+						<a class="link" href="#contacts" data-v-27cc02d3="">Контакты</a>
+					</nav>
+					<div class="aside" data-v-27cc02d3="">
+						<form class="search" data-v-27cc02d3="">
+							<img
+								src="assets/images/icon-search.svg"
+								alt=""
+								width="24"
+								height="24"
+								data-v-27cc02d3=""
+							/><input
+								type="text"
+								name="search"
+								placeholder="Поиск"
+								aria-label="Поиск"
+								data-v-27cc02d3=""
+							/>
+						</form>
+						<div class="lang" data-v-27cc02d3="">
+							<button class="active" type="button" data-v-27cc02d3="">RU</button
+							><span data-v-27cc02d3="">/</span><button type="button" data-v-27cc02d3="">EN</button>
+						</div>
+					</div>
+				</div>
+			</div>
+		</header>
+		<div class="mobile" data-v-27cc02d3="">
+			<div class="head" data-v-27cc02d3="">
+				<a class="logo" href="/" aria-label="ИндаСофт" data-v-27cc02d3=""
+					><img
+						src="assets/images/logo-dark.svg"
+						alt="ИндаСофт"
+						width="179"
+						height="44"
+						data-v-27cc02d3=""
+				/></a>
+				<div class="side" data-v-27cc02d3="">
+					<button class="english" type="button" data-v-27cc02d3="">EN</button
+					><button class="shut" type="button" aria-label="Закрыть меню" data-v-27cc02d3="">
+						<img src="assets/images/icon-close.svg" alt="" width="24" height="24" data-v-27cc02d3="" />
+					</button>
+				</div>
+			</div>
+			<div class="body" data-v-27cc02d3="">
+				<button class="town" type="button" data-v-27cc02d3="">
+					Москва<img
+						src="assets/images/icon-chevron.svg"
+						alt=""
+						width="24"
+						height="24"
+						data-v-27cc02d3=""
+					/>
+				</button>
+				<hr class="line" data-v-27cc02d3="" />
+				<nav class="list" data-v-27cc02d3="">
+					<a class="entry" href="/about" data-v-27cc02d3="">О компании</a>
+					<div class="group" data-v-27cc02d3="">
+						<button class="entry" type="button" data-v-27cc02d3="">
+							Продукты<img
+								class="chevron"
+								src="assets/images/icon-chevron.svg"
+								alt=""
+								width="16"
+								height="16"
+								data-v-27cc02d3=""
+							/>
+						</button>
+						<div class="sub" data-v-27cc02d3="">
+							<p class="label" data-v-27cc02d3="">Прикладные цифровые сервисы I-DS</p>
+							<a href="#" data-v-27cc02d3="">I-DS/PC - Управление производством</a
+							><a href="#" data-v-27cc02d3="">I-DS/DR - Согласование данных</a
+							><a href="#" data-v-27cc02d3="">I-DS/LDS - Управление лабораторией. Контроль качества</a
+							><a href="#" data-v-27cc02d3="">I-DS/PS - Календарное планирование</a>
+							<p class="label split" data-v-27cc02d3="">Базовые сервисы I-DS</p>
+							<p class="label split" data-v-27cc02d3="">Системные сервисы I-DS</p>
+							<p class="label split" data-v-27cc02d3="">Классические продукты</p>
+							<a href="#" data-v-27cc02d3="">Система диспетчеризации I-DS</a
+							><a href="#" data-v-27cc02d3="">Система сведения материального баланса I-DRMS</a
+							><a href="#" data-v-27cc02d3="">Лабораторно-информационная система I-LDS</a>
+						</div>
+					</div>
+					<div class="group" data-v-27cc02d3="">
+						<button class="entry" type="button" data-v-27cc02d3="">
+							Решения<img
+								class="chevron"
+								src="assets/images/icon-chevron.svg"
+								alt=""
+								width="16"
+								height="16"
+								data-v-27cc02d3=""
+							/>
+						</button>
+						<div class="sub" data-v-27cc02d3="">
+							<a href="#" data-v-27cc02d3="">Диспетчеризация производства</a
+							><a href="#" data-v-27cc02d3="">Управление качеством</a
+							><a href="#" data-v-27cc02d3="">Календарное планирование</a
+							><a href="#" data-v-27cc02d3="">Производственный учет</a
+							><a href="#" data-v-27cc02d3=""
+								>MES для предприятий с дискретными и периодическими процессами</a
+							>
+						</div>
+					</div>
+					<div class="group" data-v-27cc02d3="">
+						<button class="entry" type="button" data-v-27cc02d3="">
+							Отрасли<img
+								class="chevron"
+								src="assets/images/icon-chevron.svg"
+								alt=""
+								width="16"
+								height="16"
+								data-v-27cc02d3=""
+							/>
+						</button>
+						<div class="sub" data-v-27cc02d3="">
+							<a href="#" data-v-27cc02d3="">Нефтяная промышленность</a
+							><a href="#" data-v-27cc02d3="">Газовая промышленность</a
+							><a href="#" data-v-27cc02d3="">Химическая промышленность</a
+							><a href="#" data-v-27cc02d3="">Машиностроение</a
+							><a href="#" data-v-27cc02d3="">Металлургия</a><a href="#" data-v-27cc02d3="">Энергетика</a>
+						</div>
+					</div>
+					<a class="entry" href="/training" data-v-27cc02d3="">Тренинг-центр</a>
+					<div class="group" data-v-27cc02d3="">
+						<button class="entry" type="button" data-v-27cc02d3="">
+							Медиацентр<img
+								class="chevron"
+								src="assets/images/icon-chevron.svg"
+								alt=""
+								width="16"
+								height="16"
+								data-v-27cc02d3=""
+							/>
+						</button>
+						<div class="sub" data-v-27cc02d3="">
+							<a href="#" data-v-27cc02d3="">Онлайн- и офлайн- мероприятия</a
+							><a href="#" data-v-27cc02d3="">Записи прошедших вебинаров</a
+							><a href="#" data-v-27cc02d3="">Брошюры</a><a href="#" data-v-27cc02d3="">Статьи</a
+							><a href="#" data-v-27cc02d3="">Видео</a>
+						</div>
+					</div>
+					<a class="entry" href="#contacts" data-v-27cc02d3="">Контакты</a>
+				</nav>
+			</div>
+			<div class="foot" data-v-27cc02d3="">
+				<a class="phone" href="tel:+74993009987" data-v-27cc02d3=""
+					><img
+						src="assets/images/icon-phone.svg"
+						alt=""
+						width="24"
+						height="24"
+						data-v-27cc02d3=""
+					/><span data-v-27cc02d3="">+7 499 300-99-87</span></a
+				><a
+					class="mail"
+					href="mailto:info@indusoft.ru"
+					aria-label="Написать на почту"
+					data-v-27cc02d3=""
+					><img src="assets/images/icon-mail.svg" alt="" width="44" height="44" data-v-27cc02d3=""
+				/></a>
+			</div>
+		</div>
+		<main>
+			<section class="hero" data-v-df1ac3a7="">
+				<img
+					class="art"
+					src="assets/images/rings.webp"
+					alt=""
+					width="1141"
+					height="1287"
+					data-v-df1ac3a7=""
+				/>
+				<div class="wrap" data-v-df1ac3a7="">
+					<p class="crumbs intro" data-v-df1ac3a7="">ГЛАВНАЯ / ТРЕНИНГ-ЦЕНТР / СЕМИНАР</p>
+					<a class="back intro" href="/training" data-v-df1ac3a7=""
+						><img
+							src="assets/images/icon-arrow-left.svg"
+							alt=""
+							width="24"
+							height="24"
+							data-v-df1ac3a7=""
+						/><span data-v-df1ac3a7="">К списку семинаров</span></a
+					>
+					<h1 class="title intro" data-v-df1ac3a7="">Управление производством I–DS/PC</h1>
+					<p class="lead intro" data-v-df1ac3a7="">
+						Построение системы автоматизации процессов управления производством.<br
+							data-v-df1ac3a7=""
+						/>Первичный производственный учет
+					</p>
+				</div>
+			</section>
+			<section class="content" data-v-575bcf6a="">
+				<div class="wrap" data-v-575bcf6a="">
+					<div class="schedule reveal" data-v-575bcf6a="">
+						<h2 class="heading" data-v-575bcf6a="">Расписание</h2>
+						<div class="calendar" data-v-575bcf6a="">
+							<div class="period" data-v-575bcf6a="">
+								<p class="year" data-v-575bcf6a="">2026</p>
+								<div class="dates" data-v-575bcf6a="">
+									<span class="date current" data-v-575bcf6a="">07–11 ДЕК</span>
+								</div>
+							</div>
+							<div class="period" data-v-575bcf6a="">
+								<p class="year" data-v-575bcf6a="">2027</p>
+								<div class="dates" data-v-575bcf6a="">
+									<span class="date" data-v-575bcf6a="">19–23 окт</span
+									><span class="date" data-v-575bcf6a="">24–30 янв</span
+									><span class="date" data-v-575bcf6a="">01–05 фев</span
+									><span class="date" data-v-575bcf6a="">07–10 фев</span
+									><span class="date" data-v-575bcf6a="">12–16 фев</span
+									><span class="date" data-v-575bcf6a="">28 фев – 03 мар</span
+									><span class="date" data-v-575bcf6a="">05–10 марта</span
+									><span class="date" data-v-575bcf6a="">11–13 мар</span
+									><span class="date" data-v-575bcf6a="">18–21 мар</span
+									><span class="date" data-v-575bcf6a="">24–28 мар</span>
+								</div>
+							</div>
+						</div>
+						<button class="button" type="button" data-registration="data-registration" data-v-575bcf6a="">
+							Оставить заявку
+						</button>
+					</div>
+					<aside class="facts reveal" data-v-575bcf6a="">
+						<div class="card" data-v-575bcf6a="">
+							<div class="fact" data-v-575bcf6a="">
+								<p class="label" data-v-575bcf6a="">Продолжительность</p>
+								<p class="value" data-v-575bcf6a="">5 дней</p>
+							</div>
+							<hr class="line" data-v-575bcf6a="" />
+							<div class="fact" data-v-575bcf6a="">
+								<p class="label" data-v-575bcf6a="">Состав группы</p>
+								<p class="value" data-v-575bcf6a="">От 4 человек</p>
+							</div>
+							<hr class="line" data-v-575bcf6a="" />
+							<div class="fact" data-v-575bcf6a="">
+								<p class="label" data-v-575bcf6a="">Формат участия</p>
+								<p class="value" data-v-575bcf6a="">Очный / онлайн</p>
+							</div>
+						</div>
+					</aside>
+					<div class="about reveal" data-v-575bcf6a="">
+						<p class="eyebrow" data-v-575bcf6a="">
+							<span class="brace" data-v-575bcf6a="">{</span> Описание<span
+								class="brace"
+								data-v-575bcf6a=""
+							>
+								}</span
+							>
+						</p>
+						<div class="paragraphs" data-v-575bcf6a="">
+							<p data-v-575bcf6a="">
+								Семинар включает лекции и практические занятия на базе программного обеспечения I-DS/PC
+								компании «ИндаСофт».
+							</p>
+							<p data-v-575bcf6a="">
+								Программа ориентирована на ИТР системы диспетчеризации и администраторов по сопровождению
+								системы.
+							</p>
+						</div>
+					</div>
+					<div class="files reveal" data-v-575bcf6a="">
+						<h3 class="title" data-v-575bcf6a="">Файлы программы семинара</h3>
+						<div class="file" data-v-575bcf6a="">
+							<img
+								class="icon"
+								src="assets/images/icon-file.svg"
+								alt=""
+								width="32"
+								height="32"
+								data-v-575bcf6a=""
+							/>
+							<div class="info" data-v-575bcf6a="">
+								<span class="name" data-v-575bcf6a="">Программа семинара</span
+								><span class="meta" data-v-575bcf6a="">PDF · 167 КБ</span>
+							</div>
+							<a
+								class="download"
+								href="#"
+								download="download"
+								aria-label="Скачать программу семинара"
+								data-v-575bcf6a=""
+								><img
+									src="assets/images/icon-download.svg"
+									alt=""
+									width="24"
+									height="24"
+									data-v-575bcf6a=""
+							/></a>
+						</div>
+					</div>
+					<a class="bottomlink reveal" href="/training" data-v-575bcf6a=""
+						><img
+							src="assets/images/icon-arrow-left.svg"
+							alt=""
+							width="24"
+							height="24"
+							data-v-575bcf6a=""
+						/><span data-v-575bcf6a="">К списку семинаров</span></a
+					>
+				</div>
+			</section>
+			<section class="further" data-v-b69989f7="">
+				<div class="wrap" data-v-b69989f7="">
+					<h2 class="heading reveal" data-v-b69989f7="">Ближайшие семинары по другим продуктам</h2>
+					<div class="list stagger" data-v-b69989f7="">
+						<a class="card" href="#" data-v-b69989f7=""
+							><p class="code" data-v-b69989f7="">Согласование данных I‑DS/DR</p>
+							<h3 class="name" data-v-b69989f7="">
+								Разработка моделей и построение системы автоматизации сведения материальных балансов
+							</h3>
+							<span class="link" data-v-b69989f7=""
+								><span data-v-b69989f7="">Подробнее</span
+								><img
+									src="assets/images/icon-arrow-green.svg"
+									alt=""
+									width="24"
+									height="24"
+									data-v-b69989f7="" /></span></a
+						><a class="card" href="#" data-v-b69989f7=""
+							><p class="code" data-v-b69989f7="">Контроль качества I‑DS/LDS</p>
+							<h3 class="name" data-v-b69989f7="">
+								Построение системы автоматизации процессов контроля качества и внутрилабораторного контроля
+							</h3>
+							<span class="link" data-v-b69989f7=""
+								><span data-v-b69989f7="">Подробнее</span
+								><img
+									src="assets/images/icon-arrow-green.svg"
+									alt=""
+									width="24"
+									height="24"
+									data-v-b69989f7="" /></span></a
+						><a class="card" href="#" data-v-b69989f7=""
+							><p class="code" data-v-b69989f7="">Контроль качества I‑DS/LDS</p>
+							<h3 class="name" data-v-b69989f7="">
+								Построение системы автоматизации процессов контроля качества и внутрилабораторного контроля
+							</h3>
+							<span class="link" data-v-b69989f7=""
+								><span data-v-b69989f7="">Подробнее</span
+								><img
+									src="assets/images/icon-arrow-green.svg"
+									alt=""
+									width="24"
+									height="24"
+									data-v-b69989f7="" /></span
+						></a>
+					</div>
+				</div>
+			</section>
+			<div class="registration" data-v-4a2b7d67="">
+				<div class="curtain" data-v-4a2b7d67=""></div>
+				<div
+					class="window"
+					role="dialog"
+					aria-modal="true"
+					aria-label="Записаться на семинар"
+					data-v-4a2b7d67=""
+				>
+					<button class="close" type="button" aria-label="Закрыть" data-v-4a2b7d67="">
+						<img
+							src="assets/images/icon-close-dark.svg"
+							alt=""
+							width="24"
+							height="24"
+							data-v-4a2b7d67=""
+						/>
+					</button>
+					<h2 class="title" data-v-4a2b7d67="">Записаться на семинар</h2>
+					<p class="subtitle" data-v-4a2b7d67="">Управление производством I‑DS/PC</p>
+					<form novalidate="novalidate" data-v-4a2b7d67="">
+						<div class="select" data-v-4a2b7d67="">
+							<select
+								class="field seminar filled"
+								name="seminar"
+								required="required"
+								aria-label="Семинар"
+								data-v-4a2b7d67=""
+							>
+								<option value="pc-accounting" selected="selected" data-v-4a2b7d67="">
+									Построение системы автоматизации процессов управления производством. Первичный
+									производственный учет
+								</option>
+								<option value="pc-monitoring" data-v-4a2b7d67="">
+									Построение системы автоматизации процессов управления производством. Технологический
+									мониторинг
+								</option>
+								<option value="lds-users" data-v-4a2b7d67="">
+									Работа пользователей в системе автоматизации процессов контроля качества и
+									внутрилабораторного контроля
+								</option>
+								<option value="lds-build" data-v-4a2b7d67="">
+									Построение системы автоматизации процессов контроля качества и внутрилабораторного контроля
+								</option>
+								<option value="dr" data-v-4a2b7d67="">
+									Разработка моделей и построение системы автоматизации сведения материальных балансов
+								</option>
+								<option value="pc-ro" data-v-4a2b7d67="">
+									Разработка пользовательских расширений мнемосхем I-DS/PC-RO
+								</option>
+								<option value="rs" data-v-4a2b7d67="">
+									Разработка отчётов MS Excel, LibreOffice Calc с использованием I-DS/Datalink, SDK, API
+								</option>
+								<option value="btm" data-v-4a2b7d67="">Управление партиями и прослеживаемость</option>
+								<option value="mom" data-v-4a2b7d67="">
+									Управление производственными заданиями и операциями
+								</option>
+								<option value="oee" data-v-4a2b7d67="">
+									Эффективность использования оборудования. Учет простоев оборудования и расчет OEE
+								</option></select
+							><img
+								class="arrow"
+								src="assets/images/icon-chevron-down.svg"
+								alt=""
+								width="24"
+								height="24"
+								data-v-4a2b7d67=""
+							/>
+						</div>
+						<div class="row" data-v-4a2b7d67="">
+							<div class="group" data-v-4a2b7d67="">
+								<label class="caption" for="reg-date" data-v-4a2b7d67="">Дата участия*</label>
+								<div class="select" data-v-4a2b7d67="">
+									<select
+										class="field control"
+										id="reg-date"
+										name="date"
+										required="required"
+										data-v-4a2b7d67=""
+									>
+										<option value="" selected="selected" disabled="disabled" data-v-4a2b7d67="">
+											Выберите дату
+										</option>
+										<option data-v-4a2b7d67="">07–11 ДЕК</option>
+										<option data-v-4a2b7d67="">19–23 ОКТ</option>
+										<option data-v-4a2b7d67="">24–30 ЯНВ</option>
+										<option data-v-4a2b7d67="">01–05 ФЕВ</option>
+										<option data-v-4a2b7d67="">07–10 ФЕВ</option>
+										<option data-v-4a2b7d67="">12–16 ФЕВ</option>
+										<option data-v-4a2b7d67="">28 ФЕВ – 03 МАР</option>
+										<option data-v-4a2b7d67="">05–10 МАРТА</option>
+										<option data-v-4a2b7d67="">11–13 МАР</option>
+										<option data-v-4a2b7d67="">18–21 МАР</option>
+										<option data-v-4a2b7d67="">24–28 МАР</option></select
+									><img
+										class="arrow"
+										src="assets/images/icon-chevron-down.svg"
+										alt=""
+										width="24"
+										height="24"
+										data-v-4a2b7d67=""
+									/>
+								</div>
+							</div>
+							<div class="group" data-v-4a2b7d67="">
+								<label class="caption" for="reg-format" data-v-4a2b7d67="">Форма участия*</label>
+								<div class="select" data-v-4a2b7d67="">
+									<select
+										class="field control"
+										id="reg-format"
+										name="format"
+										required="required"
+										data-v-4a2b7d67=""
+									>
+										<option value="" selected="selected" disabled="disabled" data-v-4a2b7d67="">
+											Выберите очный или онлайн
+										</option>
+										<option data-v-4a2b7d67="">Очный</option>
+										<option data-v-4a2b7d67="">Онлайн</option></select
+									><img
+										class="arrow"
+										src="assets/images/icon-chevron-down.svg"
+										alt=""
+										width="24"
+										height="24"
+										data-v-4a2b7d67=""
+									/>
+								</div>
+							</div>
+						</div>
+						<div class="row" data-v-4a2b7d67="">
+							<input
+								class="field"
+								type="text"
+								name="company"
+								placeholder="Компания*"
+								required="required"
+								data-v-4a2b7d67=""
+							/><input
+								class="field"
+								type="text"
+								name="position"
+								placeholder="Должность*"
+								required="required"
+								data-v-4a2b7d67=""
+							/>
+						</div>
+						<div class="row" data-v-4a2b7d67="">
+							<input
+								class="field"
+								type="text"
+								name="person"
+								placeholder="Контактное лицо*"
+								required="required"
+								data-v-4a2b7d67=""
+							/><input
+								class="field"
+								type="tel"
+								name="phone"
+								placeholder="Телефон*"
+								required="required"
+								data-v-4a2b7d67=""
+							/>
+						</div>
+						<input
+							class="field mailfield"
+							type="email"
+							name="email"
+							placeholder="E-mail*"
+							required="required"
+							data-v-4a2b7d67=""
+						/>
+						<div class="row" data-v-4a2b7d67="">
+							<textarea
+								class="field area"
+								name="comment"
+								placeholder="Комментарии"
+								data-v-4a2b7d67=""
+							></textarea
+							><textarea
+								class="field area"
+								name="listeners"
+								placeholder="ФИО слушателей"
+								data-v-4a2b7d67=""
+							></textarea>
+						</div>
+						<div class="verify" data-v-4a2b7d67="">
+							<label class="check captcha" data-v-4a2b7d67=""
+								><input type="checkbox" name="robot" required="required" data-v-4a2b7d67="" /><span
+									class="box"
+									data-v-4a2b7d67=""
+								></span
+								><span class="text" data-v-4a2b7d67=""
+									>Я не робот<small data-v-4a2b7d67="">Yandex SmartCaptcha</small></span
+								></label
+							><label class="check agree" data-v-4a2b7d67=""
+								><input type="checkbox" name="agree" required="required" data-v-4a2b7d67="" /><span
+									class="box"
+									data-v-4a2b7d67=""
+								></span
+								><span class="text" data-v-4a2b7d67=""
+									>Согласие на обработку персональных данных и с
+									<a href="#" data-v-4a2b7d67="">Политикой конфиденциальности</a></span
+								></label
+							>
+						</div>
+						<button class="submit" type="submit" data-v-4a2b7d67="">Отправить заявку</button>
+						<p class="note" data-v-4a2b7d67="">* — обязательные поля</p>
+						<p class="done" data-v-4a2b7d67="">
+							Заявка отправлена! Мы свяжемся с вами в ближайшее время.
+						</p>
+					</form>
+				</div>
+			</div>
+		</main>
+		<footer class="footer" id="contacts" data-v-38ff3839="">
+			<div class="strip full" data-v-38ff3839="">
+				<img src="assets/images/strip.webp" alt="" width="1600" height="67" data-v-38ff3839="" />
+			</div>
+			<div class="main" data-v-38ff3839="">
+				<div class="head" data-v-38ff3839="">
+					<a class="logo" href="/" aria-label="ИндаСофт" data-v-38ff3839=""
+						><img
+							src="assets/images/logo.svg"
+							alt="ИндаСофт"
+							width="259"
+							height="64"
+							data-v-38ff3839="" /></a
+					><button class="up" type="button" aria-label="Наверх" data-v-38ff3839="">
+						<svg
+							width="24"
+							height="24"
+							viewBox="0 0 24 24"
+							fill="none"
+							xmlns="http://www.w3.org/2000/svg"
+							data-v-38ff3839=""
+						>
+							<path
+								d="M11.25 20C11.25 20.1989 11.329 20.3897 11.4697 20.5303C11.6103 20.671 11.8011 20.75 12 20.75C12.1989 20.75 12.3897 20.671 12.5303 20.5303C12.671 20.3897 12.75 20.1989 12.75 20L11.25 20ZM12.75 20L12.75 4L11.25 4L11.25 20L12.75 20Z"
+								fill="white"
+								fill-opacity="0.6"
+								data-v-38ff3839=""
+							></path>
+							<path
+								d="M6 10L12 4L18 10"
+								stroke-width="1.5"
+								stroke-linecap="round"
+								stroke-linejoin="round"
+								stroke="white"
+								stroke-opacity="0.6"
+								data-v-38ff3839=""
+							></path>
+						</svg>
+					</button>
+				</div>
+				<div class="cols" data-v-38ff3839="">
+					<div class="col" data-v-38ff3839="">
+						<div class="group active" data-v-38ff3839="">
+							<button class="toggle" type="button" data-v-38ff3839="">О компании</button>
+							<div class="links" data-v-38ff3839="">
+								<a href="#" data-v-38ff3839="">Новости</a><a href="#" data-v-38ff3839="">Проекты</a
+								><a href="#" data-v-38ff3839="">Заказчики</a><a href="#" data-v-38ff3839="">Отрасли</a
+								><a href="#" data-v-38ff3839="">Отзывы</a
+								><a href="#" data-v-38ff3839="">Опыт работы с мировыми вендорами</a
+								><a href="#" data-v-38ff3839="">Импортозамещение</a
+								><a href="#" data-v-38ff3839="">Партнеры</a
+								><a href="#" data-v-38ff3839="">ИндаСофт Инновации</a
+								><a href="#" data-v-38ff3839="">Техническая поддержка</a
+								><a href="#" data-v-38ff3839="">Вакансии</a>
+							</div>
+						</div>
+					</div>
+					<div class="col" data-v-38ff3839="">
+						<div class="group" data-v-38ff3839="">
+							<button class="toggle" type="button" data-v-38ff3839="">MES</button>
+							<div class="links" data-v-38ff3839="">
+								<a href="#" data-v-38ff3839="">Диспетчеризация производства</a
+								><a href="#" data-v-38ff3839="">Управление качеством</a
+								><a href="#" data-v-38ff3839="">Календарное планирование</a
+								><a href="#" data-v-38ff3839="">Производственный учет</a
+								><a href="#" data-v-38ff3839=""
+									>MES для предприятий с дискретными и периодическими процессами</a
+								>
+							</div>
+						</div>
+						<div class="group" data-v-38ff3839="">
+							<button class="toggle" type="button" data-v-38ff3839="">Продукты</button>
+							<div class="links" data-v-38ff3839="">
+								<a href="#" data-v-38ff3839="">Цифровые сервисы I-DS</a
+								><a href="#" data-v-38ff3839="">Классические продукты</a>
+							</div>
+						</div>
+					</div>
+					<div class="col" data-v-38ff3839="">
+						<div class="group" data-v-38ff3839="">
+							<button class="toggle" type="button" data-v-38ff3839="">Отрасли</button>
+							<div class="links" data-v-38ff3839="">
+								<a href="#" data-v-38ff3839="">Нефтяная промышленность</a
+								><a href="#" data-v-38ff3839="">Газовая промышленность</a
+								><a href="#" data-v-38ff3839="">Химическая промышленность</a
+								><a href="#" data-v-38ff3839="">Машиностроение</a
+								><a href="#" data-v-38ff3839="">Атомная промышленность</a
+								><a href="#" data-v-38ff3839="">Металлургия</a><a href="#" data-v-38ff3839="">Транспорт</a
+								><a href="#" data-v-38ff3839="">Пищевая промышленность</a
+								><a href="#" data-v-38ff3839="">Целлюлозно-бумажная промышленность</a
+								><a href="#" data-v-38ff3839="">Энергетика</a
+								><a href="#" data-v-38ff3839="">Водно-коммунальное хозяйство</a>
+							</div>
+						</div>
+					</div>
+					<div class="col" data-v-38ff3839="">
+						<div class="group" data-v-38ff3839="">
+							<button class="toggle" type="button" data-v-38ff3839="">Медиацентр</button>
+							<div class="links" data-v-38ff3839="">
+								<a href="#" data-v-38ff3839="">Онлайн и оффлайн мероприятия</a
+								><a href="#" data-v-38ff3839="">Записи прошедших вебинаров</a
+								><a href="#" data-v-38ff3839="">Брошюры</a><a href="#" data-v-38ff3839="">Статьи</a
+								><a href="#" data-v-38ff3839="">Видео</a>
+							</div>
+						</div>
+						<div class="group" data-v-38ff3839="">
+							<button class="toggle" type="button" data-v-38ff3839="">Тренинг-центр</button>
+						</div>
+					</div>
+				</div>
+				<hr class="line" data-v-38ff3839="" />
+				<div class="info" data-v-38ff3839="">
+					<div class="item primary" data-v-38ff3839="">
+						<h3 class="title" data-v-38ff3839="">Контакты</h3>
+						<div class="rows" data-v-38ff3839="">
+							<a class="phone" href="tel:+74993009987" data-v-38ff3839=""
+								><img
+									src="assets/images/icon-footer-phone.svg"
+									alt=""
+									width="24"
+									height="24"
+									data-v-38ff3839=""
+								/><span data-v-38ff3839="">+7 499 300-99-87</span></a
+							><a class="phone" href="mailto:info@indusoft.ru" data-v-38ff3839=""
+								><img
+									src="assets/images/icon-footer-mail.svg"
+									alt=""
+									width="24"
+									height="24"
+									data-v-38ff3839=""
+								/><span data-v-38ff3839="">info@indusoft.ru</span></a
+							>
+						</div>
+					</div>
+					<div class="item extra" data-v-38ff3839="">
+						<h3 class="title" data-v-38ff3839="">Главный офис</h3>
+						<p class="text" data-v-38ff3839="">
+							117342, Москва,<br data-v-38ff3839="" />ул. Бутлерова, д. 17, оф. 4105,<br
+								data-v-38ff3839=""
+							/>Бизнес-центр NEO GEO
+						</p>
+					</div>
+					<div class="item extra" data-v-38ff3839="">
+						<h3 class="title" data-v-38ff3839="">Юридическая информация</h3>
+						<p class="text" data-v-38ff3839="">
+							ИНН: 7721103816<br data-v-38ff3839="" />ОКВЭД: 62.01<br data-v-38ff3839="" />Код вида
+							деятельности в области ИТ 1.01
+						</p>
+					</div>
+					<div class="item extra" data-v-38ff3839="">
+						<h3 class="title" data-v-38ff3839="">Представительства</h3>
+						<div class="cities" data-v-38ff3839="">
+							<a href="#" data-v-38ff3839="">Москва</a><a href="#" data-v-38ff3839="">Санкт-Петербург</a
+							><a href="#" data-v-38ff3839="">Пермь</a><a href="#" data-v-38ff3839="">Иваново</a
+							><a href="#" data-v-38ff3839="">Волгоград</a><a href="#" data-v-38ff3839="">Томск</a
+							><a href="#" data-v-38ff3839="">Иннополис</a>
+						</div>
+					</div>
+				</div>
+				<hr class="line bottomline" data-v-38ff3839="" />
+				<div class="bottom" data-v-38ff3839="">
+					<p class="copy" data-v-38ff3839="">© 1996-2026 OOO «ИндаСофт»</p>
+					<div class="policies" data-v-38ff3839="">
+						<a href="#" data-v-38ff3839="">Политика обработки персональных данных</a
+						><a href="#" data-v-38ff3839="">Лицензионное соглашение</a
+						><a href="#" data-v-38ff3839="">Политика конфиденциальности</a>
+					</div>
+					<img
+						class="credit"
+						src="assets/images/icon-mwi.svg"
+						alt="Дизайн, разработка — MWI"
+						width="189"
+						height="20"
+						data-v-38ff3839=""
+					/>
+				</div>
+			</div>
+		</footer>
+		<div class="shade" data-v-13b64b57=""></div>
+		<aside class="popup request" id="popup-request" data-v-13b64b57="">
+			<button class="close" type="button" aria-label="Закрыть" data-v-13b64b57="">
+				<img
+					src="assets/images/icon-close-white.svg"
+					alt=""
+					width="36"
+					height="36"
+					data-v-13b64b57=""
+				/>
+			</button>
+			<h2 class="title" data-v-13b64b57="">Обратиться к нам</h2>
+			<form novalidate="novalidate" data-v-13b64b57="">
+				<div class="fields" data-v-13b64b57="">
+					<input
+						class="field"
+						type="text"
+						name="company"
+						placeholder="Компания*"
+						required="required"
+						data-v-13b64b57=""
+					/><input
+						class="field"
+						type="text"
+						name="name"
+						placeholder="Имя*"
+						required="required"
+						data-v-13b64b57=""
+					/><input
+						class="field"
+						type="tel"
+						name="phone"
+						placeholder="Телефон*"
+						required="required"
+						data-v-13b64b57=""
+					/><input
+						class="field"
+						type="email"
+						name="email"
+						placeholder="E-mail*"
+						required="required"
+						data-v-13b64b57=""
+					/><input
+						class="field"
+						type="text"
+						name="position"
+						placeholder="Должность"
+						data-v-13b64b57=""
+					/><textarea
+						class="field message"
+						name="message"
+						placeholder="Сообщение"
+						data-v-13b64b57=""
+					></textarea>
+				</div>
+				<label class="check" data-v-13b64b57=""
+					><input type="checkbox" name="agree" required="required" data-v-13b64b57="" /><span
+						class="box"
+						data-v-13b64b57=""
+					></span
+					><span class="text" data-v-13b64b57=""
+						>Согласие на обработку персональных данных и с
+						<a href="#" data-v-13b64b57="">Политикой конфиденциальности</a></span
+					></label
+				><button class="submit" type="submit" data-v-13b64b57="">Отправить запрос</button>
+				<p class="done" data-v-13b64b57="">
+					Спасибо! Заявка отправлена, мы свяжемся с вами в ближайшее время.
+				</p>
+			</form>
+		</aside>
+		<aside class="popup subscribe" id="popup-subscribe" data-v-13b64b57="">
+			<button class="close" type="button" aria-label="Закрыть" data-v-13b64b57="">
+				<img
+					src="assets/images/icon-close-white.svg"
+					alt=""
+					width="36"
+					height="36"
+					data-v-13b64b57=""
+				/>
+			</button>
+			<h2 class="title" data-v-13b64b57="">Подписка на рассылку</h2>
+			<p class="lead" data-v-13b64b57="">
+				Подпишитесь на новости и будьте в курсе наших мероприятий и обновлений ПО.
+			</p>
+			<form novalidate="novalidate" data-v-13b64b57="">
+				<div class="fields" data-v-13b64b57="">
+					<input
+						class="field"
+						type="email"
+						name="email"
+						placeholder="Email*"
+						required="required"
+						data-v-13b64b57=""
+					/>
+				</div>
+				<div class="checks" data-v-13b64b57="">
+					<label class="check" data-v-13b64b57=""
+						><input type="checkbox" name="news" data-v-13b64b57="" /><span
+							class="box"
+							data-v-13b64b57=""
+						></span
+						><span class="text" data-v-13b64b57="">Новости компании</span></label
+					><label class="check" data-v-13b64b57=""
+						><input type="checkbox" name="updates" data-v-13b64b57="" /><span
+							class="box"
+							data-v-13b64b57=""
+						></span
+						><span class="text" data-v-13b64b57="">Обновление программного обеспечения</span></label
+					><label class="check" data-v-13b64b57=""
+						><input type="checkbox" name="agree" required="required" data-v-13b64b57="" /><span
+							class="box"
+							data-v-13b64b57=""
+						></span
+						><span class="text" data-v-13b64b57=""
+							>Согласие на обработку персональных данных и с
+							<a href="#" data-v-13b64b57="">Политикой конфиденциальности</a></span
+						></label
+					>
+				</div>
+				<button class="submit" type="submit" data-v-13b64b57="">Отправить запрос</button>
+				<p class="done" data-v-13b64b57="">Спасибо! Вы подписаны на рассылку.</p>
+			</form>
+		</aside>
+		<script src="assets/components.js"></script>
+		<script>
+			// Компонент: src\components\Registration.vue
+
+			(() => {
+				const registration = document.querySelector(".registration");
+
+				if (registration) {
+					const curtain = registration.querySelector(".curtain");
+					const form = registration.querySelector("form");
+					const close = () => {
+						registration.classList.remove("open");
+						document.body.classList.remove("lock");
+					};
+
+					const open = () => {
+						registration.classList.add("open");
+						document.body.classList.add("lock");
+					};
+
+					document.addEventListener("click", (event) => {
+						const trigger = event.target.closest("[data-registration]");
+
+						if (trigger) {
+							event.preventDefault();
+							open();
+						}
+					});
+
+					curtain.addEventListener("click", close);
+					registration.querySelector(".close").addEventListener("click", close);
+
+					document.addEventListener("keydown", (event) => {
+						if (event.key === "Escape" && registration.classList.contains("open")) close();
+					});
+
+					registration.querySelectorAll("select").forEach((select) => {
+						select.addEventListener("change", () => {
+							select.classList.toggle("filled", Boolean(select.value));
+						});
+					});
+
+					form.addEventListener("submit", (event) => {
+						event.preventDefault();
+
+						if (!form.checkValidity()) {
+							form.reportValidity();
+							return;
+						}
+
+						registration.querySelector(".done").classList.add("show");
+						form.reset();
+						form
+							.querySelectorAll("select")
+							.forEach((select) => select.classList.toggle("filled", Boolean(select.value)));
+					});
+				}
+			})();
+		</script>
+	</body>
+</html>
