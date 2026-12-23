@@ -1,6 +1,6 @@
 <template lang="pug">
 	section.hero
-		img.bg.full(src="src/assets/images/hero.webp" alt="" width="1600" height="900")
+		video(src="../../assets/background.mp4" autoplay muted loop) 
 		div.wrap
 			h1.title.intro
 				span.green Помогаем промышленным предприятиям
@@ -44,7 +44,8 @@
 		color: #ffffff
 		overflow: hidden
 
-	.hero .bg
+	.hero video
+		grid-column: full
 		position: absolute
 		inset: 0
 		z-index: 0

@@ -1,5 +1,6 @@
 <template lang="pug">
 	section.cta
+		video(src="../../assets/background.mp4" autoplay muted loop) 
 		div.wrap
 			div.panel.reveal
 				h2 Проанализируем Ваши задачи<br>и предложим решение
@@ -9,6 +10,15 @@
 </template>
 
 <style lang="sass" scoped>
+	video
+		grid-column: full
+		position: absolute
+		top: 0
+		left: 0
+		width: 100%
+		height: 100%
+		object-fit: cover
+		object-position: center center
 	.button
 		display: inline-flex
 		align-items: center
@@ -33,7 +43,6 @@
 	.cta
 		padding: 138px 0
 		color: #ffffff
-		background: linear-gradient(rgba(4, 17, 80, 0.45), rgba(4, 17, 80, 0.45)), #04146b url('assets/images/hero.webp') center / cover no-repeat
 
 	.cta .panel
 		display: flex

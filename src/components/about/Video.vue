@@ -1,3 +1,14 @@
+<script>
+(() => {
+	const banner = document.querySelector('div.banner')
+	const video = banner.querySelector('video')
+	banner.addEventListener('click', event => {
+		banner.classList.toggle('play')
+		banner.classList.contains('play') ? video.play() : video.pause()
+	})
+})()
+</script>
+
 <template lang="pug">
 	section.video
 		div.wrap.reveal
@@ -12,8 +23,14 @@
 				span.tag #УПРАВЛЕНИЕ КАЧЕСТВОМ
 				span.tag #ЭНЕРГОМЕНЕДЖМЕНТ
 				span.tag #КАЛЕНДАРНОЕ ПЛАНИРОВАНИЕ
-			a.banner(href="#" aria-label="Смотреть видео")
-				img(src="src/assets/images/video.webp" alt="Видео о компании ИндаСофт" width="1520" height="855")
+			div.banner
+				div.control
+					img(src="src/assets/images/logo.svg").logo
+					hr
+					div.watch
+						img(src="src/assets/images/icon-play.svg")
+						span Смотреть видео
+				video(src="../../assets/background.mp4" muted loop)
 			div.center
 				a.button.ghost(href="#") Все видео
 </template>
@@ -89,16 +106,67 @@
 		text-transform: uppercase
 
 	.banner
+		cursor: pointer
+		position: relative
 		display: block
 		margin-top: 24px
-		img
-			display: block
+		video
 			width: 100%
-			height: auto
-			aspect-ratio: 1520 / 855
-			object-fit: cover
 			border-radius: 24px
+		div.control
+			display: grid
+			grid-auto-flow: column
+			grid-auto-columns: max-content
+			align-items: center
+			grid-gap: calc(100vw / 30)
+			position: absolute
+			top: 50%
+			left: 50%
+			transform: translate(-50%, -50%)
+			transition: grid-gap 0.5s
+			img.logo
+				width: calc(100vw / 6)
+				min-width: 100px
+			hr
+				width: 1px
+				height: calc(100vw / 10)
+				background: white
+				opacity: 0.5
+			div.watch
+				display: grid
+				grid-auto-flow: column
+				grid-auto-columns: max-content
+				align-items: center
+				grid-gap: calc(100vw / 50)
 
+				img
+					width: calc(100vw / 40)
+					min-width: 16px
+					aspect-ratio: 1 / 1
+
+				span
+					font-weight: 700
+					font-size: 20px
+					line-height: 140%
+					letter-spacing: 0.05em
+					text-transform: uppercase
+					color: white
+					+s(l)
+						font-size: 18px
+					+s(m)
+						font-size: 16px
+					+s(s)
+						font-size: 14px
+					+s(xs)
+						font-size: 12px
+		+h
+			div.control
+				grid-gap: calc(100vw / 20)
+
+		&.play
+			div.control
+				display: none
+	
 	.center
 		margin-top: 48px
 		text-align: center

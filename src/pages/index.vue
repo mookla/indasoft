@@ -24,10 +24,14 @@ import Cta from '../components/index/Cta.vue'
 
 <style lang="sass">
 	.header
-		background: unset !important
 		position: absolute !important
 		top: 0 !important
 		left: 0 !important
 		right: 0 !important
 		z-index: 50 !important
+		video
+			display: none
+	.footer
+		.strip
+			display: none
 </style>

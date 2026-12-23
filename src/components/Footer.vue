@@ -23,7 +23,7 @@ if (footer) {
 <template lang="pug">
 	footer.footer#contacts
 		div.strip.full
-			img(src="src/assets/images/strip.webp" alt="" width="1600" height="67")
+			video(src="../../assets/background.mp4" autoplay muted loop) 
 		div.main
 			div.head
 				a.logo(href="/" aria-label="ИндаСофт")
@@ -131,11 +131,12 @@ if (footer) {
 	.strip
 		height: 67px
 		overflow: hidden
-		img
+		video
 			display: block
 			width: 100%
 			height: 67px
 			object-fit: cover
+			object-position: center top
 			max-width: none
 
 	.main

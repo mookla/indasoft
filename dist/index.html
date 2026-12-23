@@ -51,7 +51,8 @@
 				color: #ffffff;
 				overflow: hidden;
 			}
-			.hero .bg[data-v-0f75e1d4] {
+			.hero video[data-v-0f75e1d4] {
+				grid-column: full;
 				position: absolute;
 				inset: 0;
 				z-index: 0;
@@ -1122,6 +1123,16 @@
 			}
 
 			/* Компонент: src\components\index\Cta.vue */
+			video[data-v-8f536a32] {
+				grid-column: full;
+				position: absolute;
+				top: 0;
+				left: 0;
+				width: 100%;
+				height: 100%;
+				object-fit: cover;
+				object-position: center center;
+			}
 			.button[data-v-8f536a32] {
 				display: inline-flex;
 				align-items: center;
@@ -1151,9 +1162,6 @@
 			.cta[data-v-8f536a32] {
 				padding: 138px 0;
 				color: #ffffff;
-				background:
-					linear-gradient(rgba(4, 17, 80, 0.45), rgba(4, 17, 80, 0.45)),
-					#04146b url("assets/images/hero.webp") center/cover no-repeat;
 			}
 			.cta .panel[data-v-8f536a32] {
 				display: flex;
@@ -1228,17 +1236,29 @@
 
 			/* Компонент: src\pages\index.vue */
 			.header {
-				background: unset !important;
 				position: absolute !important;
 				top: 0 !important;
 				left: 0 !important;
 				right: 0 !important;
 				z-index: 50 !important;
 			}
+			.header video {
+				display: none;
+			}
+			.footer .strip {
+				display: none;
+			}
 		</style>
 	</head>
 	<body>
 		<header class="header" data-v-27cc02d3="">
+			<video
+				src="../../assets/background.mp4"
+				autoplay="autoplay"
+				muted="muted"
+				loop="loop"
+				data-v-27cc02d3=""
+			></video>
 			<div class="bar" data-v-27cc02d3="">
 				<div class="top" data-v-27cc02d3="">
 					<a class="logo" href="/" aria-label="ИндаСофт" data-v-27cc02d3=""
@@ -1665,14 +1685,13 @@
 		</div>
 		<main>
 			<section class="hero" data-v-0f75e1d4="">
-				<img
-					class="bg full"
-					src="assets/images/hero.webp"
-					alt=""
-					width="1600"
-					height="900"
+				<video
+					src="../../assets/background.mp4"
+					autoplay="autoplay"
+					muted="muted"
+					loop="loop"
 					data-v-0f75e1d4=""
-				/>
+				></video>
 				<div class="wrap" data-v-0f75e1d4="">
 					<h1 class="title intro" data-v-0f75e1d4="">
 						<span class="green" data-v-0f75e1d4="">Помогаем промышленным предприятиям</span> превращать
@@ -2400,6 +2419,13 @@
 				</div>
 			</section>
 			<section class="cta" data-v-8f536a32="">
+				<video
+					src="../../assets/background.mp4"
+					autoplay="autoplay"
+					muted="muted"
+					loop="loop"
+					data-v-8f536a32=""
+				></video>
 				<div class="wrap" data-v-8f536a32="">
 					<div class="panel reveal" data-v-8f536a32="">
 						<h2 data-v-8f536a32="">
@@ -2419,7 +2445,13 @@
 		</main>
 		<footer class="footer" id="contacts" data-v-38ff3839="">
 			<div class="strip full" data-v-38ff3839="">
-				<img src="assets/images/strip.webp" alt="" width="1600" height="67" data-v-38ff3839="" />
+				<video
+					src="../../assets/background.mp4"
+					autoplay="autoplay"
+					muted="muted"
+					loop="loop"
+					data-v-38ff3839=""
+				></video>
 			</div>
 			<div class="main" data-v-38ff3839="">
 				<div class="head" data-v-38ff3839="">

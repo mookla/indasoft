@@ -109,6 +109,7 @@ if (header) {
 
 <template lang="pug">
 	header.header
+		video(src="../../assets/background.mp4" autoplay muted loop) 
 		div.bar
 			div.top
 				a.logo(href="/" aria-label="ИндаСофт")
@@ -330,7 +331,17 @@ if (header) {
 	.header
 		position: static
 		color: #ffffff
-		background: #04123f url('assets/images/hero.webp') center top / cover no-repeat
+	
+	video
+		grid-column: full
+		position: absolute
+		top: 0
+		left: 0
+		width: 100%
+		height: 100%
+		object-fit: cover
+		object-position: center center
+		z-index: -1
 
 	.bar
 		padding: 23px 0

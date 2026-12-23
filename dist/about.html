@@ -401,16 +401,84 @@
 				text-transform: uppercase;
 			}
 			.banner[data-v-68ed1663] {
+				cursor: pointer;
+				position: relative;
 				display: block;
 				margin-top: 24px;
 			}
-			.banner img[data-v-68ed1663] {
-				display: block;
+			.banner video[data-v-68ed1663] {
 				width: 100%;
-				height: auto;
-				aspect-ratio: 1520/855;
-				object-fit: cover;
 				border-radius: 24px;
+			}
+			.banner div.control[data-v-68ed1663] {
+				display: grid;
+				grid-auto-flow: column;
+				grid-auto-columns: max-content;
+				align-items: center;
+				grid-gap: 3.3333333333vw;
+				position: absolute;
+				top: 50%;
+				left: 50%;
+				transform: translate(-50%, -50%);
+				transition: grid-gap 0.5s;
+			}
+			.banner div.control img.logo[data-v-68ed1663] {
+				width: 16.6666666667vw;
+				min-width: 100px;
+			}
+			.banner div.control hr[data-v-68ed1663] {
+				width: 1px;
+				height: 10vw;
+				background: white;
+				opacity: 0.5;
+			}
+			.banner div.control div.watch[data-v-68ed1663] {
+				display: grid;
+				grid-auto-flow: column;
+				grid-auto-columns: max-content;
+				align-items: center;
+				grid-gap: 2vw;
+			}
+			.banner div.control div.watch img[data-v-68ed1663] {
+				width: 2.5vw;
+				min-width: 16px;
+				aspect-ratio: 1/1;
+			}
+			.banner div.control div.watch span[data-v-68ed1663] {
+				font-weight: 700;
+				font-size: 20px;
+				line-height: 140%;
+				letter-spacing: 0.05em;
+				text-transform: uppercase;
+				color: white;
+			}
+			@media (max-width: 1280px) {
+				.banner div.control div.watch span[data-v-68ed1663] {
+					font-size: 18px;
+				}
+			}
+			@media (max-width: 960px) {
+				.banner div.control div.watch span[data-v-68ed1663] {
+					font-size: 16px;
+				}
+			}
+			@media (max-width: 640px) {
+				.banner div.control div.watch span[data-v-68ed1663] {
+					font-size: 14px;
+				}
+			}
+			@media (max-width: 480px) {
+				.banner div.control div.watch span[data-v-68ed1663] {
+					font-size: 12px;
+				}
+			}
+			@media (hover: hover) {
+				.banner:hover div.control[data-v-68ed1663] {
+					grid-gap: 5vw;
+				}
+			}
+			.banner.play div.control[data-v-68ed1663] {
+				display: none;
 			}
 			.center[data-v-68ed1663] {
 				margin-top: 48px;
@@ -1259,6 +1327,13 @@
 	</head>
 	<body>
 		<header class="header" data-v-27cc02d3="">
+			<video
+				src="../../assets/background.mp4"
+				autoplay="autoplay"
+				muted="muted"
+				loop="loop"
+				data-v-27cc02d3=""
+			></video>
 			<div class="bar" data-v-27cc02d3="">
 				<div class="top" data-v-27cc02d3="">
 					<a class="logo" href="/" aria-label="ИндаСофт" data-v-27cc02d3=""
@@ -1868,14 +1943,18 @@
 						><span class="tag" data-v-68ed1663="">#ЭНЕРГОМЕНЕДЖМЕНТ</span
 						><span class="tag" data-v-68ed1663="">#КАЛЕНДАРНОЕ ПЛАНИРОВАНИЕ</span>
 					</div>
-					<a class="banner" href="#" aria-label="Смотреть видео" data-v-68ed1663=""
-						><img
-							src="assets/images/video.webp"
-							alt="Видео о компании ИндаСофт"
-							width="1520"
-							height="855"
-							data-v-68ed1663=""
-					/></a>
+					<div class="banner" data-v-68ed1663="">
+						<div class="control" data-v-68ed1663="">
+							<img class="logo" src="assets/images/logo.svg" data-v-68ed1663="" />
+							<hr data-v-68ed1663="" />
+							<div class="watch" data-v-68ed1663="">
+								<img src="assets/images/icon-play.svg" data-v-68ed1663="" /><span data-v-68ed1663=""
+									>Смотреть видео</span
+								>
+							</div>
+						</div>
+						<video src="../../assets/background.mp4" muted="muted" loop="loop" data-v-68ed1663=""></video>
+					</div>
 					<div class="center" data-v-68ed1663="">
 						<a class="button ghost" href="#" data-v-68ed1663="">Все видео</a>
 					</div>
@@ -2608,7 +2687,13 @@
 		</main>
 		<footer class="footer" id="contacts" data-v-38ff3839="">
 			<div class="strip full" data-v-38ff3839="">
-				<img src="assets/images/strip.webp" alt="" width="1600" height="67" data-v-38ff3839="" />
+				<video
+					src="../../assets/background.mp4"
+					autoplay="autoplay"
+					muted="muted"
+					loop="loop"
+					data-v-38ff3839=""
+				></video>
 			</div>
 			<div class="main" data-v-38ff3839="">
 				<div class="head" data-v-38ff3839="">
@@ -2909,6 +2994,17 @@
 		</aside>
 		<script src="assets/components.js"></script>
 		<script>
+			// Компонент: src\components\about\Video.vue
+
+			(() => {
+				const banner = document.querySelector("div.banner");
+				const video = banner.querySelector("video");
+				banner.addEventListener("click", (event) => {
+					banner.classList.toggle("play");
+					banner.classList.contains("play") ? video.play() : video.pause();
+				});
+			})();
+
 			// Компонент: src\components\about\Industries.vue
 
 			(() => {
