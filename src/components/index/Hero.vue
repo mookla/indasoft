@@ -1,6 +1,6 @@
 <template lang="pug">
 	section.hero
-		video(src="../../assets/background.mp4" autoplay muted loop) 
+		video(src="src/assets/background.mp4" autoplay muted loop) 
 		div.wrap
 			h1.title.intro
 				span.green Помогаем промышленным предприятиям
