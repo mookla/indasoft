@@ -23,7 +23,7 @@ if (footer) {
 <template lang="pug">
 	footer.footer#contacts
 		div.strip.full
-			video(src="../../assets/background.mp4" autoplay muted loop) 
+			video(src="src/assets/background.mp4" autoplay muted loop) 
 		div.main
 			div.head
 				a.logo(href="/" aria-label="ИндаСофт")

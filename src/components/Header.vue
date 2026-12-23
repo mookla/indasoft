@@ -109,7 +109,7 @@ if (header) {
 
 <template lang="pug">
 	header.header
-		video(src="../../assets/background.mp4" autoplay muted loop) 
+		video(src="src/assets/background.mp4" autoplay muted loop) 
 		div.bar
 			div.top
 				a.logo(href="/" aria-label="ИндаСофт")

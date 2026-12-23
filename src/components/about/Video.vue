@@ -30,7 +30,7 @@
 					div.watch
 						img(src="src/assets/images/icon-play.svg")
 						span Смотреть видео
-				video(src="../../assets/background.mp4" muted loop)
+				video(src="src/assets/background.mp4" muted loop)
 			div.center
 				a.button.ghost(href="#") Все видео
 </template>
