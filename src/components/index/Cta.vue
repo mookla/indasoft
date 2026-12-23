@@ -1,6 +1,6 @@
 <template lang="pug">
 	section.cta
-		video(src="../../assets/background.mp4" autoplay muted loop) 
+		video(src="src/assets/background.mp4" autoplay muted loop) 
 		div.wrap
 			div.panel.reveal
 				h2 Проанализируем Ваши задачи<br>и предложим решение
