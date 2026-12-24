@@ -226,7 +226,7 @@
 			padding: 48px 0
 			border-radius: 24px 24px 0 0
 		.contact .title
-			font-size: 26px
+			font-size: 32px
 		.form
 			margin-top: 28px
 		.fields

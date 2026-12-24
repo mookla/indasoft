@@ -192,7 +192,7 @@
 		.history .wrap
 			display: block
 		.titlebox h2
-			font-size: 32px
+			font-size: 26px
 		.timeline
 			margin-top: 40px
 			background-size: 24px 100%
@@ -218,7 +218,7 @@
 		.head
 			gap: 8px
 		.year
-			font-size: 28px
+			font-size: 32px
 		.tag
 			height: auto
 			min-height: 36px

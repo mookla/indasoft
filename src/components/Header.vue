@@ -401,7 +401,7 @@ if (header) {
 			align-items: center
 			gap: 24px
 			height: 91px
-			padding: 23px 40px
+			padding: 23px 0
 		.top
 			display: contents
 		.logo
@@ -1019,7 +1019,7 @@ if (header) {
 		.header.stuck
 			.bar
 				gap: 16px
-				padding: 20px 24px
+				padding: 20px 0
 			.menu .link
 				padding: 0 8px
 				font-size: 14px
@@ -1052,7 +1052,7 @@ if (header) {
 			.bar
 				grid-template-columns: 150px minmax(0, 1fr) auto
 				gap: 10px
-				padding: 16px
+				padding: 16px 0
 			.logo img
 				width: 150px
 				height: 37px

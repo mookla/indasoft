@@ -190,9 +190,12 @@
 			letter-spacing: 0.5px
 		.banner
 			margin-top: 24px
-			img
-				aspect-ratio: 328 / 208
+			video
 				border-radius: 16px
+			div.control
+				img.logo
+					width: clamp(99px, 27.5vw, 244px)
+					min-width: 0
 		.center
 			margin-top: 32px
 		.button

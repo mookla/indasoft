@@ -37,6 +37,9 @@
 				position: relative;
 				z-index: 1;
 			}
+			.nowrap[data-v-df1ac3a7] {
+				white-space: nowrap;
+			}
 			.crumbs[data-v-df1ac3a7] {
 				display: flex;
 				align-items: center;
@@ -128,12 +131,12 @@
 				}
 				.hero .title[data-v-df1ac3a7] {
 					margin-top: 24px;
-					font-size: 32px;
+					font-size: 36px;
 					line-height: 115%;
 				}
 				.hero .lead[data-v-df1ac3a7] {
 					margin-top: 16px;
-					font-size: 18px;
+					font-size: 22px;
 					line-height: 130%;
 				}
 			}
@@ -952,6 +955,8 @@
 				justify-content: center;
 				width: 100%;
 				height: 64px;
+				min-height: 64px;
+				flex-shrink: 0;
 				margin-top: 8px;
 				border-radius: 12px;
 				background: var(--green);
@@ -1077,6 +1082,7 @@
 				.submit[data-v-4a2b7d67] {
 					flex-shrink: 0;
 					height: 56px;
+					min-height: 56px;
 					margin-top: 12px;
 					font-size: 18px;
 				}
@@ -1673,7 +1679,9 @@
 							data-v-df1ac3a7=""
 						/><span data-v-df1ac3a7="">К списку семинаров</span></a
 					>
-					<h1 class="title intro" data-v-df1ac3a7="">Управление производством I–DS/PC</h1>
+					<h1 class="title intro" data-v-df1ac3a7="">
+						Управление производством <span class="nowrap" data-v-df1ac3a7="">I–DS/PC</span>
+					</h1>
 					<p class="lead intro" data-v-df1ac3a7="">
 						Построение системы автоматизации процессов управления производством.<br
 							data-v-df1ac3a7=""

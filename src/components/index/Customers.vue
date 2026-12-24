@@ -9,7 +9,8 @@
 	new window.Swiper(box.querySelector('.swiper'), {
 		slidesPerView: 'auto',
 		centeredSlides: true,
-		spaceBetween: 16,
+		spaceBetween: -1,
+		loop: true,
 		speed: 600,
 		navigation: {
 			prevEl: wrap.querySelector('.prev'),
@@ -222,7 +223,7 @@
 		.slide
 			width: 280px
 			height: auto
-			aspect-ratio: 304 / 240
+			aspect-ratio: 280 / 200
 			flex-shrink: 0
 		.center
 			margin-top: 32px

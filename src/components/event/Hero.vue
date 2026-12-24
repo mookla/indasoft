@@ -11,7 +11,7 @@
 			a.back.intro(href="/training")
 				img(src="src/assets/images/icon-arrow-left.svg" alt="" width="24" height="24")
 				span К списку семинаров
-			h1.title.intro Управление производством I–DS/PC
+			h1.title.intro Управление производством <span class="nowrap">I–DS/PC</span>
 			p.lead.intro Построение системы автоматизации процессов управления производством.<br>Первичный производственный учет
 </template>
 
@@ -36,6 +36,9 @@
 	.hero .wrap
 		position: relative
 		z-index: 1
+
+	.nowrap
+		white-space: nowrap
 
 	.crumbs
 		display: flex
@@ -116,10 +119,10 @@
 			display: none
 		.hero .title
 			margin-top: 24px
-			font-size: 32px
+			font-size: 36px
 			line-height: 115%
 		.hero .lead
 			margin-top: 16px
-			font-size: 18px
+			font-size: 22px
 			line-height: 130%
 </style>

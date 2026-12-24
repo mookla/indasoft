@@ -746,8 +746,11 @@
 				}
 				.ecosystem .heading[data-v-b3e719db] {
 					max-width: none;
-					padding: 0 0 24px;
-					font-size: 32px;
+					padding: 0 0 20px;
+					font-size: 26px;
+				}
+				.ecosystem .row.first .cell[data-v-b3e719db] {
+					border-top: 0;
 				}
 				.ecosystem .cell[data-v-b3e719db] {
 					padding: 24px 0;
@@ -760,8 +763,12 @@
 				.ecosystem .top[data-v-b3e719db] {
 					padding-top: 0;
 				}
+				.ecosystem .top img[data-v-b3e719db] {
+					width: 42px;
+					height: 42px;
+				}
 				.ecosystem .text[data-v-b3e719db] {
-					margin-top: 20px;
+					margin-top: 16px;
 					padding-bottom: 0;
 					font-size: 18px;
 				}
@@ -1236,7 +1243,7 @@
 				.slide[data-v-5f2b7677] {
 					width: 280px;
 					height: auto;
-					aspect-ratio: 304/240;
+					aspect-ratio: 280/200;
 					flex-shrink: 0;
 				}
 				.center[data-v-5f2b7677] {
@@ -1338,12 +1345,14 @@
 				.cta .panel[data-v-8f536a32] {
 					flex-direction: column;
 					align-items: stretch;
-					gap: 24px;
-					padding: 24px;
+					gap: 16px;
+					padding: 20px;
 					border-radius: 24px;
 				}
 				.cta h2[data-v-8f536a32] {
-					font-size: 28px;
+					font-size: 22px;
+					font-weight: 500;
+					line-height: 120%;
 				}
 				.cta .side[data-v-8f536a32] {
 					width: 100%;
@@ -1355,7 +1364,7 @@
 					width: 100%;
 					min-width: 0;
 					min-height: 56px;
-					margin-top: 20px;
+					margin-top: 24px;
 					font-size: 18px;
 				}
 			}
@@ -3248,7 +3257,8 @@
 				new window.Swiper(box.querySelector(".swiper"), {
 					slidesPerView: "auto",
 					centeredSlides: true,
-					spaceBetween: 16,
+					spaceBetween: -1,
+					loop: true,
 					speed: 600,
 					navigation: {
 						prevEl: wrap.querySelector(".prev"),

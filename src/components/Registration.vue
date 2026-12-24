@@ -541,6 +541,8 @@ if (registration) {
 		justify-content: center
 		width: 100%
 		height: 64px
+		min-height: 64px
+		flex-shrink: 0
 		margin-top: 8px
 		border-radius: 12px
 		background: var(--green)
@@ -646,6 +648,7 @@ if (registration) {
 		.submit
 			flex-shrink: 0
 			height: 56px
+			min-height: 56px
 			margin-top: 12px
 			font-size: 18px
 		.note

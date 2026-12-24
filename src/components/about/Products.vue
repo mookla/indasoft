@@ -204,17 +204,19 @@
 			padding: 48px 0 48px
 		.products .heading
 			margin-top: 24px
-			font-size: 28px
+			max-width: 280px
+			font-size: 26px
 		.products .lead
 			margin-top: 16px
 			font-size: 16px
 		.catalog
-			margin-top: 32px
+			margin-top: 20px
 		.group
-			padding: 20px 16px
+			padding: 16px
 			background: var(--card)
 		.caption
 			font-size: 18px
+			font-weight: 500
 		.items
 			grid-template-columns: 1fr
 			gap: 8px
@@ -224,7 +226,7 @@
 			align-items: center
 			gap: 12px
 			height: auto
-			min-height: 88px
+			min-height: 0
 			padding: 18px 20px
 			background: rgba(255, 255, 255, 0.85)
 		.code
@@ -237,7 +239,7 @@
 			width: 100%
 			margin-top: 8px
 		.wide
-			min-height: 60px
+			min-height: 0
 			padding: 16px 20px
 			font-size: 16px
 			background: rgba(237, 243, 250, 0.85)

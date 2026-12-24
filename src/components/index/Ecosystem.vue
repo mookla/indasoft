@@ -117,8 +117,10 @@
 				display: none
 		.ecosystem .heading
 			max-width: none
-			padding: 0 0 24px
-			font-size: 32px
+			padding: 0 0 20px
+			font-size: 26px
+		.ecosystem .row.first .cell
+			border-top: 0
 		.ecosystem .cell
 			padding: 24px 0
 			border-top: 1px solid var(--border)
@@ -127,8 +129,11 @@
 			border-left: 0
 		.ecosystem .top
 			padding-top: 0
+			img
+				width: 42px
+				height: 42px
 		.ecosystem .text
-			margin-top: 20px
+			margin-top: 16px
 			padding-bottom: 0
 			font-size: 18px
 </style>

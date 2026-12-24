@@ -88,11 +88,13 @@
 		.cta .panel
 			flex-direction: column
 			align-items: stretch
-			gap: 24px
-			padding: 24px
+			gap: 16px
+			padding: 20px
 			border-radius: 24px
 		.cta h2
-			font-size: 28px
+			font-size: 22px
+			font-weight: 500
+			line-height: 120%
 		.cta .side
 			width: 100%
 			p
@@ -101,6 +103,6 @@
 				width: 100%
 				min-width: 0
 				min-height: 56px
-				margin-top: 20px
+				margin-top: 24px
 				font-size: 18px
 </style>

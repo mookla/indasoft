@@ -268,7 +268,7 @@ video[data-v-27cc02d3] {
   align-items: center;
   gap: 24px;
   height: 91px;
-  padding: 23px 40px;
+  padding: 23px 0;
 }
 .header.stuck .top[data-v-27cc02d3] {
   display: contents;
@@ -966,7 +966,7 @@ video[data-v-27cc02d3] {
 }
 .header.stuck .bar[data-v-27cc02d3] {
     gap: 16px;
-    padding: 20px 24px;
+    padding: 20px 0;
 }
 .header.stuck .menu .link[data-v-27cc02d3] {
     padding: 0 8px;
@@ -1008,7 +1008,7 @@ video[data-v-27cc02d3] {
 .header.stuck .bar[data-v-27cc02d3] {
     grid-template-columns: 150px minmax(0, 1fr) auto;
     gap: 10px;
-    padding: 16px;
+    padding: 16px 0;
 }
 .header.stuck .logo img[data-v-27cc02d3] {
     width: 150px;
