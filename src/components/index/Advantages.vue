@@ -37,10 +37,10 @@
 	.advantages
 		position: relative
 		min-height: 1100px
-		padding: 80px 0 60px
+		padding: 80px 0 0
 		overflow: hidden
 		color: #ffffff
-		background: radial-gradient(ellipse 65% 60% at 50% 58%, #2368e6 0%, #124bc6 40%, #082f90 74%, #041c62 100%)
+		background: radial-gradient(ellipse 85% 100% at 55% 38%, #0040d0 0%, #0040d0 48%, #002e95 100%)
 
 	.advantages .art
 		position: absolute
@@ -62,7 +62,8 @@
 		text-align: center
 
 	.advantages .heading
-		margin-top: 32px
+		max-width: 800px
+		margin: 32px auto 0
 		font-family: "Manrope", sans-serif
 		font-size: 48px
 		font-weight: 700
@@ -74,7 +75,7 @@
 	.advantages .cards
 		position: relative
 		height: 691px
-		margin-top: 100px
+		margin-top: 80px
 
 	.advantages .card
 		position: absolute
@@ -101,16 +102,16 @@
 			letter-spacing: 0.3px
 		&.one
 			top: 0
-			left: 50px
+			left: 90px
 		&.two
 			top: 286px
-			left: 50px
+			left: 90px
 		&.three
 			top: 117px
-			left: 790px
+			left: 830px
 		&.four
 			top: 403px
-			left: 790px
+			left: 830px
 
 	+s(l)
 		.advantages .heading
@@ -129,26 +130,31 @@
 			font-size: 16px
 		.advantages
 			min-height: 0
-			padding: 56px 0 0
+			padding: 48px 0
 		.advantages .heading
 			margin-top: 24px
-			font-size: 28px
+			font-size: 26px
 		.advantages .cards
 			height: auto
 			display: grid
-			gap: 16px
-			margin-top: 36px
-			padding-bottom: 150px
+			gap: 8px
+			margin-top: 32px
+			padding-bottom: 0
 		.advantages .card
 			position: static
 			width: 100%
 			min-height: 0
-			padding: 24px
+			padding: 20px
 			h3
-				font-size: 20px
+				font-size: 18px
+				font-weight: 500
+				line-height: 120%
 			p
-				margin-top: 12px
-				font-size: 15px
+				margin-top: 16px
+				font-size: 14px
+				font-weight: 400
+				line-height: 140%
+				color: rgba(255, 255, 255, 0.8)
 		.advantages .art
 			width: 720px
 			max-width: none

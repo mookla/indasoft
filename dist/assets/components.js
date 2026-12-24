@@ -41,6 +41,29 @@ if (header) {
 
 	const desktop = window.matchMedia('(min-width: 961px)')
 
+	const toggleStuck = () => {
+		if (!desktop.matches) {
+			header.classList.remove('stuck')
+			document.body.style.paddingTop = ''
+			return
+		}
+
+		if (window.scrollY > 140) {
+			if (!header.classList.contains('stuck')) {
+				const position = getComputedStyle(header).position
+				if (position !== 'absolute') document.body.style.paddingTop = header.offsetHeight + 'px'
+				header.classList.add('stuck')
+			}
+		} else {
+			header.classList.remove('stuck')
+			document.body.style.paddingTop = ''
+		}
+	}
+
+	window.addEventListener('scroll', toggleStuck, { passive: true })
+	window.addEventListener('resize', toggleStuck)
+	toggleStuck()
+
 	items.forEach(item => {
 		const link = item.querySelector('.link')
 

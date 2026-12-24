@@ -25,12 +25,29 @@
 				h2.title Обратиться к нам
 				form.form(novalidate)
 					div.fields
-						input.field(type="text" name="company" placeholder="Компания*" required)
-						input.field(type="text" name="name" placeholder="Имя*" required)
-						input.field(type="tel" name="phone" placeholder="Телефон*" required)
-						input.field(type="email" name="email" placeholder="E-mail*" required)
-						input.field.full(type="text" name="position" placeholder="Должность*" required)
-						textarea.field.full.area(name="message" placeholder="Сообщение")
+						label.fieldwrap
+							input.field(type="text" name="company" placeholder="Компания*" aria-label="Компания*" required)
+							span.hint Компания
+								i *
+						label.fieldwrap
+							input.field(type="text" name="name" placeholder="Имя*" aria-label="Имя*" required)
+							span.hint Имя
+								i *
+						label.fieldwrap
+							input.field(type="tel" name="phone" placeholder="Телефон*" aria-label="Телефон*" required)
+							span.hint Телефон
+								i *
+						label.fieldwrap
+							input.field(type="email" name="email" placeholder="E-mail*" aria-label="E-mail*" required)
+							span.hint E-mail
+								i *
+						label.fieldwrap.full
+							input.field.full(type="text" name="position" placeholder="Должность*" aria-label="Должность*" required)
+							span.hint Должность
+								i *
+						label.fieldwrap.full
+							textarea.field.full.area(name="message" placeholder="Сообщение" aria-label="Сообщение")
+							span.hint Сообщение
 					div.actions
 						label.check
 							input(type="checkbox" name="agree" required)
@@ -69,6 +86,38 @@
 		display: grid
 		grid-template-columns: repeat(2, minmax(0, 1fr))
 		gap: 16px
+
+	.fieldwrap
+		position: relative
+		display: block
+		width: 100%
+		&.full
+			grid-column: 1 / -1
+		.hint
+			position: absolute
+			left: 16px
+			top: 50%
+			display: flex
+			gap: 1px
+			transform: translateY(-50%)
+			font-family: "Manrope", sans-serif
+			font-size: 16px
+			font-weight: 400
+			line-height: 140%
+			color: var(--muted)
+			pointer-events: none
+			i
+				font-style: normal
+				color: #ff3b30
+		.field
+			&::placeholder
+				color: transparent
+			&:focus + .hint,
+			&:not(:placeholder-shown) + .hint
+				display: none
+		.area + .hint
+			top: 15px
+			transform: none
 
 	.field
 		width: 100%

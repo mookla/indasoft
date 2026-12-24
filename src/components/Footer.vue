@@ -346,7 +346,7 @@ if (footer) {
 			margin-top: 0
 		.toggle
 			min-height: 42px
-			font-size: 20px
+			font-size: 22px
 			pointer-events: auto
 			&::after
 				display: block
@@ -357,6 +357,9 @@ if (footer) {
 				border-bottom: 1.5px solid #ffffff
 				transform: rotate(45deg)
 				transition: transform 0.2s
+			&:last-child
+				&:after
+					display: none
 		.group.active .toggle::after
 			transform: rotate(-135deg)
 			margin-top: 6px
@@ -366,7 +369,7 @@ if (footer) {
 			margin: 6px 0 14px
 			a
 				padding: 5px 0
-				font-size: 14px
+				font-size: 16px
 		.group.active .links
 			display: grid
 		.line

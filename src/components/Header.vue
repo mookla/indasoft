@@ -13,6 +13,29 @@ if (header) {
 
 	const desktop = window.matchMedia('(min-width: 961px)')
 
+	const toggleStuck = () => {
+		if (!desktop.matches) {
+			header.classList.remove('stuck')
+			document.body.style.paddingTop = ''
+			return
+		}
+
+		if (window.scrollY > 140) {
+			if (!header.classList.contains('stuck')) {
+				const position = getComputedStyle(header).position
+				if (position !== 'absolute') document.body.style.paddingTop = header.offsetHeight + 'px'
+				header.classList.add('stuck')
+			}
+		} else {
+			header.classList.remove('stuck')
+			document.body.style.paddingTop = ''
+		}
+	}
+
+	window.addEventListener('scroll', toggleStuck, { passive: true })
+	window.addEventListener('resize', toggleStuck)
+	toggleStuck()
+
 	items.forEach(item => {
 		const link = item.querySelector('.link')
 
@@ -109,11 +132,12 @@ if (header) {
 
 <template lang="pug">
 	header.header
-		video(src="src/assets/background.mp4" autoplay muted loop) 
+		video(src="src/assets/background.mp4" autoplay muted loop)
 		div.bar
 			div.top
 				a.logo(href="/" aria-label="ИндаСофт")
-					img(src="src/assets/images/logo.svg" alt="ИндаСофт" width="179" height="44")
+					img.light-logo(src="src/assets/images/logo.svg" alt="ИндаСофт" width="179" height="44")
+					img.dark-logo(src="src/assets/images/logo-dark.svg" alt="ИндаСофт" width="179" height="44")
 				div.contacts
 					a.phone(href="tel:+74993009987")
 						include ../assets/images/icon-phone.svg
@@ -159,7 +183,7 @@ if (header) {
 									a(href="#") Лицензионное соглашение
 							div.promo
 								div.poster
-									span i
+									img(src="src/assets/images/menu-company.png" alt="" width="252" height="282")
 								div.text
 									p.heading Семинар «Контроль качества I-DS/LDS»
 									p.note Построение системы автоматизации контроля качества и внутрилабораторного контроля. 5 дней, онлайн и очно.
@@ -228,10 +252,18 @@ if (header) {
 								a(href="#") Добыча газа
 								a(href="#") Транспорт газа
 								a(href="#") Переработка газа
-								a(href="#") Реализация газа
+								p.caption Транспорт
+								a(href="#") Электрический транспорт
+								a(href="#") Воздушный транспорт
+							div.column
 								p.caption Химическая промышленность
-								a(href="#") Производство минеральных удобрений
+								a(href="#") Добыча и обогащение
+								a(href="#") Производство компонентов
 								a(href="#") Нефтехимия
+								a(href="#") Производство минеральных удобрений
+								a(href="#") Производство шин
+								a(href="#") Производство пластиков
+								a(href="#") Содовая промышленность
 					a.link(href="/training") Тренинг-центр
 					div.item
 						button.link(type="button") Медиацентр
@@ -247,7 +279,7 @@ if (header) {
 									a(href="#") Видео
 							div.promo
 								div.poster
-									span i
+									img(src="src/assets/images/menu-media.png" alt="" width="252" height="282")
 								div.text
 									p.heading Изменения в ПО Цифровые сервисы I-DS за 2 квартал 2026 года
 									p.note Изменения в системных и базовых цифровых сервисах I-DS, а так же прикладных цифровых сервисах группы «Управление производством» I-DS/PC за 2 квартал 2026 года.
@@ -311,7 +343,6 @@ if (header) {
 				a.entry(href="/training") Тренинг-центр
 				div.group
 					button.entry(type="button") Медиацентр
-						img.chevron(src="src/assets/images/icon-chevron.svg" alt="" width="16" height="16")
 					div.sub
 						a(href="#") Онлайн- и офлайн- мероприятия
 						a(href="#") Записи прошедших вебинаров
@@ -324,14 +355,15 @@ if (header) {
 				img(src="src/assets/images/icon-phone.svg" alt="" width="24" height="24")
 				span +7 499 300-99-87
 			a.mail(href="mailto:info@indusoft.ru" aria-label="Написать на почту")
-				img(src="src/assets/images/icon-mail.svg" alt="" width="44" height="44")
+				img(src="src/assets/images/icon-mail.svg" alt="" width="24" height="24")
 </template>
 
 <style lang="sass" scoped>
 	.header
-		position: static
+		position: relative
+		z-index: 100
 		color: #ffffff
-	
+
 	video
 		grid-column: full
 		position: absolute
@@ -345,6 +377,74 @@ if (header) {
 
 	.bar
 		padding: 23px 0
+
+	.dark-logo
+		display: none
+
+	.header.stuck
+		position: fixed !important
+		top: 0 !important
+		left: 0 !important
+		right: 0 !important
+		z-index: 200 !important
+		background: #ffffff !important
+		color: var(--dark)
+		border-bottom: 1px solid var(--bg)
+		video
+			opacity: 0
+			pointer-events: none
+		.header-bg
+			display: none
+		.bar
+			display: grid
+			grid-template-columns: 179px minmax(0, 1fr) auto
+			align-items: center
+			gap: 24px
+			height: 91px
+			padding: 23px 40px
+		.top
+			display: contents
+		.logo
+			grid-column: 1
+			grid-row: 1
+			.light-logo
+				display: none
+			.dark-logo
+				display: block
+		.contacts
+			grid-column: 3
+			grid-row: 1
+			gap: 30px
+			margin-left: 0
+		.city
+			display: none
+		.phone
+			color: var(--dark)
+			svg
+				path
+					fill: var(--green)
+		.mail
+			border-color: var(--border)
+			svg
+				path
+					fill: var(--green)
+		.bottom
+			grid-column: 2
+			grid-row: 1
+			margin-top: 0
+			gap: 0
+		.menu
+			flex-wrap: nowrap
+		.aside
+			display: none
+		.menu .link
+			padding: 0 14px
+			color: var(--dark)
+			&:hover
+				background: var(--card)
+		.panel
+			top: 100px
+			max-height: calc(100vh - 120px)
 
 	.top
 		position: relative
@@ -360,6 +460,8 @@ if (header) {
 			display: block
 			width: 179px
 			height: 44px
+		.dark-logo
+			display: none
 
 	.contacts
 		display: flex
@@ -577,26 +679,16 @@ if (header) {
 		border-radius: 16px
 
 	.poster
-		display: flex
-		align-items: center
-		justify-content: center
 		flex-shrink: 0
 		width: 252px
 		border-radius: 8px
-		background: linear-gradient(145deg, #9be0b0, #d9f4e2 55%, #f4f7fb)
-		span
-			display: flex
-			align-items: center
-			justify-content: center
-			width: 92px
-			height: 92px
-			border-radius: 18px
-			background: #56d98b
-			box-shadow: 0 14px 0 #2f9e5f, 0 28px 34px rgba(0, 0, 0, 0.25)
-			font-family: "Manrope", sans-serif
-			font-size: 64px
-			font-weight: 700
-			color: #ffffff
+		overflow: hidden
+		background: var(--card)
+		img
+			display: block
+			width: 100%
+			height: 100%
+			object-fit: cover
 
 	.promo .text
 		display: grid
@@ -659,7 +751,7 @@ if (header) {
 
 	.industries
 		display: grid
-		grid-template-columns: repeat(4, 1fr)
+		grid-template-columns: repeat(5, minmax(0, 1fr))
 		gap: 0 24px
 		.column
 			display: grid
@@ -797,9 +889,10 @@ if (header) {
 		width: 100%
 		height: 42px
 		padding: 0
-		font-family: "Manrope", sans-serif
+		font-family: "JetBrains Mono", monospace
 		font-size: 18px
-		font-weight: 600
+		font-weight: 500
+		line-height: 140%
 		letter-spacing: 0.5px
 		color: var(--dark)
 		text-transform: uppercase
@@ -820,9 +913,11 @@ if (header) {
 		width: 100%
 		min-height: 42px
 		padding: 0
-		font-family: "Manrope", sans-serif
+		font-family: "JetBrains Mono", monospace
 		font-size: 18px
-		font-weight: 600
+		font-weight: 500
+		line-height: 140%
+		letter-spacing: 0.5px
 		text-align: left
 		color: var(--dark)
 
@@ -878,9 +973,16 @@ if (header) {
 			img
 				filter: brightness(0)
 		.mail
+			display: grid
+			align-items: center
+			justify-items: center
 			width: 44px
 			height: 44px
+			border: 1px solid var(--dark)
+			border-radius: 12px
 			img
+				width: 24px
+				height: 24px
 				filter: brightness(0)
 
 	+s(l)
@@ -894,10 +996,76 @@ if (header) {
 			width: calc(100vw - 80px)
 		.products
 			grid-template-columns: 1fr 1fr
-		.company .columns
-			grid-template-columns: repeat(2, minmax(0, 1fr))
 		.poster
 			width: 200px
+
+	@media (max-width: 1475px)
+		.company .columns,
+		.media .columns
+			grid-template-columns: repeat(2, minmax(0, 1fr))
+		.contacts
+			gap: 16px
+		.city
+			margin-left: 16px
+		.search
+			width: 220px
+		.menu .link
+			padding: 0 10px
+			font-size: 15px
+		.bottom
+			gap: 16px
+		.aside
+			gap: 16px
+		.header.stuck
+			.bar
+				gap: 16px
+				padding: 20px 24px
+			.menu .link
+				padding: 0 8px
+				font-size: 14px
+			.contacts
+				gap: 16px
+			.phone
+				font-size: 16px
+
+	@media (max-width: 1260px)
+		.aside .lang
+			display: none
+		.search
+			width: 180px
+		.menu .link
+			padding: 0 8px
+			font-size: 14px
+		.header.stuck
+			.phone
+				display: none
+			.contacts
+				gap: 0
+
+	@media (max-width: 1080px)
+		.search
+			width: 120px
+		.menu .link
+			padding: 0 5px
+			font-size: 13px
+		.header.stuck
+			.bar
+				grid-template-columns: 150px minmax(0, 1fr) auto
+				gap: 10px
+				padding: 16px
+			.logo img
+				width: 150px
+				height: 37px
+			.menu .link
+				padding: 0 6px
+				font-size: 12px
+
+	@media (max-width: 1000px)
+		.menu .link
+			padding: 0 4px
+			font-size: 12px
+		.search
+			width: 110px
 
 	+s(m)
 		.header

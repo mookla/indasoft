@@ -56,7 +56,7 @@
 		background: #ffffff
 
 	.solutions .eyebrow
-		margin-top: 20px
+		margin-top: 0
 
 	.solutions .heading
 		max-width: 1200px
@@ -71,7 +71,7 @@
 		display: grid
 		grid-template-columns: repeat(3, minmax(0, 1fr))
 		gap: 32px
-		margin-top: 100px
+		margin-top: 80px
 
 	.solutions .card
 		display: block
@@ -96,10 +96,6 @@
 		font-weight: 500
 		font-size: 18px
 		line-height: 120%
-		overflow: hidden
-		display: -webkit-box
-		-webkit-box-orient: vertical
-		-webkit-line-clamp: 2
 		color: var(--dark)
 
 	.solutions .arrow
@@ -140,8 +136,12 @@
 			height: 200px
 			aspect-ratio: unset
 		.solutions .foot
-			margin-top: 12px
-			gap: 16px
+			margin-top: 10px
+			padding: 0 10px
+			gap: 8px
 		.solutions .text
 			font-size: 16px
+		.solutions .arrow
+			width: 24px
+			height: 24px
 </style>

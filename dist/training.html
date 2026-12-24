@@ -20,14 +20,14 @@
 				color: var(--green);
 			}
 			.hero[data-v-feba175c] {
-				padding-top: 184px;
-				padding-bottom: 60px;
+				padding-top: 40px;
+				padding-bottom: 80px;
 				background: var(--bg);
 			}
 			.crumbs[data-v-feba175c] {
 				display: flex;
 				align-items: center;
-				gap: 8px;
+				gap: 6px;
 				font-family: "JetBrains Mono", monospace;
 				font-size: 16px;
 				font-weight: 400;
@@ -41,7 +41,7 @@
 				height: 16px;
 			}
 			.hero .title[data-v-feba175c] {
-				margin-top: 34px;
+				margin-top: 40px;
 				font-family: "Jura", sans-serif;
 				font-size: 50px;
 				font-weight: 700;
@@ -66,18 +66,18 @@
 			}
 			@media (max-width: 960px) {
 				.hero[data-v-feba175c] {
-					padding-top: 172px;
-					padding-bottom: 40px;
+					padding-top: 24px;
+					padding-bottom: 32px;
 				}
 				.crumbs[data-v-feba175c] {
 					font-size: 13px;
 				}
 				.hero .title[data-v-feba175c] {
 					margin-top: 24px;
-					font-size: 32px;
+					font-size: 36px;
 				}
 				.hero .lead[data-v-feba175c] {
-					margin-top: 24px;
+					margin-top: 8px;
 					font-size: 18px;
 				}
 			}
@@ -242,8 +242,8 @@
 			}
 			.grouphead .icon img[data-v-b04bebe9] {
 				display: block;
-				width: 9px;
-				height: 18px;
+				width: 28px;
+				height: 28px;
 				transition: transform 0.25s;
 			}
 			@media (hover: hover) {
@@ -423,26 +423,35 @@
 					height: 32px;
 					border-radius: 8px;
 				}
+				.grouphead .icon img[data-v-b04bebe9] {
+					width: 16px;
+					height: 16px;
+				}
 				.grouphead .title[data-v-b04bebe9] {
 					font-size: 18px;
-					line-height: 130%;
+					line-height: 120%;
+					letter-spacing: 0;
 				}
 				.courses[data-v-b04bebe9] {
 					margin-top: 20px;
 					gap: 10px;
 				}
 				.coursehead[data-v-b04bebe9] {
-					padding: 20px 20px 16px;
+					padding: 16px;
 				}
 				.coursehead .code[data-v-b04bebe9] {
 					font-size: 14px;
+					line-height: 120%;
 				}
 				.coursehead .title[data-v-b04bebe9] {
 					margin-top: 6px;
 					font-size: 16px;
+					font-weight: 500;
+					line-height: 120%;
+					letter-spacing: 0;
 				}
 				.coursebody[data-v-b04bebe9] {
-					padding: 18px 20px 24px;
+					padding: 16px;
 				}
 				.coursebody .label[data-v-b04bebe9] {
 					font-size: 14px;
@@ -452,20 +461,23 @@
 					margin-top: 16px;
 				}
 				.date[data-v-b04bebe9] {
-					height: 36px;
-					padding: 0 12px;
+					height: 32px;
+					padding: 5px 8px;
 					font-size: 16px;
 				}
 				.year[data-v-b04bebe9] {
+					display: inline-flex;
+					align-items: center;
+					height: 32px;
 					font-size: 14px;
-					padding: 0 4px;
+					padding: 5px 8px;
 				}
 				.link[data-v-b04bebe9] {
 					justify-content: space-between;
 					width: 100%;
 					gap: 12px;
-					margin-top: 28px;
-					font-size: 15px;
+					margin-top: 24px;
+					font-size: 14px;
 				}
 				.schedule .note[data-v-b04bebe9] {
 					margin-top: 32px;
@@ -486,7 +498,19 @@
 			<div class="bar" data-v-27cc02d3="">
 				<div class="top" data-v-27cc02d3="">
 					<a class="logo" href="/" aria-label="ИндаСофт" data-v-27cc02d3=""
-						><img src="assets/images/logo.svg" alt="ИндаСофт" width="179" height="44" data-v-27cc02d3=""
+						><img
+							class="light-logo"
+							src="assets/images/logo.svg"
+							alt="ИндаСофт"
+							width="179"
+							height="44"
+							data-v-27cc02d3="" /><img
+							class="dark-logo"
+							src="assets/images/logo-dark.svg"
+							alt="ИндаСофт"
+							width="179"
+							height="44"
+							data-v-27cc02d3=""
 					/></a>
 					<div class="contacts" data-v-27cc02d3="">
 						<a class="phone" href="tel:+74993009987" data-v-27cc02d3=""
@@ -590,7 +614,15 @@
 									</div>
 								</div>
 								<div class="promo" data-v-27cc02d3="">
-									<div class="poster" data-v-27cc02d3=""><span data-v-27cc02d3="">i</span></div>
+									<div class="poster" data-v-27cc02d3="">
+										<img
+											src="assets/images/menu-company.png"
+											alt=""
+											width="252"
+											height="282"
+											data-v-27cc02d3=""
+										/>
+									</div>
 									<div class="text" data-v-27cc02d3="">
 										<p class="heading" data-v-27cc02d3="">Семинар «Контроль качества I-DS/LDS»</p>
 										<p class="note" data-v-27cc02d3="">
@@ -701,11 +733,20 @@
 									<p class="caption" data-v-27cc02d3="">Газовая промышленность</p>
 									<a href="#" data-v-27cc02d3="">Добыча газа</a
 									><a href="#" data-v-27cc02d3="">Транспорт газа</a
-									><a href="#" data-v-27cc02d3="">Переработка газа</a
-									><a href="#" data-v-27cc02d3="">Реализация газа</a>
+									><a href="#" data-v-27cc02d3="">Переработка газа</a>
+									<p class="caption" data-v-27cc02d3="">Транспорт</p>
+									<a href="#" data-v-27cc02d3="">Электрический транспорт</a
+									><a href="#" data-v-27cc02d3="">Воздушный транспорт</a>
+								</div>
+								<div class="column" data-v-27cc02d3="">
 									<p class="caption" data-v-27cc02d3="">Химическая промышленность</p>
-									<a href="#" data-v-27cc02d3="">Производство минеральных удобрений</a
-									><a href="#" data-v-27cc02d3="">Нефтехимия</a>
+									<a href="#" data-v-27cc02d3="">Добыча и обогащение</a
+									><a href="#" data-v-27cc02d3="">Производство компонентов</a
+									><a href="#" data-v-27cc02d3="">Нефтехимия</a
+									><a href="#" data-v-27cc02d3="">Производство минеральных удобрений</a
+									><a href="#" data-v-27cc02d3="">Производство шин</a
+									><a href="#" data-v-27cc02d3="">Производство пластиков</a
+									><a href="#" data-v-27cc02d3="">Содовая промышленность</a>
 								</div>
 							</div>
 						</div>
@@ -733,7 +774,15 @@
 									</div>
 								</div>
 								<div class="promo" data-v-27cc02d3="">
-									<div class="poster" data-v-27cc02d3=""><span data-v-27cc02d3="">i</span></div>
+									<div class="poster" data-v-27cc02d3="">
+										<img
+											src="assets/images/menu-media.png"
+											alt=""
+											width="252"
+											height="282"
+											data-v-27cc02d3=""
+										/>
+									</div>
 									<div class="text" data-v-27cc02d3="">
 										<p class="heading" data-v-27cc02d3="">
 											Изменения в ПО Цифровые сервисы I-DS за 2 квартал 2026 года
@@ -869,16 +918,7 @@
 					</div>
 					<a class="entry" href="/training" data-v-27cc02d3="">Тренинг-центр</a>
 					<div class="group" data-v-27cc02d3="">
-						<button class="entry" type="button" data-v-27cc02d3="">
-							Медиацентр<img
-								class="chevron"
-								src="assets/images/icon-chevron.svg"
-								alt=""
-								width="16"
-								height="16"
-								data-v-27cc02d3=""
-							/>
-						</button>
+						<button class="entry" type="button" data-v-27cc02d3="">Медиацентр</button>
 						<div class="sub" data-v-27cc02d3="">
 							<a href="#" data-v-27cc02d3="">Онлайн- и офлайн- мероприятия</a
 							><a href="#" data-v-27cc02d3="">Записи прошедших вебинаров</a
@@ -903,7 +943,7 @@
 					href="mailto:info@indusoft.ru"
 					aria-label="Написать на почту"
 					data-v-27cc02d3=""
-					><img src="assets/images/icon-mail.svg" alt="" width="44" height="44" data-v-27cc02d3=""
+					><img src="assets/images/icon-mail.svg" alt="" width="24" height="24" data-v-27cc02d3=""
 				/></a>
 			</div>
 		</div>
@@ -913,7 +953,7 @@
 					<nav class="crumbs intro" data-v-feba175c="">
 						<a href="/" data-v-feba175c="">Главная</a
 						><img
-							src="assets/images/icon-arrow-right.svg"
+							src="assets/images/icon-chevron-right.svg"
 							alt=""
 							width="16"
 							height="16"
@@ -981,8 +1021,8 @@
 								><img
 									src="assets/images/icon-chevron-right.svg"
 									alt=""
-									width="9"
-									height="18"
+									width="24"
+									height="24"
 									data-v-b04bebe9="" /></span
 							><span class="title" data-v-b04bebe9=""
 								>Комплексные семинары по продуктам компании «ИндаСофт».<br data-v-b04bebe9="" />Цифровые
@@ -1017,7 +1057,7 @@
 										><span class="date" data-v-b04bebe9="">24–28 мар</span>
 									</div>
 									<a class="link" href="/event" data-v-b04bebe9=""
-										><span data-v-b04bebe9="">Программа и регистрация на семинар</span
+										><span data-v-b04bebe9="">Программа и&nbsp;регистрация на&nbsp;семинар</span
 										><img
 											src="assets/images/icon-arrow-green.svg"
 											alt=""
@@ -1031,8 +1071,8 @@
 								<div class="coursehead" data-v-b04bebe9="">
 									<p class="code" data-v-b04bebe9="">Контроль качества I-DS/LDS</p>
 									<h3 class="title" data-v-b04bebe9="">
-										Работа пользователей в системе автоматизации процессов контроля качества и
-										внутрилабораторного контроля
+										Работа пользователей в&nbsp;системе автоматизации процессов контроля качества
+										и&nbsp;внутрилабораторного контроля
 									</h3>
 								</div>
 								<hr class="divider" data-v-b04bebe9="" />
@@ -1044,7 +1084,7 @@
 										><span class="date" data-v-b04bebe9="">28 фев – 03 мар</span>
 									</div>
 									<a class="link" href="/event" data-v-b04bebe9=""
-										><span data-v-b04bebe9="">Программа и регистрация на семинар</span
+										><span data-v-b04bebe9="">Программа и&nbsp;регистрация на&nbsp;семинар</span
 										><img
 											src="assets/images/icon-arrow-green.svg"
 											alt=""
@@ -1058,7 +1098,7 @@
 								<div class="coursehead" data-v-b04bebe9="">
 									<p class="code" data-v-b04bebe9="">Контроль качества I-DS/LDS</p>
 									<h3 class="title" data-v-b04bebe9="">
-										Построение системы автоматизации процессов контроля качества и внутрилабораторного
+										Построение системы автоматизации процессов контроля качества и&nbsp;внутрилабораторного
 										контроля
 									</h3>
 								</div>
@@ -1069,7 +1109,7 @@
 										<span class="date soon" data-v-b04bebe9="">Скоро</span>
 									</div>
 									<a class="link" href="/event" data-v-b04bebe9=""
-										><span data-v-b04bebe9="">Программа и регистрация на семинар</span
+										><span data-v-b04bebe9="">Программа и&nbsp;регистрация на&nbsp;семинар</span
 										><img
 											src="assets/images/icon-arrow-green.svg"
 											alt=""
@@ -1083,7 +1123,7 @@
 								<div class="coursehead" data-v-b04bebe9="">
 									<p class="code" data-v-b04bebe9="">Согласование данных I-DS/DR</p>
 									<h3 class="title" data-v-b04bebe9="">
-										Разработка моделей и построение системы автоматизации сведения материальных балансов
+										Разработка моделей и&nbsp;построение системы автоматизации сведения материальных балансов
 									</h3>
 								</div>
 								<hr class="divider" data-v-b04bebe9="" />
@@ -1093,7 +1133,7 @@
 										<span class="date soon" data-v-b04bebe9="">Скоро</span>
 									</div>
 									<a class="link" href="/event" data-v-b04bebe9=""
-										><span data-v-b04bebe9="">Программа и регистрация на семинар</span
+										><span data-v-b04bebe9="">Программа и&nbsp;регистрация на&nbsp;семинар</span
 										><img
 											src="assets/images/icon-arrow-green.svg"
 											alt=""
@@ -1111,13 +1151,12 @@
 								><img
 									src="assets/images/icon-chevron-right.svg"
 									alt=""
-									width="9"
-									height="18"
+									width="24"
+									height="24"
 									data-v-b04bebe9="" /></span
 							><span class="title" data-v-b04bebe9=""
-								>Специализированные семинары по продуктам компании «ИндаСофт».<br
-									data-v-b04bebe9=""
-								/>Цифровые сервисы I-DS</span
+								>Специализированные семинары по&nbsp;продуктам «ИндаСофт».<br data-v-b04bebe9="" />Цифровые
+								сервисы I-DS</span
 							>
 						</button>
 						<div class="courses" data-v-b04bebe9="">
@@ -1147,7 +1186,7 @@
 										><span class="date" data-v-b04bebe9="">24–28 мар</span>
 									</div>
 									<a class="link" href="/event" data-v-b04bebe9=""
-										><span data-v-b04bebe9="">Программа и регистрация на семинар</span
+										><span data-v-b04bebe9="">Программа и&nbsp;регистрация на&nbsp;семинар</span
 										><img
 											src="assets/images/icon-arrow-green.svg"
 											alt=""
@@ -1161,7 +1200,8 @@
 								<div class="coursehead" data-v-b04bebe9="">
 									<p class="code" data-v-b04bebe9="">Формирование отчётов I-DS/RS</p>
 									<h3 class="title" data-v-b04bebe9="">
-										Разработка отчётов MS Excel, LibreOffice Calc с использованием I-DS/Datalink, SDK, API
+										Разработка отчётов MS Excel, LibreOffice Calc с&nbsp;использованием I-DS/Datalink, SDK,
+										API
 									</h3>
 								</div>
 								<hr class="divider" data-v-b04bebe9="" />
@@ -1179,7 +1219,7 @@
 										><span class="date" data-v-b04bebe9="">28 фев – 03 мар</span>
 									</div>
 									<a class="link" href="/event" data-v-b04bebe9=""
-										><span data-v-b04bebe9="">Программа и регистрация на семинар</span
+										><span data-v-b04bebe9="">Программа и&nbsp;регистрация на&nbsp;семинар</span
 										><img
 											src="assets/images/icon-arrow-green.svg"
 											alt=""
@@ -1192,7 +1232,7 @@
 							<article class="course" data-v-b04bebe9="">
 								<div class="coursehead" data-v-b04bebe9="">
 									<p class="code" data-v-b04bebe9="">Цифровой сервис I-DS/PC-BTM</p>
-									<h3 class="title" data-v-b04bebe9="">Управление партиями и прослеживаемость</h3>
+									<h3 class="title" data-v-b04bebe9="">Управление партиями и&nbsp;прослеживаемость</h3>
 								</div>
 								<hr class="divider" data-v-b04bebe9="" />
 								<div class="coursebody" data-v-b04bebe9="">
@@ -1201,7 +1241,7 @@
 										<span class="date soon" data-v-b04bebe9="">Скоро</span>
 									</div>
 									<a class="link" href="/event" data-v-b04bebe9=""
-										><span data-v-b04bebe9="">Программа и регистрация на семинар</span
+										><span data-v-b04bebe9="">Программа и&nbsp;регистрация на&nbsp;семинар</span
 										><img
 											src="assets/images/icon-arrow-green.svg"
 											alt=""
@@ -1215,7 +1255,7 @@
 								<div class="coursehead" data-v-b04bebe9="">
 									<p class="code" data-v-b04bebe9="">Цифровой сервис I-DS/PC-МОМ</p>
 									<h3 class="title" data-v-b04bebe9="">
-										Управление производственными заданиями и операциями
+										Управление производственными заданиями и&nbsp;операциями
 									</h3>
 								</div>
 								<hr class="divider" data-v-b04bebe9="" />
@@ -1225,7 +1265,7 @@
 										<span class="date soon" data-v-b04bebe9="">Скоро</span>
 									</div>
 									<a class="link" href="/event" data-v-b04bebe9=""
-										><span data-v-b04bebe9="">Программа и регистрация на семинар</span
+										><span data-v-b04bebe9="">Программа и&nbsp;регистрация на&nbsp;семинар</span
 										><img
 											src="assets/images/icon-arrow-green.svg"
 											alt=""
@@ -1239,7 +1279,7 @@
 								<div class="coursehead" data-v-b04bebe9="">
 									<p class="code" data-v-b04bebe9="">Цифровой сервис I-DS/PC-OEE</p>
 									<h3 class="title" data-v-b04bebe9="">
-										Эффективность использования оборудования. Учет простоев оборудования и расчет OEE
+										Эффективность использования оборудования. Учет простоев оборудования и&nbsp;расчет OEE
 									</h3>
 								</div>
 								<hr class="divider" data-v-b04bebe9="" />
@@ -1249,7 +1289,7 @@
 										<span class="date soon" data-v-b04bebe9="">Скоро</span>
 									</div>
 									<a class="link" href="/event" data-v-b04bebe9=""
-										><span data-v-b04bebe9="">Программа и регистрация на семинар</span
+										><span data-v-b04bebe9="">Программа и&nbsp;регистрация на&nbsp;семинар</span
 										><img
 											src="assets/images/icon-arrow-green.svg"
 											alt=""
@@ -1471,46 +1511,65 @@
 			<h2 class="title" data-v-13b64b57="">Обратиться к нам</h2>
 			<form novalidate="novalidate" data-v-13b64b57="">
 				<div class="fields" data-v-13b64b57="">
-					<input
-						class="field"
-						type="text"
-						name="company"
-						placeholder="Компания*"
-						required="required"
-						data-v-13b64b57=""
-					/><input
-						class="field"
-						type="text"
-						name="name"
-						placeholder="Имя*"
-						required="required"
-						data-v-13b64b57=""
-					/><input
-						class="field"
-						type="tel"
-						name="phone"
-						placeholder="Телефон*"
-						required="required"
-						data-v-13b64b57=""
-					/><input
-						class="field"
-						type="email"
-						name="email"
-						placeholder="E-mail*"
-						required="required"
-						data-v-13b64b57=""
-					/><input
-						class="field"
-						type="text"
-						name="position"
-						placeholder="Должность"
-						data-v-13b64b57=""
-					/><textarea
-						class="field message"
-						name="message"
-						placeholder="Сообщение"
-						data-v-13b64b57=""
-					></textarea>
+					<label class="fieldwrap" data-v-13b64b57=""
+						><input
+							class="field"
+							type="text"
+							name="company"
+							placeholder="Компания*"
+							aria-label="Компания*"
+							required="required"
+							data-v-13b64b57=""
+						/><span class="hint" data-v-13b64b57="">Компания<i data-v-13b64b57="">*</i></span></label
+					><label class="fieldwrap" data-v-13b64b57=""
+						><input
+							class="field"
+							type="text"
+							name="name"
+							placeholder="Имя*"
+							aria-label="Имя*"
+							required="required"
+							data-v-13b64b57=""
+						/><span class="hint" data-v-13b64b57="">Имя<i data-v-13b64b57="">*</i></span></label
+					><label class="fieldwrap" data-v-13b64b57=""
+						><input
+							class="field"
+							type="tel"
+							name="phone"
+							placeholder="Телефон*"
+							aria-label="Телефон*"
+							required="required"
+							data-v-13b64b57=""
+						/><span class="hint" data-v-13b64b57="">Телефон<i data-v-13b64b57="">*</i></span></label
+					><label class="fieldwrap" data-v-13b64b57=""
+						><input
+							class="field"
+							type="email"
+							name="email"
+							placeholder="E-mail*"
+							aria-label="E-mail*"
+							required="required"
+							data-v-13b64b57=""
+						/><span class="hint" data-v-13b64b57="">E-mail<i data-v-13b64b57="">*</i></span></label
+					><label class="fieldwrap" data-v-13b64b57=""
+						><input
+							class="field"
+							type="text"
+							name="position"
+							placeholder="Должность"
+							aria-label="Должность"
+							data-v-13b64b57=""
+						/><span class="hint" data-v-13b64b57="">Должность</span></label
+					><label class="fieldwrap" data-v-13b64b57="">
+						<textarea
+							class="field message"
+							name="message"
+							placeholder="Сообщение"
+							aria-label="Сообщение"
+							data-v-13b64b57=""
+						></textarea
+						><span class="hint" data-v-13b64b57="">Сообщение</span></label
+					>
 				</div>
 				<label class="check" data-v-13b64b57=""
 					><input type="checkbox" name="agree" required="required" data-v-13b64b57="" /><span
@@ -1543,14 +1602,17 @@
 			</p>
 			<form novalidate="novalidate" data-v-13b64b57="">
 				<div class="fields" data-v-13b64b57="">
-					<input
-						class="field"
-						type="email"
-						name="email"
-						placeholder="Email*"
-						required="required"
-						data-v-13b64b57=""
-					/>
+					<label class="fieldwrap" data-v-13b64b57=""
+						><input
+							class="field"
+							type="email"
+							name="email"
+							placeholder="Email*"
+							aria-label="Email*"
+							required="required"
+							data-v-13b64b57=""
+						/><span class="hint" data-v-13b64b57="">Email<i data-v-13b64b57="">*</i></span></label
+					>
 				</div>
 				<div class="checks" data-v-13b64b57="">
 					<label class="check" data-v-13b64b57=""

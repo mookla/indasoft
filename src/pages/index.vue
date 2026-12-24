@@ -28,7 +28,7 @@ import Cta from '../components/index/Cta.vue'
 		top: 0 !important
 		left: 0 !important
 		right: 0 !important
-		z-index: 50 !important
+		z-index: 100 !important
 		video
 			display: none
 	.footer

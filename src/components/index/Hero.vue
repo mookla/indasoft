@@ -1,6 +1,55 @@
+<script>
+(() => {
+	const hero = document.querySelector('.hero')
+
+	if (!hero) return
+
+	const tagsBlock = hero.querySelector('.tags.intro')
+
+	if (!tagsBlock) return
+
+	const tags = Array.from(tagsBlock.querySelectorAll('.tag'))
+
+	if (!tags.length) return
+
+	if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return
+
+	const groups = []
+
+	for (let i = 0; i < tags.length; i += 2) {
+		groups.push(tags.slice(i, i + 2))
+	}
+
+	let current = 0
+	let timeoutId = null
+
+	const hideAll = () => {
+		tags.forEach(tag => tag.classList.remove('show'))
+	}
+
+	const showGroup = () => {
+		hideAll()
+		groups[current].forEach(tag => tag.classList.add('show'))
+	}
+
+	const showNext = () => {
+		hideAll()
+		window.clearTimeout(timeoutId)
+		timeoutId = window.setTimeout(() => {
+			current = (current + 1) % groups.length
+			groups[current].forEach(tag => tag.classList.add('show'))
+		}, 450)
+	}
+
+	tagsBlock.classList.add('cycling')
+	showGroup()
+	window.setInterval(showNext, 2400)
+})()
+</script>
+
 <template lang="pug">
 	section.hero
-		video(src="src/assets/background.mp4" autoplay muted loop) 
+		video(src="src/assets/background.mp4" autoplay muted loop)
 		div.wrap
 			h1.title.intro
 				span.green Помогаем промышленным предприятиям
@@ -8,6 +57,13 @@
 			div.tags.intro
 				a.tag.first(href="#about") Цифровизация производства
 				a.tag.second(href="#advantages") Открытая индустриальная платформа
+				a.tag.extra(href="#") Партнерская экосистема
+				a.tag.extra(href="#") Цифровые сервисы I-DS
+				a.tag.extra(href="#") Диспетчеризация
+				a.tag.extra(href="#") Технологический мониторинг
+				a.tag.extra(href="#") Производственный учет
+				a.tag.extra(href="#") ЛИМС
+				a.tag.extra(href="#") Календарное планирование
 			div.bottom.intro
 				p.note «ИндаСофт» — российский разработчик цифровых сервисов уровня MES с опытом в промышленной автоматизации с 1996 года.
 				a.button(href="/about") О компании
@@ -53,6 +109,7 @@
 		height: 100%
 		max-width: none
 		object-fit: cover
+		object-position: center center
 
 	.hero .wrap
 		position: relative
@@ -74,7 +131,7 @@
 	.hero .tags
 		position: relative
 		height: 153px
-		margin-top: 33px
+		margin-top: 54px
 
 	.hero .tag
 		position: absolute
@@ -82,26 +139,60 @@
 		align-items: center
 		height: 63px
 		padding: 0 20px
-		border: 1px solid transparent
 		border-radius: 12px
-		background: rgba(22, 79, 169, 0.3) padding-box, linear-gradient(135deg, #ffffff, rgba(255, 255, 255, 0)) border-box
-		backdrop-filter: blur(12px)
 		font-family: "Manrope", sans-serif
 		font-size: 22px
 		font-weight: 500
 		line-height: 140%
 		color: #ffffff
 		white-space: nowrap
-		transition: transform 0.25s, background 0.25s
+		transition: transform 0.25s, background 0.25s, opacity 0.45s, visibility 0.45s
+		border: 1px solid rgba(255, 255, 255, 0.22)
+		background: rgba(36, 116, 244, 0.3)
+		backdrop-filter: blur(10px)
 		+h
 			transform: translateY(-3px)
-			background: rgba(22, 79, 169, 0.5) padding-box, linear-gradient(135deg, #ffffff, rgba(255, 255, 255, 0)) border-box
+			background: linear-gradient(#164fa980, #164fa980) padding-box, linear-gradient(135deg, #ffffff, rgba(255, 255, 255, 0)) border-box
 		&.first
 			top: 35px
 			left: 30px
 		&.second
 			top: 0
 			left: 596px
+		&.extra
+			opacity: 0
+			visibility: hidden
+			pointer-events: none
+			&:nth-of-type(3)
+				top: 90px
+				left: 161px
+			&:nth-of-type(4)
+				top: 45px
+				left: 734.5px
+			&:nth-of-type(5)
+				top: 15px
+				left: 87.5px
+			&:nth-of-type(6)
+				top: 80px
+				left: 638px
+			&:nth-of-type(7)
+				top: 55px
+				left: 222px
+			&:nth-of-type(8)
+				top: 10px
+				left: 826.5px
+			&:nth-of-type(9)
+				top: 70px
+				left: 332px
+			&.show
+				opacity: 1
+				visibility: visible
+				pointer-events: auto
+
+	.hero .tags.cycling .tag:not(.show)
+		opacity: 0
+		visibility: hidden
+		pointer-events: none
 
 	.hero .bottom
 		display: flex
@@ -139,35 +230,64 @@
 			padding-top: 172px
 			padding-bottom: 32px
 		.hero .title
-			font-size: 30px
+			font-size: 18px
+			line-height: 110%
+			.green
+				display: block
+				margin-bottom: 8px
+				font-size: 36px
+				line-height: 110%
 		.hero .tags
-			display: flex
-			flex-direction: column
-			align-items: flex-start
-			height: auto
+			height: 137px
 			margin-top: 24px
 		.hero .tag
-			position: static
 			height: auto
-			min-height: 52px
-			padding: 10px 16px
+			padding: 14px 16px
 			font-size: 16px
 			white-space: normal
 			&.first
-				order: 2
-				align-self: flex-end
-				margin-top: -4px
+				top: 87px
+				left: 60px
+				max-width: 262px
+				white-space: nowrap
 			&.second
-				order: 1
+				top: 0
+				left: 0
+				max-width: 269px
+			&.extra
+				white-space: nowrap
+				&:nth-of-type(3)
+					top: 87px
+					left: 0
+				&:nth-of-type(4)
+					top: 10px
+					left: 110px
+				&:nth-of-type(5)
+					top: 10px
+					left: 0
+				&:nth-of-type(6)
+					top: 87px
+					left: 55px
+				&:nth-of-type(7)
+					top: 87px
+					left: 98px
+				&:nth-of-type(8)
+					top: 10px
+					left: 20px
+				&:nth-of-type(9)
+					top: 0
+					left: 0
 		.hero .bottom
 			flex-direction: column
 			align-items: stretch
 			gap: 24px
-			margin-top: 8px
+			margin-top: 24px
 			padding-bottom: 0
 		.hero .note
 			max-width: none
-			font-size: 15px
+			font-size: 16px
+			font-weight: 500
+			line-height: 120%
 		.hero .button
 			width: 100%
 			min-width: 0

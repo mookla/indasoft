@@ -3,7 +3,7 @@
 		div.wrap
 			nav.crumbs.intro
 				a(href="/") Главная
-				img(src="src/assets/images/icon-arrow-right.svg" alt="" width="16" height="16")
+				img(src="src/assets/images/icon-chevron-right.svg" alt="" width="16" height="16")
 				span Тренинг-центр
 			h1.title.intro Тренинг-центр
 			p.lead.intro
@@ -16,14 +16,14 @@
 		color: var(--green)
 
 	.hero
-		padding-top: 184px
-		padding-bottom: 60px
+		padding-top: 40px
+		padding-bottom: 80px
 		background: var(--bg)
 
 	.crumbs
 		display: flex
 		align-items: center
-		gap: 8px
+		gap: 6px
 		font-family: "JetBrains Mono", monospace
 		font-size: 16px
 		font-weight: 400
@@ -36,7 +36,7 @@
 			height: 16px
 
 	.hero .title
-		margin-top: 34px
+		margin-top: 40px
 		font-family: "Jura", sans-serif
 		font-size: 50px
 		font-weight: 700
@@ -60,14 +60,14 @@
 
 	+s(m)
 		.hero
-			padding-top: 172px
-			padding-bottom: 40px
+			padding-top: 24px
+			padding-bottom: 32px
 		.crumbs
 			font-size: 13px
 		.hero .title
 			margin-top: 24px
-			font-size: 32px
+			font-size: 36px
 		.hero .lead
-			margin-top: 24px
+			margin-top: 8px
 			font-size: 18px
 </style>

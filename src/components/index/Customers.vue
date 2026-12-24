@@ -7,18 +7,19 @@
 	const wrap = box.closest('.wrap')
 
 	new window.Swiper(box.querySelector('.swiper'), {
-		slidesPerView: 1.85,
-		spaceBetween: -1,
+		slidesPerView: 'auto',
+		centeredSlides: true,
+		spaceBetween: 16,
 		speed: 600,
 		navigation: {
 			prevEl: wrap.querySelector('.prev'),
 			nextEl: wrap.querySelector('.next'),
 		},
 		breakpoints: {
-			480: { slidesPerView: 2.3 },
-			768: { slidesPerView: 3 },
-			1100: { slidesPerView: 4 },
-			1440: { slidesPerView: 5 },
+			480: { slidesPerView: 2.3, centeredSlides: false, spaceBetween: -1 },
+			768: { slidesPerView: 3, centeredSlides: false, spaceBetween: -1 },
+			1100: { slidesPerView: 4, centeredSlides: false, spaceBetween: -1 },
+			1440: { slidesPerView: 5, centeredSlides: false, spaceBetween: -1 },
 		},
 	})
 })()
@@ -41,25 +42,35 @@
 				div.swiper
 					div.swiper-wrapper
 						div.swiper-slide.slide
-							img.wide(src="src/assets/images/customer-1.svg" alt="Газпром" width="320" height="240")
+							img.wide.grey(src="src/assets/images/customer-1.svg" alt="Газпром" width="320" height="240")
+							img.wide.hover(src="src/assets/images/customer-1-color.svg" alt="" width="320" height="240")
 						div.swiper-slide.slide
-							img.wide(src="src/assets/images/customer-2.svg" alt="Лукойл" width="320" height="240")
+							img.wide.grey(src="src/assets/images/customer-2.svg" alt="Лукойл" width="320" height="240")
+							img.wide.hover(src="src/assets/images/customer-2-color.svg" alt="" width="320" height="240")
 						div.swiper-slide.slide
-							img.wide(src="src/assets/images/customer-3.svg" alt="Сибур" width="320" height="240")
+							img.wide.grey(src="src/assets/images/customer-3.svg" alt="Сибур" width="320" height="240")
+							img.wide.hover(src="src/assets/images/customer-3-color.svg" alt="" width="320" height="240")
 						div.swiper-slide.slide
-							img.wide(src="src/assets/images/customer-4.svg" alt="Роснефть" width="320" height="240")
+							img.wide.grey(src="src/assets/images/customer-4.svg" alt="Роснефть" width="320" height="240")
+							img.wide.hover(src="src/assets/images/customer-4-color.svg" alt="" width="320" height="240")
 						div.swiper-slide.slide
-							img.wide(src="src/assets/images/customer-5.svg" alt="Новатэк" width="320" height="240")
+							img.wide.grey(src="src/assets/images/customer-5.svg" alt="Новатэк" width="320" height="240")
+							img.wide.hover(src="src/assets/images/customer-5-color.svg" alt="" width="320" height="240")
 						div.swiper-slide.slide
-							img.wide(src="src/assets/images/customer-1.svg" alt="Газпром" width="320" height="240")
+							img.wide.grey(src="src/assets/images/customer-1.svg" alt="Газпром" width="320" height="240")
+							img.wide.hover(src="src/assets/images/customer-1-color.svg" alt="" width="320" height="240")
 						div.swiper-slide.slide
-							img.wide(src="src/assets/images/customer-2.svg" alt="Лукойл" width="320" height="240")
+							img.wide.grey(src="src/assets/images/customer-2.svg" alt="Лукойл" width="320" height="240")
+							img.wide.hover(src="src/assets/images/customer-2-color.svg" alt="" width="320" height="240")
 						div.swiper-slide.slide
-							img.wide(src="src/assets/images/customer-3.svg" alt="Сибур" width="320" height="240")
+							img.wide.grey(src="src/assets/images/customer-3.svg" alt="Сибур" width="320" height="240")
+							img.wide.hover(src="src/assets/images/customer-3-color.svg" alt="" width="320" height="240")
 						div.swiper-slide.slide
-							img.wide(src="src/assets/images/customer-4.svg" alt="Роснефть" width="320" height="240")
+							img.wide.grey(src="src/assets/images/customer-4.svg" alt="Роснефть" width="320" height="240")
+							img.wide.hover(src="src/assets/images/customer-4-color.svg" alt="" width="320" height="240")
 						div.swiper-slide.slide
-							img.wide(src="src/assets/images/customer-5.svg" alt="Новатэк" width="320" height="240")
+							img.wide.grey(src="src/assets/images/customer-5.svg" alt="Новатэк" width="320" height="240")
+							img.wide.hover(src="src/assets/images/customer-5-color.svg" alt="" width="320" height="240")
 			div.center.reveal
 				a.button.ghost(href="#") Все заказчики
 </template>
@@ -155,6 +166,7 @@
 		overflow: hidden
 
 	.slide
+		position: relative
 		cursor: pointer
 		display: flex
 		align-items: center
@@ -173,6 +185,14 @@
 			max-width: none
 			max-height: none
 			object-fit: contain
+		img.hover
+			position: absolute
+			inset: 0
+			opacity: 0
+			transition: opacity 0.3s
+		+h
+			img.hover
+				opacity: 1
 
 	.center
 		margin-top: 48px
@@ -191,14 +211,19 @@
 		.prev,
 		.next
 			width: 64px
-			height: 44px
-			img
+			height: 42px
+			svg
 				width: 64px
-				height: 44px
+				height: 42px
+				rect
+					stroke: var(--dark)
 		.slider
 			margin-top: 28px
 		.slide
-			height: 176px
+			width: 280px
+			height: auto
+			aspect-ratio: 304 / 240
+			flex-shrink: 0
 		.center
 			margin-top: 32px
 		.button

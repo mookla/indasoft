@@ -55,7 +55,7 @@
 			color: var(--green)
 
 	.products
-		padding: 80px 0 60px
+		padding: 80px 0 120px
 		background: #ffffff
 		overflow: hidden
 
@@ -92,7 +92,7 @@
 		color: var(--dark)
 
 	.catalog
-		margin-top: 120px
+		margin-top: 80px
 
 	.group
 		padding: 32px

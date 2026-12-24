@@ -15,7 +15,7 @@
 			div.group.active.reveal
 				button.grouphead(type="button")
 					span.icon
-						img(src="src/assets/images/icon-chevron-right.svg" alt="" width="9" height="18")
+						img(src="src/assets/images/icon-chevron-right.svg" alt="" width="24" height="24")
 					span.title Комплексные семинары по продуктам компании «ИндаСофт».<br>Цифровые сервисы I-DS
 				div.courses
 					article.course
@@ -40,12 +40,12 @@
 								span.date 18–21 мар
 								span.date 24–28 мар
 							a.link(href="/event")
-								span Программа и регистрация на семинар
+								span Программа и регистрация на семинар
 								img(src="src/assets/images/icon-arrow-green.svg" alt="" width="24" height="24")
 					article.course
 						div.coursehead
 							p.code Контроль качества I-DS/LDS
-							h3.title Работа пользователей в системе автоматизации процессов контроля качества и внутрилабораторного контроля
+							h3.title Работа пользователей в системе автоматизации процессов контроля качества и внутрилабораторного контроля
 						hr.divider
 						div.coursebody
 							p.label Даты проведения семинаров:
@@ -54,38 +54,38 @@
 								span.date 12–16 фев
 								span.date 28 фев – 03 мар
 							a.link(href="/event")
-								span Программа и регистрация на семинар
+								span Программа и регистрация на семинар
 								img(src="src/assets/images/icon-arrow-green.svg" alt="" width="24" height="24")
 					article.course
 						div.coursehead
 							p.code Контроль качества I-DS/LDS
-							h3.title Построение системы автоматизации процессов контроля качества и внутрилабораторного контроля
+							h3.title Построение системы автоматизации процессов контроля качества и внутрилабораторного контроля
 						hr.divider
 						div.coursebody
 							p.label Даты проведения семинаров:
 							div.dates
 								span.date.soon Скоро
 							a.link(href="/event")
-								span Программа и регистрация на семинар
+								span Программа и регистрация на семинар
 								img(src="src/assets/images/icon-arrow-green.svg" alt="" width="24" height="24")
 					article.course
 						div.coursehead
 							p.code Согласование данных I-DS/DR
-							h3.title Разработка моделей и построение системы автоматизации сведения материальных балансов
+							h3.title Разработка моделей и построение системы автоматизации сведения материальных балансов
 						hr.divider
 						div.coursebody
 							p.label Даты проведения семинаров:
 							div.dates
 								span.date.soon Скоро
 							a.link(href="/event")
-								span Программа и регистрация на семинар
+								span Программа и регистрация на семинар
 								img(src="src/assets/images/icon-arrow-green.svg" alt="" width="24" height="24")
 
 			div.group.active.reveal
 				button.grouphead(type="button")
 					span.icon
-						img(src="src/assets/images/icon-chevron-right.svg" alt="" width="9" height="18")
-					span.title Специализированные семинары по продуктам компании «ИндаСофт».<br>Цифровые сервисы I-DS
+						img(src="src/assets/images/icon-chevron-right.svg" alt="" width="24" height="24")
+					span.title Специализированные семинары по продуктам «ИндаСофт».<br>Цифровые сервисы I-DS
 				div.courses
 					article.course
 						div.coursehead
@@ -109,12 +109,12 @@
 								span.date 18–21 мар
 								span.date 24–28 мар
 							a.link(href="/event")
-								span Программа и регистрация на семинар
+								span Программа и регистрация на семинар
 								img(src="src/assets/images/icon-arrow-green.svg" alt="" width="24" height="24")
 					article.course
 						div.coursehead
 							p.code Формирование отчётов I-DS/RS
-							h3.title Разработка отчётов MS Excel, LibreOffice Calc с использованием I-DS/Datalink, SDK, API
+							h3.title Разработка отчётов MS Excel, LibreOffice Calc с использованием I-DS/Datalink, SDK, API
 						hr.divider
 						div.coursebody
 							p.label Даты проведения семинаров:
@@ -129,43 +129,43 @@
 								span.date 12–16 фев
 								span.date 28 фев – 03 мар
 							a.link(href="/event")
-								span Программа и регистрация на семинар
+								span Программа и регистрация на семинар
 								img(src="src/assets/images/icon-arrow-green.svg" alt="" width="24" height="24")
 					article.course
 						div.coursehead
 							p.code Цифровой сервис I-DS/PC-BTM
-							h3.title Управление партиями и прослеживаемость
+							h3.title Управление партиями и прослеживаемость
 						hr.divider
 						div.coursebody
 							p.label Даты проведения семинаров:
 							div.dates
 								span.date.soon Скоро
 							a.link(href="/event")
-								span Программа и регистрация на семинар
+								span Программа и регистрация на семинар
 								img(src="src/assets/images/icon-arrow-green.svg" alt="" width="24" height="24")
 					article.course
 						div.coursehead
 							p.code Цифровой сервис I-DS/PC-МОМ
-							h3.title Управление производственными заданиями и операциями
+							h3.title Управление производственными заданиями и операциями
 						hr.divider
 						div.coursebody
 							p.label Даты проведения семинаров:
 							div.dates
 								span.date.soon Скоро
 							a.link(href="/event")
-								span Программа и регистрация на семинар
+								span Программа и регистрация на семинар
 								img(src="src/assets/images/icon-arrow-green.svg" alt="" width="24" height="24")
 					article.course
 						div.coursehead
 							p.code Цифровой сервис I-DS/PC-OEE
-							h3.title Эффективность использования оборудования. Учет простоев оборудования и расчет OEE
+							h3.title Эффективность использования оборудования. Учет простоев оборудования и расчет OEE
 						hr.divider
 						div.coursebody
 							p.label Даты проведения семинаров:
 							div.dates
 								span.date.soon Скоро
 							a.link(href="/event")
-								span Программа и регистрация на семинар
+								span Программа и регистрация на семинар
 								img(src="src/assets/images/icon-arrow-green.svg" alt="" width="24" height="24")
 
 			p.note.reveal
@@ -208,8 +208,8 @@
 			transition: background 0.25s, border-color 0.25s
 			img
 				display: block
-				width: 9px
-				height: 18px
+				width: 28px
+				height: 28px
 				transition: transform 0.25s
 		+h
 			.icon
@@ -368,39 +368,50 @@
 				width: 32px
 				height: 32px
 				border-radius: 8px
+				img
+					width: 16px
+					height: 16px
 			.title
 				font-size: 18px
-				line-height: 130%
+				line-height: 120%
+				letter-spacing: 0
 		.courses
 			margin-top: 20px
 			gap: 10px
 		.coursehead
-			padding: 20px 20px 16px
+			padding: 16px
 			.code
 				font-size: 14px
+				line-height: 120%
 			.title
 				margin-top: 6px
 				font-size: 16px
+				font-weight: 500
+				line-height: 120%
+				letter-spacing: 0
 		.coursebody
-			padding: 18px 20px 24px
+			padding: 16px
 			.label
 				font-size: 14px
 		.dates
 			gap: 4px
 			margin-top: 16px
 		.date
-			height: 36px
-			padding: 0 12px
+			height: 32px
+			padding: 5px 8px
 			font-size: 16px
 		.year
+			display: inline-flex
+			align-items: center
+			height: 32px
 			font-size: 14px
-			padding: 0 4px
+			padding: 5px 8px
 		.link
 			justify-content: space-between
 			width: 100%
 			gap: 12px
-			margin-top: 28px
-			font-size: 15px
+			margin-top: 24px
+			font-size: 14px
 		.schedule .note
 			margin-top: 32px
 			font-size: 16px

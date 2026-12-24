@@ -30,7 +30,7 @@
 					div.watch
 						img(src="src/assets/images/icon-play.svg")
 						span Смотреть видео
-				video(src="src/assets/background.mp4" muted loop)
+				video(src="src/assets/background.mp4" poster="src/assets/images/hero.webp" preload="none" muted loop)
 			div.center
 				a.button.ghost(href="#") Все видео
 </template>
@@ -68,6 +68,7 @@
 			background: #00b356
 			transform: translateY(-2px)
 		&.ghost
+			min-width: 221px
 			background: transparent
 			border: 1px solid var(--border)
 			color: var(--dark)
@@ -118,18 +119,19 @@
 			grid-auto-flow: column
 			grid-auto-columns: max-content
 			align-items: center
-			grid-gap: calc(100vw / 30)
+			grid-gap: clamp(24px, 6.25vw, 100px)
 			position: absolute
 			top: 50%
 			left: 50%
 			transform: translate(-50%, -50%)
 			transition: grid-gap 0.5s
 			img.logo
-				width: calc(100vw / 6)
-				min-width: 100px
+				width: clamp(100px, 25.375vw, 406px)
+				min-width: 140px
+				height: auto
 			hr
 				width: 1px
-				height: calc(100vw / 10)
+				height: clamp(40px, 10vw, 160px)
 				background: white
 				opacity: 0.5
 			div.watch
@@ -137,18 +139,19 @@
 				grid-auto-flow: column
 				grid-auto-columns: max-content
 				align-items: center
-				grid-gap: calc(100vw / 50)
+				grid-gap: clamp(12px, 2.875vw, 46px)
 
 				img
-					width: calc(100vw / 40)
+					width: clamp(16px, 4vw, 64px)
 					min-width: 16px
 					aspect-ratio: 1 / 1
 
 				span
+					font-family: "JetBrains Mono", monospace
 					font-weight: 700
 					font-size: 20px
 					line-height: 140%
-					letter-spacing: 0.05em
+					letter-spacing: 1px
 					text-transform: uppercase
 					color: white
 					+s(l)
@@ -161,7 +164,7 @@
 						font-size: 12px
 		+h
 			div.control
-				grid-gap: calc(100vw / 20)
+				grid-gap: clamp(32px, 8vw, 140px)
 
 		&.play
 			div.control

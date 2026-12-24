@@ -203,19 +203,35 @@
 		.news
 			padding: 48px 0
 		.more
-			font-size: 15px
+			font-size: 16px
+			letter-spacing: 0.89px
 		.news .cards
 			grid-template-columns: 1fr
 			gap: 8px
 			margin-top: 32px
 		.news .card
 			min-height: 0
-			padding: 24px
+			padding: 20px
+		.news .card .mail
+			width: 30px
+			height: 30px
+			border-radius: 8px
+			svg
+				width: 16px
+				height: 16px
 		.news .card.promo .text
-			font-size: 20px
-		.news .card.event .title
-			margin-top: 28px
+			margin-top: 14px
 			font-size: 18px
+			font-weight: 400
+			line-height: 130%
+			letter-spacing: 0.3px
+		.news .card.event .title
+			margin-top: 16px
+			font-size: 16px
+			font-weight: 500
+			line-height: 120%
+		.news .card.event .text
+			margin-top: 16px
 		.center
 			margin-top: 32px
 		.button

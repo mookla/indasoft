@@ -3,7 +3,7 @@
 		div.wrap
 			nav.crumbs.intro
 				a(href="/") Главная
-				img(src="src/assets/images/icon-arrow-right.svg" alt="" width="16" height="16")
+				img(src="src/assets/images/icon-chevron-right.svg" alt="" width="16" height="16")
 				span О компании
 			h1.title.intro О компании
 			p.lead.intro
@@ -11,7 +11,8 @@
 				|  на основе многолетнего опыта решения сложных задач предприятий-заказчиков.
 			div.benefits.stagger
 				article.benefit
-					img(src="src/assets/images/icon-benefit-1.svg" alt="" width="45" height="56")
+					img.icon-desktop(src="src/assets/images/icon-benefit-1-desktop.svg" alt="" width="45" height="56")
+					img.icon-mobile(src="src/assets/images/icon-benefit-1.svg" alt="" width="70" height="70")
 					div.text
 						h3 Профессионализм
 						p Высокопрофессиональный коллектив
@@ -37,8 +38,8 @@
 		color: var(--green)
 
 	.hero
-		padding-top: 184px
-		padding-bottom: 54px
+		padding-top: 40px
+		padding-bottom: 80px
 		background: var(--bg)
 
 	.crumbs
@@ -57,7 +58,7 @@
 			height: 16px
 
 	.hero .title
-		margin-top: 34px
+		margin-top: 40px
 		font-family: "Jura", sans-serif
 		font-size: 50px
 		font-weight: 700
@@ -79,14 +80,17 @@
 		display: grid
 		grid-template-columns: repeat(4, minmax(0, 1fr))
 		gap: 32px
-		margin-top: 120px
+		margin-top: 80px
 
 	.benefit
+		padding: 16px 0
 		img
 			display: block
 			height: 56px
 			width: auto
 			margin-bottom: 24px
+		.icon-mobile
+			display: none
 		h3
 			font-family: "Manrope", sans-serif
 			font-size: 24px
@@ -109,15 +113,15 @@
 
 	+s(m)
 		.hero
-			padding-top: 172px
-			padding-bottom: 40px
+			padding-top: 24px
+			padding-bottom: 32px
 		.crumbs
 			font-size: 13px
 		.hero .title
 			margin-top: 24px
-			font-size: 32px
+			font-size: 36px
 		.hero .lead
-			margin-top: 24px
+			margin-top: 8px
 			font-size: 18px
 		.benefits
 			grid-template-columns: 1fr
@@ -127,6 +131,11 @@
 			display: flex
 			align-items: center
 			gap: 24px
+			padding: 0
+			.icon-desktop
+				display: none
+			.icon-mobile
+				display: block
 			img
 				height: 70px
 				width: auto

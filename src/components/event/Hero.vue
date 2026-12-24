@@ -2,7 +2,12 @@
 	section.hero
 		img.art(src="src/assets/images/rings.webp" alt="" width="1141" height="1287")
 		div.wrap
-			p.crumbs.intro ГЛАВНАЯ / ТРЕНИНГ-ЦЕНТР / СЕМИНАР
+			nav.crumbs.intro
+				a(href="/") Главная
+				img(src="src/assets/images/icon-chevron-right.svg" alt="" width="16" height="16")
+				a(href="training")  Тренинг-центр
+				img(src="src/assets/images/icon-chevron-right.svg" alt="" width="16" height="16")
+				span СЕМИНАР
 			a.back.intro(href="/training")
 				img(src="src/assets/images/icon-arrow-left.svg" alt="" width="24" height="24")
 				span К списку семинаров
@@ -33,13 +38,19 @@
 		z-index: 1
 
 	.crumbs
+		display: flex
+		align-items: center
+		gap: 6px
 		font-family: "JetBrains Mono", monospace
 		font-size: 16px
 		font-weight: 400
-		line-height: 150%
+		line-height: 140%
 		letter-spacing: 1px
 		text-transform: uppercase
 		color: var(--dark)
+		img
+			width: 16px
+			height: 16px
 
 	.back
 		display: inline-flex

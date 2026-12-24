@@ -39,7 +39,9 @@
 					div.content
 						div.head
 							h3.year 2014
-							span.tag Первое поколение I-DS/P
+							span.tag
+								| Первое поколение 
+								b I-DS/P
 						div.list
 							p Информационная платформа РВ
 							p БДРВ
@@ -60,7 +62,9 @@
 					div.content
 						div.head
 							h3.year 2021-2026
-							span.tag Второе поколение I-DS (Open)
+							span.tag
+								| Второе поколение 
+								b I-DS (Open)
 						div.list
 							p.big Единая цифровая информационная платформа
 </template>
@@ -143,15 +147,19 @@
 		display: inline-flex
 		align-items: center
 		height: 36px
-		padding: 0 16px
+		padding: 8px 16px
 		border-radius: 8px
-		background: var(--card)
-		font-family: "JetBrains Mono", monospace
+		background: #e5f9ef
+		font-family: "Manrope", sans-serif
 		font-size: 14px
-		font-weight: 500
+		font-weight: 400
 		line-height: 140%
 		letter-spacing: 0.3px
 		color: var(--dark)
+		white-space: nowrap
+		b
+			margin-left: 4px
+			font-weight: 700
 
 	.list
 		display: grid
@@ -212,7 +220,10 @@
 		.year
 			font-size: 28px
 		.tag
-			height: 34px
+			height: auto
+			min-height: 36px
+			padding: 8px 16px
+			background: var(--card)
 			font-size: 14px
 		.list
 			margin-top: 12px

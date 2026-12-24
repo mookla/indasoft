@@ -195,9 +195,9 @@
 		.value
 			margin-top: 8px
 			font-family: "Manrope", sans-serif
-			font-size: 20px
-			font-weight: 400
-			line-height: 120%
+			font-size: 24px
+			font-weight: 600
+			line-height: 130%
 			color: var(--dark)
 
 	.facts .line

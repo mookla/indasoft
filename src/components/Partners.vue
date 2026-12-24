@@ -41,31 +41,44 @@
 				div.swiper
 					div.swiper-wrapper
 						div.swiper-slide.slide
-							img.wide(src="src/assets/images/partner-1.svg" alt="Рексофт" width="320" height="240")
+							img.wide.grey(src="src/assets/images/partners/reksoft-grey.svg" alt="Рексофт" width="320" height="240")
+							img.wide.hover(src="src/assets/images/partners/reksoft-color.svg" alt="" width="320" height="240")
 						div.swiper-slide.slide
-							img(src="src/assets/images/partner-2.svg" alt="К2ТЕХ" width="122" height="26")
+							img.wide.grey(src="src/assets/images/partners/k2tech-grey.svg" alt="К2ТЕХ" width="320" height="240")
+							img.wide.hover(src="src/assets/images/partners/k2tech-color.svg" alt="" width="320" height="240")
 						div.swiper-slide.slide
-							img(src="src/assets/images/partner-3.svg" alt="Аксеникс" width="114" height="64")
+							img.wide.grey(src="src/assets/images/partners/axenix-grey.svg" alt="Аксеникс" width="320" height="240")
+							img.wide.hover(src="src/assets/images/partners/axenix-color.svg" alt="" width="320" height="240")
 						div.swiper-slide.slide
-							img(src="src/assets/images/partner-4.svg" alt="Векас" width="122" height="36")
+							img.wide.grey(src="src/assets/images/partners/vekas-grey.svg" alt="Векас" width="320" height="240")
+							img.wide.hover(src="src/assets/images/partners/vekas-color.svg" alt="" width="320" height="240")
 						div.swiper-slide.slide
-							img(src="src/assets/images/partner-5.svg" alt="Симпл" width="135" height="32")
+							img.wide.grey(src="src/assets/images/partners/simple-grey.svg" alt="Симпл" width="320" height="240")
+							img.wide.hover(src="src/assets/images/partners/simple-color.svg" alt="" width="320" height="240")
 						div.swiper-slide.slide
-							span.mark IBS
+							img.wide.grey(src="src/assets/images/partners/ibs-grey.svg" alt="IBS" width="320" height="240")
+							img.wide.hover(src="src/assets/images/partners/ibs-color.svg" alt="" width="320" height="240")
 						div.swiper-slide.slide
-							span.mark.plain АРПП
+							img.wide.grey(src="src/assets/images/partners/arpp-grey.svg" alt="АРПП" width="320" height="240")
+							img.wide.hover(src="src/assets/images/partners/arpp-color.svg" alt="" width="320" height="240")
 						div.swiper-slide.slide
-							span.mark КОМИТА
+							img.wide.grey(src="src/assets/images/partners/komita-grey.svg" alt="Комита" width="320" height="240")
+							img.wide.hover(src="src/assets/images/partners/komita-color.svg" alt="" width="320" height="240")
 						div.swiper-slide.slide
-							span.mark.plain БФГ Групп
+							img.wide.grey(src="src/assets/images/partners/bfg-grey.svg" alt="БФГ Групп" width="320" height="240")
+							img.wide.hover(src="src/assets/images/partners/bfg-color.svg" alt="" width="320" height="240")
 						div.swiper-slide.slide
-							span.mark САПРАН
+							img.wide.grey(src="src/assets/images/partners/sapran-grey.svg" alt="САПРАН" width="320" height="240")
+							img.wide.hover(src="src/assets/images/partners/sapran-color.svg" alt="" width="320" height="240")
 						div.swiper-slide.slide
-							span.mark.plain Т1 Интеграция
+							img.wide.grey(src="src/assets/images/partners/t1-grey.svg" alt="Т1 Интеграция" width="320" height="240")
+							img.wide.hover(src="src/assets/images/partners/t1-color.svg" alt="" width="320" height="240")
 						div.swiper-slide.slide
-							span.mark ИНТЕРТЕХ
+							img.wide.grey(src="src/assets/images/partners/intertech-grey.svg" alt="Интертех" width="320" height="240")
+							img.wide.hover(src="src/assets/images/partners/intertech-color.svg" alt="" width="320" height="240")
 						div.swiper-slide.slide
-							span.mark ITPS
+							img.wide.grey(src="src/assets/images/partners/itps-grey.svg" alt="ITPS" width="320" height="240")
+							img.wide.hover(src="src/assets/images/partners/itps-color.svg" alt="" width="320" height="240")
 			div.center.reveal
 				a.button.ghost(href="#") Все партнеры
 </template>
@@ -161,12 +174,13 @@
 		overflow: hidden
 
 	.slide
+		position: relative
 		cursor: pointer
 		display: flex
 		align-items: center
 		justify-content: center
 		height: 240px
-		border: 1px solid var(--border)
+		border: 0
 		background: transparent
 		transition: background 0.5s
 		+h
@@ -185,6 +199,14 @@
 			max-width: none
 			max-height: none
 			object-fit: contain
+		img.hover
+			position: absolute
+			inset: 0
+			opacity: 0
+			transition: opacity 0.3s
+		+h
+			img.hover
+				opacity: 1
 
 	.mark
 		font-family: "Manrope", sans-serif
@@ -212,17 +234,23 @@
 		.prev,
 		.next
 			width: 64px
-			height: 44px
-			img
+			height: 42px
+			svg
 				width: 64px
-				height: 44px
+				height: 42px
+				rect
+					stroke: var(--dark)
 		.slider
 			margin-top: 28px
 		.slide
-			height: 176px
+			height: auto
+			aspect-ratio: 304 / 240
 			img
 				max-width: 150px
 				max-height: 60px
+			img.wide
+				max-width: none
+				max-height: none
 		.mark
 			font-size: 20px
 			&.plain

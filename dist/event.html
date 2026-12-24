@@ -38,13 +38,20 @@
 				z-index: 1;
 			}
 			.crumbs[data-v-df1ac3a7] {
+				display: flex;
+				align-items: center;
+				gap: 6px;
 				font-family: "JetBrains Mono", monospace;
 				font-size: 16px;
 				font-weight: 400;
-				line-height: 150%;
+				line-height: 140%;
 				letter-spacing: 1px;
 				text-transform: uppercase;
 				color: var(--dark);
+			}
+			.crumbs img[data-v-df1ac3a7] {
+				width: 16px;
+				height: 16px;
 			}
 			.back[data-v-df1ac3a7] {
 				display: inline-flex;
@@ -283,9 +290,9 @@
 			.fact .value[data-v-575bcf6a] {
 				margin-top: 8px;
 				font-family: "Manrope", sans-serif;
-				font-size: 20px;
-				font-weight: 400;
-				line-height: 120%;
+				font-size: 24px;
+				font-weight: 600;
+				line-height: 130%;
 				color: var(--dark);
 			}
 			.facts .line[data-v-575bcf6a] {
@@ -604,11 +611,13 @@
 				position: fixed;
 				top: 50%;
 				left: 50%;
+				display: flex;
+				flex-direction: column;
 				width: 960px;
 				max-width: calc(100vw - 32px);
 				max-height: 94vh;
 				padding: 32px;
-				overflow-y: auto;
+				overflow: hidden;
 				background: var(--bg);
 				border-radius: 24px;
 				color: var(--dark);
@@ -619,6 +628,9 @@
 					opacity 0.3s,
 					transform 0.3s,
 					visibility 0.3s;
+			}
+			.drag[data-v-4a2b7d67] {
+				display: none;
 			}
 			.registration.open[data-v-4a2b7d67] {
 				pointer-events: auto;
@@ -662,9 +674,20 @@
 				color: var(--green);
 			}
 			form[data-v-4a2b7d67] {
-				display: grid;
+				display: flex;
+				flex-direction: column;
+				flex: 1;
+				min-height: 0;
 				gap: 12px;
 				margin-top: 24px;
+			}
+			.fields[data-v-4a2b7d67] {
+				display: flex;
+				flex-direction: column;
+				gap: 12px;
+				min-height: 0;
+				overflow-y: auto;
+				padding-right: 4px;
 			}
 			.select[data-v-4a2b7d67] {
 				position: relative;
@@ -687,9 +710,100 @@
 				color: var(--dark);
 				background: #ffffff;
 			}
-			.seminar[data-v-4a2b7d67] {
-				height: 75px;
+			.caption .req[data-v-4a2b7d67] {
+				color: var(--green);
+			}
+			.req[data-v-4a2b7d67] {
+				color: var(--green);
+			}
+			.seminar-caption[data-v-4a2b7d67] {
+				display: none;
+			}
+			.select-block[data-v-4a2b7d67] {
+				position: relative;
+			}
+			.custom-select[data-v-4a2b7d67] {
+				position: relative;
+			}
+			.custom-select .seminar[data-v-4a2b7d67] {
+				display: flex;
+				align-items: center;
+				width: 100%;
+				height: auto;
+				min-height: 75px;
+				padding: 16px 52px 16px 16px;
+				border: 1px solid var(--border);
+				background: #ffffff;
+				font-family: "Manrope", sans-serif;
 				font-size: 16px;
+				font-weight: 400;
+				line-height: 140%;
+				text-align: left;
+				color: var(--dark);
+				white-space: normal;
+			}
+			.custom-select .seminar .value[data-v-4a2b7d67] {
+				display: block;
+				width: 100%;
+			}
+			.custom-select .arrow[data-v-4a2b7d67] {
+				position: absolute;
+				top: 50%;
+				right: 18px;
+				width: 10px;
+				height: 10px;
+				margin-top: -8px;
+				border-right: 2px solid var(--green);
+				border-bottom: 2px solid var(--green);
+				transform: rotate(45deg);
+				transition: transform 0.2s;
+				pointer-events: none;
+			}
+			.custom-select.open .arrow[data-v-4a2b7d67] {
+				margin-top: -3px;
+				transform: rotate(-135deg);
+			}
+			.custom-select .options[data-v-4a2b7d67] {
+				display: none;
+				position: absolute;
+				top: calc(100% + 4px);
+				left: 0;
+				right: 0;
+				z-index: 20;
+				max-height: 260px;
+				padding: 4px;
+				overflow-y: auto;
+				background: #ffffff;
+				border: 1px solid var(--border);
+				border-radius: 8px;
+				box-shadow: 0 12px 30px rgba(0, 2, 17, 0.12);
+			}
+			.custom-select.open .options[data-v-4a2b7d67] {
+				display: block;
+			}
+			.custom-select .options button[data-v-4a2b7d67] {
+				width: 100%;
+				padding: 10px 12px;
+				border-radius: 6px;
+				font-family: "Manrope", sans-serif;
+				font-size: 14px;
+				font-weight: 400;
+				line-height: 140%;
+				text-align: left;
+				color: var(--dark);
+			}
+			.custom-select .options button[data-v-4a2b7d67]:hover,
+			.custom-select .options button.selected[data-v-4a2b7d67] {
+				background: var(--card);
+				color: var(--green);
+			}
+			.native[data-v-4a2b7d67] {
+				position: absolute;
+				width: 1px;
+				height: 1px;
+				overflow: hidden;
+				opacity: 0;
+				pointer-events: none;
 			}
 			.control[data-v-4a2b7d67] {
 				height: 56px;
@@ -705,6 +819,40 @@
 				display: grid;
 				grid-template-columns: repeat(2, minmax(0, 1fr));
 				gap: 16px;
+			}
+			.fieldwrap[data-v-4a2b7d67] {
+				position: relative;
+				display: block;
+				width: 100%;
+			}
+			.fieldwrap .hint[data-v-4a2b7d67] {
+				position: absolute;
+				left: 16px;
+				top: 50%;
+				display: flex;
+				gap: 1px;
+				transform: translateY(-50%);
+				font-family: "Manrope", sans-serif;
+				font-size: 16px;
+				font-weight: 400;
+				line-height: 140%;
+				color: var(--muted);
+				pointer-events: none;
+			}
+			.fieldwrap .hint i[data-v-4a2b7d67] {
+				font-style: normal;
+				color: var(--green);
+			}
+			.fieldwrap .field[data-v-4a2b7d67]::placeholder {
+				color: transparent;
+			}
+			.fieldwrap .field:focus + .hint[data-v-4a2b7d67],
+			.fieldwrap .field:not(:placeholder-shown) + .hint[data-v-4a2b7d67] {
+				display: none;
+			}
+			.fieldwrap .area + .hint[data-v-4a2b7d67] {
+				top: 12px;
+				transform: none;
 			}
 			.group[data-v-4a2b7d67] {
 				display: grid;
@@ -845,17 +993,28 @@
 			@media (max-width: 960px) {
 				.window[data-v-4a2b7d67] {
 					top: auto;
+					right: 0;
 					bottom: 0;
 					left: 0;
 					width: 100%;
 					max-width: 100vw;
-					max-height: 94dvh;
-					padding: 24px 16px 28px;
+					height: min(700px, 87dvh);
+					max-height: 87dvh;
+					padding: 8px 16px 16px;
 					border-radius: 24px 24px 0 0;
 					transform: translateY(100%);
 				}
 				.registration.open .window[data-v-4a2b7d67] {
 					transform: none;
+				}
+				.drag[data-v-4a2b7d67] {
+					display: block;
+					flex-shrink: 0;
+					width: 40px;
+					height: 4px;
+					margin: 0 auto 12px;
+					border-radius: 2px;
+					background: var(--border);
 				}
 				.close[data-v-4a2b7d67] {
 					top: 24px;
@@ -863,20 +1022,48 @@
 				}
 				.title[data-v-4a2b7d67] {
 					font-size: 24px;
+					font-weight: 600;
+					line-height: 130%;
+					letter-spacing: -0.5px;
 				}
 				.subtitle[data-v-4a2b7d67] {
-					font-size: 18px;
+					margin-top: 12px;
+					font-size: 20px;
+					font-weight: 500;
+					line-height: 140%;
+					letter-spacing: 0.3px;
 				}
 				form[data-v-4a2b7d67] {
-					margin-top: 20px;
+					gap: 0;
+					margin-top: 16px;
 				}
-				.seminar[data-v-4a2b7d67] {
-					height: 84px;
+				.fields[data-v-4a2b7d67] {
+					gap: 8px;
+					padding-right: 4px;
+				}
+				.seminar-caption[data-v-4a2b7d67] {
+					display: block;
 					font-size: 14px;
+					font-weight: 500;
+					line-height: 140%;
+					letter-spacing: 0.3px;
+					color: var(--muted);
+				}
+				.custom-select .seminar[data-v-4a2b7d67] {
+					min-height: 0;
+					padding: 20px 44px 20px 16px;
+					font-size: 16px;
+					line-height: 140%;
+				}
+				.custom-select .arrow[data-v-4a2b7d67] {
+					right: 18px;
 				}
 				.row[data-v-4a2b7d67] {
 					grid-template-columns: 1fr;
-					gap: 12px;
+					gap: 8px;
+				}
+				.fieldwrap .hint[data-v-4a2b7d67] {
+					font-size: 16px;
 				}
 				.verify[data-v-4a2b7d67] {
 					flex-direction: column;
@@ -888,8 +1075,102 @@
 					padding-top: 0;
 				}
 				.submit[data-v-4a2b7d67] {
+					flex-shrink: 0;
 					height: 56px;
+					margin-top: 12px;
 					font-size: 18px;
+				}
+				.note[data-v-4a2b7d67] {
+					flex-shrink: 0;
+					margin-top: 8px;
+				}
+				.done[data-v-4a2b7d67] {
+					flex-shrink: 0;
+				}
+			}
+
+			/* Компонент: src\components\Registration.vue */
+			.custom-select {
+				position: relative;
+			}
+			.custom-select .seminar {
+				display: flex;
+				align-items: center;
+				width: 100%;
+				height: auto;
+				min-height: 75px;
+				padding: 16px 52px 16px 16px;
+				border: 1px solid var(--border);
+				background: #ffffff;
+				font-family: "Manrope", sans-serif;
+				font-size: 16px;
+				font-weight: 400;
+				line-height: 140%;
+				text-align: left;
+				color: var(--dark);
+				white-space: normal;
+			}
+			.custom-select .seminar .value {
+				display: block;
+				width: 100%;
+			}
+			.custom-select .arrow {
+				position: absolute;
+				top: 50%;
+				right: 18px;
+				width: 10px;
+				height: 10px;
+				margin-top: -8px;
+				border-right: 2px solid var(--green);
+				border-bottom: 2px solid var(--green);
+				transform: rotate(45deg);
+				transition: transform 0.2s;
+				pointer-events: none;
+			}
+			.custom-select.open .arrow {
+				margin-top: -3px;
+				transform: rotate(-135deg);
+			}
+			.custom-select .options {
+				display: none;
+				position: absolute;
+				top: calc(100% + 4px);
+				left: 0;
+				right: 0;
+				z-index: 20;
+				max-height: 260px;
+				padding: 4px;
+				overflow-y: auto;
+				background: #ffffff;
+				border: 1px solid var(--border);
+				border-radius: 8px;
+				box-shadow: 0 12px 30px rgba(0, 2, 17, 0.12);
+			}
+			.custom-select.open .options {
+				display: block;
+			}
+			.custom-select .options button {
+				width: 100%;
+				padding: 10px 12px;
+				border-radius: 6px;
+				font-family: "Manrope", sans-serif;
+				font-size: 14px;
+				font-weight: 400;
+				line-height: 140%;
+				text-align: left;
+				color: var(--dark);
+			}
+			.custom-select .options button:hover,
+			.custom-select .options button.selected {
+				background: var(--card);
+				color: var(--green);
+			}
+			@media (max-width: 960px) {
+				.custom-select .seminar {
+					min-height: 0;
+					padding: 20px 44px 20px 16px;
+					font-size: 16px;
+					line-height: 140%;
 				}
 			}
 		</style>
@@ -906,7 +1187,19 @@
 			<div class="bar" data-v-27cc02d3="">
 				<div class="top" data-v-27cc02d3="">
 					<a class="logo" href="/" aria-label="ИндаСофт" data-v-27cc02d3=""
-						><img src="assets/images/logo.svg" alt="ИндаСофт" width="179" height="44" data-v-27cc02d3=""
+						><img
+							class="light-logo"
+							src="assets/images/logo.svg"
+							alt="ИндаСофт"
+							width="179"
+							height="44"
+							data-v-27cc02d3="" /><img
+							class="dark-logo"
+							src="assets/images/logo-dark.svg"
+							alt="ИндаСофт"
+							width="179"
+							height="44"
+							data-v-27cc02d3=""
 					/></a>
 					<div class="contacts" data-v-27cc02d3="">
 						<a class="phone" href="tel:+74993009987" data-v-27cc02d3=""
@@ -1010,7 +1303,15 @@
 									</div>
 								</div>
 								<div class="promo" data-v-27cc02d3="">
-									<div class="poster" data-v-27cc02d3=""><span data-v-27cc02d3="">i</span></div>
+									<div class="poster" data-v-27cc02d3="">
+										<img
+											src="assets/images/menu-company.png"
+											alt=""
+											width="252"
+											height="282"
+											data-v-27cc02d3=""
+										/>
+									</div>
 									<div class="text" data-v-27cc02d3="">
 										<p class="heading" data-v-27cc02d3="">Семинар «Контроль качества I-DS/LDS»</p>
 										<p class="note" data-v-27cc02d3="">
@@ -1121,11 +1422,20 @@
 									<p class="caption" data-v-27cc02d3="">Газовая промышленность</p>
 									<a href="#" data-v-27cc02d3="">Добыча газа</a
 									><a href="#" data-v-27cc02d3="">Транспорт газа</a
-									><a href="#" data-v-27cc02d3="">Переработка газа</a
-									><a href="#" data-v-27cc02d3="">Реализация газа</a>
+									><a href="#" data-v-27cc02d3="">Переработка газа</a>
+									<p class="caption" data-v-27cc02d3="">Транспорт</p>
+									<a href="#" data-v-27cc02d3="">Электрический транспорт</a
+									><a href="#" data-v-27cc02d3="">Воздушный транспорт</a>
+								</div>
+								<div class="column" data-v-27cc02d3="">
 									<p class="caption" data-v-27cc02d3="">Химическая промышленность</p>
-									<a href="#" data-v-27cc02d3="">Производство минеральных удобрений</a
-									><a href="#" data-v-27cc02d3="">Нефтехимия</a>
+									<a href="#" data-v-27cc02d3="">Добыча и обогащение</a
+									><a href="#" data-v-27cc02d3="">Производство компонентов</a
+									><a href="#" data-v-27cc02d3="">Нефтехимия</a
+									><a href="#" data-v-27cc02d3="">Производство минеральных удобрений</a
+									><a href="#" data-v-27cc02d3="">Производство шин</a
+									><a href="#" data-v-27cc02d3="">Производство пластиков</a
+									><a href="#" data-v-27cc02d3="">Содовая промышленность</a>
 								</div>
 							</div>
 						</div>
@@ -1153,7 +1463,15 @@
 									</div>
 								</div>
 								<div class="promo" data-v-27cc02d3="">
-									<div class="poster" data-v-27cc02d3=""><span data-v-27cc02d3="">i</span></div>
+									<div class="poster" data-v-27cc02d3="">
+										<img
+											src="assets/images/menu-media.png"
+											alt=""
+											width="252"
+											height="282"
+											data-v-27cc02d3=""
+										/>
+									</div>
 									<div class="text" data-v-27cc02d3="">
 										<p class="heading" data-v-27cc02d3="">
 											Изменения в ПО Цифровые сервисы I-DS за 2 квартал 2026 года
@@ -1289,16 +1607,7 @@
 					</div>
 					<a class="entry" href="/training" data-v-27cc02d3="">Тренинг-центр</a>
 					<div class="group" data-v-27cc02d3="">
-						<button class="entry" type="button" data-v-27cc02d3="">
-							Медиацентр<img
-								class="chevron"
-								src="assets/images/icon-chevron.svg"
-								alt=""
-								width="16"
-								height="16"
-								data-v-27cc02d3=""
-							/>
-						</button>
+						<button class="entry" type="button" data-v-27cc02d3="">Медиацентр</button>
 						<div class="sub" data-v-27cc02d3="">
 							<a href="#" data-v-27cc02d3="">Онлайн- и офлайн- мероприятия</a
 							><a href="#" data-v-27cc02d3="">Записи прошедших вебинаров</a
@@ -1323,7 +1632,7 @@
 					href="mailto:info@indusoft.ru"
 					aria-label="Написать на почту"
 					data-v-27cc02d3=""
-					><img src="assets/images/icon-mail.svg" alt="" width="44" height="44" data-v-27cc02d3=""
+					><img src="assets/images/icon-mail.svg" alt="" width="24" height="24" data-v-27cc02d3=""
 				/></a>
 			</div>
 		</div>
@@ -1338,7 +1647,23 @@
 					data-v-df1ac3a7=""
 				/>
 				<div class="wrap" data-v-df1ac3a7="">
-					<p class="crumbs intro" data-v-df1ac3a7="">ГЛАВНАЯ / ТРЕНИНГ-ЦЕНТР / СЕМИНАР</p>
+					<nav class="crumbs intro" data-v-df1ac3a7="">
+						<a href="/" data-v-df1ac3a7="">Главная</a
+						><img
+							src="assets/images/icon-chevron-right.svg"
+							alt=""
+							width="16"
+							height="16"
+							data-v-df1ac3a7=""
+						/><a href="training" data-v-df1ac3a7=""> Тренинг-центр</a
+						><img
+							src="assets/images/icon-chevron-right.svg"
+							alt=""
+							width="16"
+							height="16"
+							data-v-df1ac3a7=""
+						/><span data-v-df1ac3a7="">СЕМИНАР</span>
+					</nav>
 					<a class="back intro" href="/training" data-v-df1ac3a7=""
 						><img
 							src="assets/images/icon-arrow-left.svg"
@@ -1531,196 +1856,225 @@
 							data-v-4a2b7d67=""
 						/>
 					</button>
+					<div class="drag" data-v-4a2b7d67=""></div>
 					<h2 class="title" data-v-4a2b7d67="">Записаться на семинар</h2>
 					<p class="subtitle" data-v-4a2b7d67="">Управление производством I‑DS/PC</p>
 					<form novalidate="novalidate" data-v-4a2b7d67="">
-						<div class="select" data-v-4a2b7d67="">
-							<select
-								class="field seminar filled"
-								name="seminar"
-								required="required"
-								aria-label="Семинар"
-								data-v-4a2b7d67=""
-							>
-								<option value="pc-accounting" selected="selected" data-v-4a2b7d67="">
-									Построение системы автоматизации процессов управления производством. Первичный
-									производственный учет
-								</option>
-								<option value="pc-monitoring" data-v-4a2b7d67="">
-									Построение системы автоматизации процессов управления производством. Технологический
-									мониторинг
-								</option>
-								<option value="lds-users" data-v-4a2b7d67="">
-									Работа пользователей в системе автоматизации процессов контроля качества и
-									внутрилабораторного контроля
-								</option>
-								<option value="lds-build" data-v-4a2b7d67="">
-									Построение системы автоматизации процессов контроля качества и внутрилабораторного контроля
-								</option>
-								<option value="dr" data-v-4a2b7d67="">
-									Разработка моделей и построение системы автоматизации сведения материальных балансов
-								</option>
-								<option value="pc-ro" data-v-4a2b7d67="">
-									Разработка пользовательских расширений мнемосхем I-DS/PC-RO
-								</option>
-								<option value="rs" data-v-4a2b7d67="">
-									Разработка отчётов MS Excel, LibreOffice Calc с использованием I-DS/Datalink, SDK, API
-								</option>
-								<option value="btm" data-v-4a2b7d67="">Управление партиями и прослеживаемость</option>
-								<option value="mom" data-v-4a2b7d67="">
-									Управление производственными заданиями и операциями
-								</option>
-								<option value="oee" data-v-4a2b7d67="">
-									Эффективность использования оборудования. Учет простоев оборудования и расчет OEE
-								</option></select
-							><img
-								class="arrow"
-								src="assets/images/icon-chevron-down.svg"
-								alt=""
-								width="24"
-								height="24"
-								data-v-4a2b7d67=""
-							/>
-						</div>
-						<div class="row" data-v-4a2b7d67="">
-							<div class="group" data-v-4a2b7d67="">
-								<label class="caption" for="reg-date" data-v-4a2b7d67="">Дата участия*</label>
-								<div class="select" data-v-4a2b7d67="">
-									<select
-										class="field control"
-										id="reg-date"
-										name="date"
-										required="required"
-										data-v-4a2b7d67=""
+						<div class="fields" data-v-4a2b7d67="">
+							<label class="caption seminar-caption" for="reg-seminar" data-v-4a2b7d67="">Семинар</label>
+							<div class="select-block" data-v-4a2b7d67="">
+								<select
+									class="field seminar filled"
+									id="reg-seminar"
+									name="seminar"
+									required="required"
+									aria-label="Семинар"
+									data-v-4a2b7d67=""
+								>
+									<option value="pc-accounting" selected="selected" data-v-4a2b7d67="">
+										Построение системы автоматизации процессов управления производством. Первичный
+										производственный учет
+									</option>
+									<option value="pc-monitoring" data-v-4a2b7d67="">
+										Построение системы автоматизации процессов управления производством. Технологический
+										мониторинг
+									</option>
+									<option value="lds-users" data-v-4a2b7d67="">
+										Работа пользователей в системе автоматизации процессов контроля качества и
+										внутрилабораторного контроля
+									</option>
+									<option value="lds-build" data-v-4a2b7d67="">
+										Построение системы автоматизации процессов контроля качества и внутрилабораторного
+										контроля
+									</option>
+									<option value="dr" data-v-4a2b7d67="">
+										Разработка моделей и построение системы автоматизации сведения материальных балансов
+									</option>
+									<option value="pc-ro" data-v-4a2b7d67="">
+										Разработка пользовательских расширений мнемосхем I-DS/PC-RO
+									</option>
+									<option value="rs" data-v-4a2b7d67="">
+										Разработка отчётов MS Excel, LibreOffice Calc с использованием I-DS/Datalink, SDK, API
+									</option>
+									<option value="btm" data-v-4a2b7d67="">Управление партиями и прослеживаемость</option>
+									<option value="mom" data-v-4a2b7d67="">
+										Управление производственными заданиями и операциями
+									</option>
+									<option value="oee" data-v-4a2b7d67="">
+										Эффективность использования оборудования. Учет простоев оборудования и расчет OEE
+									</option>
+								</select>
+							</div>
+							<div class="row" data-v-4a2b7d67="">
+								<div class="group" data-v-4a2b7d67="">
+									<label class="caption" for="reg-date" data-v-4a2b7d67=""
+										>Дата участия<span class="req" data-v-4a2b7d67="">*</span></label
 									>
-										<option value="" selected="selected" disabled="disabled" data-v-4a2b7d67="">
-											Выберите дату
-										</option>
-										<option data-v-4a2b7d67="">07–11 ДЕК</option>
-										<option data-v-4a2b7d67="">19–23 ОКТ</option>
-										<option data-v-4a2b7d67="">24–30 ЯНВ</option>
-										<option data-v-4a2b7d67="">01–05 ФЕВ</option>
-										<option data-v-4a2b7d67="">07–10 ФЕВ</option>
-										<option data-v-4a2b7d67="">12–16 ФЕВ</option>
-										<option data-v-4a2b7d67="">28 ФЕВ – 03 МАР</option>
-										<option data-v-4a2b7d67="">05–10 МАРТА</option>
-										<option data-v-4a2b7d67="">11–13 МАР</option>
-										<option data-v-4a2b7d67="">18–21 МАР</option>
-										<option data-v-4a2b7d67="">24–28 МАР</option></select
-									><img
-										class="arrow"
-										src="assets/images/icon-chevron-down.svg"
-										alt=""
-										width="24"
-										height="24"
-										data-v-4a2b7d67=""
-									/>
+									<div class="select" data-v-4a2b7d67="">
+										<select
+											class="field control"
+											id="reg-date"
+											name="date"
+											required="required"
+											data-v-4a2b7d67=""
+										>
+											<option value="" selected="selected" disabled="disabled" data-v-4a2b7d67="">
+												Выберите дату
+											</option>
+											<option data-v-4a2b7d67="">07–11 ДЕК</option>
+											<option data-v-4a2b7d67="">19–23 ОКТ</option>
+											<option data-v-4a2b7d67="">24–30 ЯНВ</option>
+											<option data-v-4a2b7d67="">01–05 ФЕВ</option>
+											<option data-v-4a2b7d67="">07–10 ФЕВ</option>
+											<option data-v-4a2b7d67="">12–16 ФЕВ</option>
+											<option data-v-4a2b7d67="">28 ФЕВ – 03 МАР</option>
+											<option data-v-4a2b7d67="">05–10 МАРТА</option>
+											<option data-v-4a2b7d67="">11–13 МАР</option>
+											<option data-v-4a2b7d67="">18–21 МАР</option>
+											<option data-v-4a2b7d67="">24–28 МАР</option></select
+										><img
+											class="arrow"
+											src="assets/images/icon-chevron-down.svg"
+											alt=""
+											width="24"
+											height="24"
+											data-v-4a2b7d67=""
+										/>
+									</div>
+								</div>
+								<div class="group" data-v-4a2b7d67="">
+									<label class="caption" for="reg-format" data-v-4a2b7d67=""
+										>Форма участия<span class="req" data-v-4a2b7d67="">*</span></label
+									>
+									<div class="select" data-v-4a2b7d67="">
+										<select
+											class="field control"
+											id="reg-format"
+											name="format"
+											required="required"
+											data-v-4a2b7d67=""
+										>
+											<option value="" selected="selected" disabled="disabled" data-v-4a2b7d67="">
+												Выберите очный или онлайн
+											</option>
+											<option data-v-4a2b7d67="">Очный</option>
+											<option data-v-4a2b7d67="">Онлайн</option></select
+										><img
+											class="arrow"
+											src="assets/images/icon-chevron-down.svg"
+											alt=""
+											width="24"
+											height="24"
+											data-v-4a2b7d67=""
+										/>
+									</div>
 								</div>
 							</div>
-							<div class="group" data-v-4a2b7d67="">
-								<label class="caption" for="reg-format" data-v-4a2b7d67="">Форма участия*</label>
-								<div class="select" data-v-4a2b7d67="">
-									<select
-										class="field control"
-										id="reg-format"
-										name="format"
+							<div class="row" data-v-4a2b7d67="">
+								<label class="fieldwrap" data-v-4a2b7d67=""
+									><input
+										class="field"
+										type="text"
+										name="company"
+										placeholder="Компания*"
+										aria-label="Компания*"
 										required="required"
 										data-v-4a2b7d67=""
-									>
-										<option value="" selected="selected" disabled="disabled" data-v-4a2b7d67="">
-											Выберите очный или онлайн
-										</option>
-										<option data-v-4a2b7d67="">Очный</option>
-										<option data-v-4a2b7d67="">Онлайн</option></select
-									><img
-										class="arrow"
-										src="assets/images/icon-chevron-down.svg"
-										alt=""
-										width="24"
-										height="24"
+									/><span class="hint" data-v-4a2b7d67="">Компания<i data-v-4a2b7d67="">*</i></span></label
+								><label class="fieldwrap" data-v-4a2b7d67=""
+									><input
+										class="field"
+										type="text"
+										name="position"
+										placeholder="Должность*"
+										aria-label="Должность*"
+										required="required"
 										data-v-4a2b7d67=""
-									/>
-								</div>
+									/><span class="hint" data-v-4a2b7d67="">Должность<i data-v-4a2b7d67="">*</i></span></label
+								>
 							</div>
-						</div>
-						<div class="row" data-v-4a2b7d67="">
-							<input
-								class="field"
-								type="text"
-								name="company"
-								placeholder="Компания*"
-								required="required"
-								data-v-4a2b7d67=""
-							/><input
-								class="field"
-								type="text"
-								name="position"
-								placeholder="Должность*"
-								required="required"
-								data-v-4a2b7d67=""
-							/>
-						</div>
-						<div class="row" data-v-4a2b7d67="">
-							<input
-								class="field"
-								type="text"
-								name="person"
-								placeholder="Контактное лицо*"
-								required="required"
-								data-v-4a2b7d67=""
-							/><input
-								class="field"
-								type="tel"
-								name="phone"
-								placeholder="Телефон*"
-								required="required"
-								data-v-4a2b7d67=""
-							/>
-						</div>
-						<input
-							class="field mailfield"
-							type="email"
-							name="email"
-							placeholder="E-mail*"
-							required="required"
-							data-v-4a2b7d67=""
-						/>
-						<div class="row" data-v-4a2b7d67="">
-							<textarea
-								class="field area"
-								name="comment"
-								placeholder="Комментарии"
-								data-v-4a2b7d67=""
-							></textarea
-							><textarea
-								class="field area"
-								name="listeners"
-								placeholder="ФИО слушателей"
-								data-v-4a2b7d67=""
-							></textarea>
-						</div>
-						<div class="verify" data-v-4a2b7d67="">
-							<label class="check captcha" data-v-4a2b7d67=""
-								><input type="checkbox" name="robot" required="required" data-v-4a2b7d67="" /><span
-									class="box"
+							<div class="row" data-v-4a2b7d67="">
+								<label class="fieldwrap" data-v-4a2b7d67=""
+									><input
+										class="field"
+										type="text"
+										name="person"
+										placeholder="Контактное лицо*"
+										aria-label="Контактное лицо*"
+										required="required"
+										data-v-4a2b7d67=""
+									/><span class="hint" data-v-4a2b7d67=""
+										>Контактное лицо<i data-v-4a2b7d67="">*</i></span
+									></label
+								><label class="fieldwrap" data-v-4a2b7d67=""
+									><input
+										class="field"
+										type="tel"
+										name="phone"
+										placeholder="Телефон*"
+										aria-label="Телефон*"
+										required="required"
+										data-v-4a2b7d67=""
+									/><span class="hint" data-v-4a2b7d67="">Телефон<i data-v-4a2b7d67="">*</i></span></label
+								>
+							</div>
+							<label class="fieldwrap" data-v-4a2b7d67=""
+								><input
+									class="field mailfield"
+									type="email"
+									name="email"
+									placeholder="E-mail*"
+									aria-label="E-mail*"
+									required="required"
 									data-v-4a2b7d67=""
-								></span
-								><span class="text" data-v-4a2b7d67=""
-									>Я не робот<small data-v-4a2b7d67="">Yandex SmartCaptcha</small></span
-								></label
-							><label class="check agree" data-v-4a2b7d67=""
-								><input type="checkbox" name="agree" required="required" data-v-4a2b7d67="" /><span
-									class="box"
-									data-v-4a2b7d67=""
-								></span
-								><span class="text" data-v-4a2b7d67=""
-									>Согласие на обработку персональных данных и с
-									<a href="#" data-v-4a2b7d67="">Политикой конфиденциальности</a></span
-								></label
+								/><span class="hint" data-v-4a2b7d67="">E-mail<i data-v-4a2b7d67="">*</i></span></label
 							>
+							<div class="row" data-v-4a2b7d67="">
+								<label class="fieldwrap" data-v-4a2b7d67="">
+									<textarea
+										class="field area"
+										name="comment"
+										placeholder="Комментарии"
+										aria-label="Комментарии"
+										data-v-4a2b7d67=""
+									></textarea
+									><span class="hint" data-v-4a2b7d67="">Комментарии</span></label
+								><label class="fieldwrap" data-v-4a2b7d67="">
+									<textarea
+										class="field area"
+										name="listeners"
+										placeholder="ФИО слушателей"
+										aria-label="ФИО слушателей"
+										data-v-4a2b7d67=""
+									></textarea
+									><span class="hint" data-v-4a2b7d67="">ФИО слушателей</span></label
+								>
+							</div>
+							<div class="verify" data-v-4a2b7d67="">
+								<label class="check captcha" data-v-4a2b7d67=""
+									><input type="checkbox" name="robot" required="required" data-v-4a2b7d67="" /><span
+										class="box"
+										data-v-4a2b7d67=""
+									></span
+									><span class="text" data-v-4a2b7d67=""
+										>Я не робот<small data-v-4a2b7d67="">Yandex SmartCaptcha</small></span
+									></label
+								><label class="check agree" data-v-4a2b7d67=""
+									><input type="checkbox" name="agree" required="required" data-v-4a2b7d67="" /><span
+										class="box"
+										data-v-4a2b7d67=""
+									></span
+									><span class="text" data-v-4a2b7d67=""
+										>Согласие на обработку персональных данных и с
+										<a href="#" data-v-4a2b7d67="">Политикой конфиденциальности</a></span
+									></label
+								>
+							</div>
 						</div>
 						<button class="submit" type="submit" data-v-4a2b7d67="">Отправить заявку</button>
-						<p class="note" data-v-4a2b7d67="">* — обязательные поля</p>
+						<p class="note" data-v-4a2b7d67="">
+							<span class="req" data-v-4a2b7d67="">*</span> — обязательные поля
+						</p>
 						<p class="done" data-v-4a2b7d67="">
 							Заявка отправлена! Мы свяжемся с вами в ближайшее время.
 						</p>
@@ -1926,46 +2280,65 @@
 			<h2 class="title" data-v-13b64b57="">Обратиться к нам</h2>
 			<form novalidate="novalidate" data-v-13b64b57="">
 				<div class="fields" data-v-13b64b57="">
-					<input
-						class="field"
-						type="text"
-						name="company"
-						placeholder="Компания*"
-						required="required"
-						data-v-13b64b57=""
-					/><input
-						class="field"
-						type="text"
-						name="name"
-						placeholder="Имя*"
-						required="required"
-						data-v-13b64b57=""
-					/><input
-						class="field"
-						type="tel"
-						name="phone"
-						placeholder="Телефон*"
-						required="required"
-						data-v-13b64b57=""
-					/><input
-						class="field"
-						type="email"
-						name="email"
-						placeholder="E-mail*"
-						required="required"
-						data-v-13b64b57=""
-					/><input
-						class="field"
-						type="text"
-						name="position"
-						placeholder="Должность"
-						data-v-13b64b57=""
-					/><textarea
-						class="field message"
-						name="message"
-						placeholder="Сообщение"
-						data-v-13b64b57=""
-					></textarea>
+					<label class="fieldwrap" data-v-13b64b57=""
+						><input
+							class="field"
+							type="text"
+							name="company"
+							placeholder="Компания*"
+							aria-label="Компания*"
+							required="required"
+							data-v-13b64b57=""
+						/><span class="hint" data-v-13b64b57="">Компания<i data-v-13b64b57="">*</i></span></label
+					><label class="fieldwrap" data-v-13b64b57=""
+						><input
+							class="field"
+							type="text"
+							name="name"
+							placeholder="Имя*"
+							aria-label="Имя*"
+							required="required"
+							data-v-13b64b57=""
+						/><span class="hint" data-v-13b64b57="">Имя<i data-v-13b64b57="">*</i></span></label
+					><label class="fieldwrap" data-v-13b64b57=""
+						><input
+							class="field"
+							type="tel"
+							name="phone"
+							placeholder="Телефон*"
+							aria-label="Телефон*"
+							required="required"
+							data-v-13b64b57=""
+						/><span class="hint" data-v-13b64b57="">Телефон<i data-v-13b64b57="">*</i></span></label
+					><label class="fieldwrap" data-v-13b64b57=""
+						><input
+							class="field"
+							type="email"
+							name="email"
+							placeholder="E-mail*"
+							aria-label="E-mail*"
+							required="required"
+							data-v-13b64b57=""
+						/><span class="hint" data-v-13b64b57="">E-mail<i data-v-13b64b57="">*</i></span></label
+					><label class="fieldwrap" data-v-13b64b57=""
+						><input
+							class="field"
+							type="text"
+							name="position"
+							placeholder="Должность"
+							aria-label="Должность"
+							data-v-13b64b57=""
+						/><span class="hint" data-v-13b64b57="">Должность</span></label
+					><label class="fieldwrap" data-v-13b64b57="">
+						<textarea
+							class="field message"
+							name="message"
+							placeholder="Сообщение"
+							aria-label="Сообщение"
+							data-v-13b64b57=""
+						></textarea
+						><span class="hint" data-v-13b64b57="">Сообщение</span></label
+					>
 				</div>
 				<label class="check" data-v-13b64b57=""
 					><input type="checkbox" name="agree" required="required" data-v-13b64b57="" /><span
@@ -1998,14 +2371,17 @@
 			</p>
 			<form novalidate="novalidate" data-v-13b64b57="">
 				<div class="fields" data-v-13b64b57="">
-					<input
-						class="field"
-						type="email"
-						name="email"
-						placeholder="Email*"
-						required="required"
-						data-v-13b64b57=""
-					/>
+					<label class="fieldwrap" data-v-13b64b57=""
+						><input
+							class="field"
+							type="email"
+							name="email"
+							placeholder="Email*"
+							aria-label="Email*"
+							required="required"
+							data-v-13b64b57=""
+						/><span class="hint" data-v-13b64b57="">Email<i data-v-13b64b57="">*</i></span></label
+					>
 				</div>
 				<div class="checks" data-v-13b64b57="">
 					<label class="check" data-v-13b64b57=""
@@ -2045,6 +2421,8 @@
 				if (registration) {
 					const curtain = registration.querySelector(".curtain");
 					const form = registration.querySelector("form");
+					let syncSeminar = () => {};
+
 					const close = () => {
 						registration.classList.remove("open");
 						document.body.classList.remove("lock");
@@ -2077,6 +2455,62 @@
 						});
 					});
 
+					const seminarSelect = form.querySelector("select.seminar");
+
+					if (seminarSelect) {
+						const wrap = document.createElement("div");
+						wrap.className = "custom-select";
+						const button = document.createElement("button");
+						button.type = "button";
+						button.className = "field seminar";
+						const value = document.createElement("span");
+						value.className = "value";
+						const arrow = document.createElement("span");
+						arrow.className = "arrow";
+						button.append(value, arrow);
+						const list = document.createElement("ul");
+						list.className = "options";
+						const options = Array.from(seminarSelect.options);
+
+						options.forEach((option, index) => {
+							const item = document.createElement("li");
+							const choice = document.createElement("button");
+							choice.type = "button";
+							choice.textContent = option.textContent;
+							choice.addEventListener("click", () => {
+								seminarSelect.selectedIndex = index;
+								seminarSelect.dispatchEvent(new Event("change", { bubbles: true }));
+								update();
+								wrap.classList.remove("open");
+							});
+							item.append(choice);
+							list.append(item);
+						});
+
+						const update = () => {
+							const current = options[seminarSelect.selectedIndex] || options[0];
+							value.textContent = current ? current.textContent : "";
+							list.querySelectorAll("button").forEach((choice, index) => {
+								choice.classList.toggle("selected", index === seminarSelect.selectedIndex);
+							});
+						};
+
+						syncSeminar = update;
+						update();
+						seminarSelect.parentNode.insertBefore(wrap, seminarSelect);
+						seminarSelect.classList.add("native");
+						wrap.append(button, list, seminarSelect);
+
+						button.addEventListener("click", (event) => {
+							event.stopPropagation();
+							wrap.classList.toggle("open");
+						});
+
+						document.addEventListener("click", (event) => {
+							if (!wrap.contains(event.target)) wrap.classList.remove("open");
+						});
+					}
+
 					form.addEventListener("submit", (event) => {
 						event.preventDefault();
 
@@ -2087,6 +2521,7 @@
 
 						registration.querySelector(".done").classList.add("show");
 						form.reset();
+						syncSeminar();
 						form
 							.querySelectorAll("select")
 							.forEach((select) => select.classList.toggle("filled", Boolean(select.value)));

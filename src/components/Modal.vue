@@ -60,12 +60,28 @@ document.querySelectorAll('.popup form').forEach(form => {
 		h2.title Обратиться к нам
 		form(novalidate)
 			div.fields
-				input.field(type="text" name="company" placeholder="Компания*" required)
-				input.field(type="text" name="name" placeholder="Имя*" required)
-				input.field(type="tel" name="phone" placeholder="Телефон*" required)
-				input.field(type="email" name="email" placeholder="E-mail*" required)
-				input.field(type="text" name="position" placeholder="Должность")
-				textarea.field.message(name="message" placeholder="Сообщение")
+				label.fieldwrap
+					input.field(type="text" name="company" placeholder="Компания*" aria-label="Компания*" required)
+					span.hint Компания
+						i *
+				label.fieldwrap
+					input.field(type="text" name="name" placeholder="Имя*" aria-label="Имя*" required)
+					span.hint Имя
+						i *
+				label.fieldwrap
+					input.field(type="tel" name="phone" placeholder="Телефон*" aria-label="Телефон*" required)
+					span.hint Телефон
+						i *
+				label.fieldwrap
+					input.field(type="email" name="email" placeholder="E-mail*" aria-label="E-mail*" required)
+					span.hint E-mail
+						i *
+				label.fieldwrap
+					input.field(type="text" name="position" placeholder="Должность" aria-label="Должность")
+					span.hint Должность
+				label.fieldwrap
+					textarea.field.message(name="message" placeholder="Сообщение" aria-label="Сообщение")
+					span.hint Сообщение
 			label.check
 				input(type="checkbox" name="agree" required)
 				span.box
@@ -79,7 +95,10 @@ document.querySelectorAll('.popup form').forEach(form => {
 		p.lead Подпишитесь на новости и будьте в курсе наших мероприятий и обновлений ПО.
 		form(novalidate)
 			div.fields
-				input.field(type="email" name="email" placeholder="Email*" required)
+				label.fieldwrap
+					input.field(type="email" name="email" placeholder="Email*" aria-label="Email*" required)
+					span.hint Email
+						i *
 			div.checks
 				label.check
 					input(type="checkbox" name="news")
@@ -172,6 +191,36 @@ document.querySelectorAll('.popup form').forEach(form => {
 		display: grid
 		gap: 16px
 		width: 100%
+
+	.fieldwrap
+		position: relative
+		display: block
+		width: 100%
+		.hint
+			position: absolute
+			left: 16px
+			top: 50%
+			display: flex
+			gap: 1px
+			transform: translateY(-50%)
+			font-family: "Manrope", sans-serif
+			font-size: 16px
+			font-weight: 400
+			line-height: 140%
+			color: var(--muted)
+			pointer-events: none
+			i
+				font-style: normal
+				color: #ff3b30
+		.field
+			&::placeholder
+				color: transparent
+			&:focus + .hint,
+			&:not(:placeholder-shown) + .hint
+				display: none
+		.field.message + .hint
+			top: 14px
+			transform: none
 
 	.field.message
 		height: 120px
@@ -275,21 +324,38 @@ document.querySelectorAll('.popup form').forEach(form => {
 
 	+s(m)
 		.popup
+			top: auto
+			right: 0
+			bottom: 0
 			justify-content: flex-start
 			width: 100%
-			padding: 80px 16px 32px
+			height: auto
+			max-height: 85dvh
+			padding: 36px 16px
+			border-radius: 20px 20px 0 0
 			overflow-y: auto
+			transform: translateY(105%)
+			&.open
+				transform: none
 		.close
-			top: 16px
+			top: 36px
 			right: 16px
 			left: auto
+			width: 26px
+			height: 26px
 			img
+				width: 26px
+				height: 26px
 				filter: brightness(0)
 		.title
-			font-size: 26px
+			padding-right: 36px
+			font-size: 22px
+			font-weight: 500
+			line-height: 120%
 		.lead
-			margin-top: 18px
-			font-size: 15px
+			margin-top: 24px
+			font-size: 14px
+			font-weight: 400
 		form
 			margin-top: 24px
 		.submit

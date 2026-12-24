@@ -3,9 +3,9 @@
 		video(src="src/assets/background.mp4" autoplay muted loop) 
 		div.wrap
 			div.panel.reveal
-				h2 Проанализируем Ваши задачи<br>и предложим решение
+				h2 Проанализируем Ваши задачи<br>и предложим решение
 				div.side
-					p Оставьте запрос для обсуждения Ваших задач, и мы свяжемся с Вами в ближайшее время
+					p Оставьте запрос для обсуждения Ваших задач, и мы свяжемся с Вами в ближайшее время
 					button.button(type="button" data-popup="request") Отправить запрос
 </template>
 
@@ -46,7 +46,7 @@
 
 	.cta .panel
 		display: flex
-		align-items: center
+		align-items: flex-start
 		justify-content: space-between
 		gap: 40px
 		padding: 48px

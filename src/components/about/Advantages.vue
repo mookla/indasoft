@@ -14,30 +14,55 @@
 					article.card
 						h3 Функциональность
 						ul
-							li Автоматизация всех процессов оперативного управления производством.
-							li Контроль, анализ и прогноз работы производства в режиме онлайн.
-							li Оптимизация режимов работы производства.
+							li
+								b Автоматизация всех процессов
+								|  оперативного управления производством.
+							li
+								b Контроль, анализ и прогноз
+								|  работы производства в режиме онлайн.
+							li
+								b Оптимизация режимов работы
+								|  производства.
 					article.card
 						h3 Технологичность
 						ul
-							li HTML 5 (визуализация данных: ПК, планшет, смартфон).
-							li BIG DATA (аналитика всех накопленных данных предприятия).
-							li SaaS (software as a service – программное обеспечение как услуга).
+							li
+								b HTML 5
+								br
+								| визуализация данных: ПК, планшет, смартфон.
+							li
+								b BIG DATA
+								|  (аналитика всех накопленных данных предприятия).
+							li
+								b SaaS
+								|  (software as a service – программное обеспечение как услуга).
 					article.card
 						h3 Техническая поддержка
 						ul
-							li Высокий уровень сервиса технической поддержки созданных систем.
-							li Широкий спектр программ обучения по продуктам «ИндаСофт».
+							li
+								b Высокий уровень сервиса технической поддержки
+								|  созданных систем.
+							li
+								b Широкий спектр программ обучения
+								|  по продуктам «ИндаСофт».
 					article.card
 						h3 Комплексный подход
 						ul
-							li Сквозной анализ производственных, технологических и бизнес-процессов.
-							li От проектирования систем и разработки концепций к промышленному консалтингу.
+							li
+								b Сквозной анализ
+								|  производственных, технологических и бизнес-процессов.
+							li
+								b От проектирования систем
+								|  и разработки концепций к промышленному консалтингу.
 					article.card
 						h3 Гибкость
 						ul
-							li Учёт специфики организации производства конкретного предприятия.
-							li Доработка функциональности ПО под требования заказчика.
+							li
+								b Учёт специфики
+								|  организации производства конкретного предприятия.
+							li
+								b Доработка функциональности
+								|  ПО под требования заказчика.
 </template>
 
 <style lang="sass" scoped>
@@ -106,10 +131,12 @@
 			padding-left: 30px
 			font-family: "Manrope", sans-serif
 			font-size: 16px
-			font-weight: 500
+			font-weight: 400
 			line-height: 140%
 			letter-spacing: 0.3px
 			color: var(--dark)
+			b
+				font-weight: 600
 			&::before
 				content: ''
 				position: absolute
@@ -135,25 +162,40 @@
 	+s(m)
 		.eyebrow
 			font-size: 16px
+			text-align: center
 		.advantages
-			padding: 48px 0
+			padding: 60px 0
 		.advantages .body
 			display: flex
 			flex-direction: column
 			gap: 24px
 		.advantages .heading
 			margin-top: 24px
-			font-size: 28px
+			font-size: 26px
+			line-height: 115%
+			text-align: center
+			color: var(--green)
 		.picture
-			margin-top: 24px
+			margin-top: 0
 			margin-left: 0
+			margin-bottom: 0
 		.advantages .list
 			width: 100%
-			gap: 16px
+			gap: 10px
 		.advantages .card
 			padding: 20px
+			&:nth-child(4)
+				order: 2
+			&:nth-child(2)
+				order: 3
+			&:nth-child(3)
+				order: 4
+			&:nth-child(5)
+				order: 5
 			h3
-				font-size: 20px
+				font-size: 18px
+				font-weight: 500
+				line-height: 130%
 			li
-				font-size: 15px
+				font-size: 14px
 </style>

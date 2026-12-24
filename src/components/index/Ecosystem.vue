@@ -37,8 +37,16 @@
 		min-height: 212px
 
 	.ecosystem .row.first
-		margin-bottom: 39px
-		border-bottom: 1px solid var(--border)
+		position: relative
+		margin-bottom: 80px
+		&::after
+			content: ''
+			position: absolute
+			left: 0
+			right: 0
+			bottom: -40px
+			height: 1px
+			background: var(--border)
 
 	.ecosystem .heading
 		max-width: 402px
@@ -52,16 +60,17 @@
 	.ecosystem .cell
 		display: flex
 		flex-direction: column
+		padding: 16px 13px 16px 0
 
 	.ecosystem .cell.right
-		padding-left: 32px
+		padding: 16px 45px 16px 32px
 		border-left: 1px solid var(--border)
 
 	.ecosystem .top
 		display: flex
 		align-items: flex-start
 		justify-content: space-between
-		padding-top: 16px
+		padding-top: 0
 		img
 			display: block
 			width: 56px
@@ -79,7 +88,7 @@
 	.ecosystem .text
 		max-width: 634px
 		margin-top: 40px
-		padding-bottom: 24px
+		padding-bottom: 0
 		font-family: "Manrope", sans-serif
 		font-size: 24px
 		font-weight: 400
@@ -104,6 +113,8 @@
 		.ecosystem .row.first
 			margin-bottom: 0
 			border-bottom: 0
+			&::after
+				display: none
 		.ecosystem .heading
 			max-width: none
 			padding: 0 0 24px
@@ -112,7 +123,7 @@
 			padding: 24px 0
 			border-top: 1px solid var(--border)
 		.ecosystem .cell.right
-			padding-left: 0
+			padding: 24px 0
 			border-left: 0
 		.ecosystem .top
 			padding-top: 0

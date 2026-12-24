@@ -110,7 +110,7 @@
 		border: 1px solid rgba(255, 255, 255, 0.25)
 		border-radius: 16px
 		color: #ffffff
-		background: radial-gradient(circle at 78% 48%, rgba(88, 158, 255, 0.55), transparent 42%), linear-gradient(140deg, #0b3eb1 0%, #1b5be0 55%, #0b3eb1 100%)
+		background: radial-gradient(circle at 80% 50%, #1e5ade 0%, #1247be 65%, #0f44bd 100%)
 
 	.about .count
 		display: block
@@ -144,23 +144,26 @@
 	+s(m)
 		.eyebrow
 			font-size: 16px
-		.aboutПосле боря они все как
+		.about
 			padding: 48px 0
 		.about .heading
 			margin-top: 24px
-			font-size: 28px
-			letter-spacing: -0.3px
+			font-size: 26px
+			letter-spacing: -0.26px
 		.about .lead
 			margin-top: 48px
-			font-size: 24px
+			font-size: 22px
 		.about .cards
 			grid-template-columns: 1fr
 			gap: 8px
 			margin-top: 24px
 		.about .card
-			min-height: 210px
+			min-height: 190px
+			padding: 20px
 		.about .count
-			font-size: 60px
+			font-size: 42px
+			line-height: 120%
 		.about .label
-			font-size: 20px
+			font-size: 16px
+			line-height: 120%
 </style>
