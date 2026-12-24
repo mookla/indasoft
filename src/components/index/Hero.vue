@@ -150,9 +150,6 @@
 		border: 1px solid rgba(255, 255, 255, 0.22)
 		background: rgba(36, 116, 244, 0.3)
 		backdrop-filter: blur(10px)
-		+h
-			transform: translateY(-3px)
-			background: linear-gradient(#164fa980, #164fa980) padding-box, linear-gradient(135deg, #ffffff, rgba(255, 255, 255, 0)) border-box
 		&.first
 			top: 35px
 			left: 30px
