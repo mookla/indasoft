@@ -109,7 +109,9 @@
 
 	+s(l)
 		.seminars .art
-			right: -180px
+			width: 800px
+			height: 901px
+			transform: translate(0, -18%)
 			opacity: 0.9
 
 	+s(m)

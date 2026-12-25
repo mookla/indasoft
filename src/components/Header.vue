@@ -999,7 +999,7 @@ if (header) {
 		.poster
 			width: 200px
 
-	@media (max-width: 1475px)
+	@media (max-width: 1500px)
 		.company .columns,
 		.media .columns
 			grid-template-columns: repeat(2, minmax(0, 1fr))
@@ -1023,12 +1023,13 @@ if (header) {
 			.menu .link
 				padding: 0 8px
 				font-size: 14px
+				letter-spacing: 0
 			.contacts
 				gap: 16px
 			.phone
 				font-size: 16px
 
-	@media (max-width: 1260px)
+	@media (max-width: 1280px)
 		.aside .lang
 			display: none
 		.search
@@ -1041,6 +1042,9 @@ if (header) {
 				display: none
 			.contacts
 				gap: 0
+			.menu .link
+				padding: 0 5px
+				letter-spacing: 0
 
 	@media (max-width: 1080px)
 		.search
@@ -1057,8 +1061,9 @@ if (header) {
 				width: 150px
 				height: 37px
 			.menu .link
-				padding: 0 6px
-				font-size: 12px
+				padding: 0 3px
+				font-size: 11px
+				letter-spacing: 0
 
 	@media (max-width: 1000px)
 		.menu .link

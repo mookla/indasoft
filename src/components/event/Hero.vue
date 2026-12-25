@@ -97,6 +97,10 @@
 		color: var(--dark)
 
 	+s(l)
+		.hero .art
+			width: 700px
+			height: 790px
+			transform: translate(25%, -10%)
 		.hero .title
 			font-size: 42px
 		.hero .lead

@@ -940,7 +940,7 @@ video[data-v-27cc02d3] {
     width: 200px;
 }
 }
-@media (max-width: 1475px) {
+@media (max-width: 1500px) {
 .company .columns[data-v-27cc02d3],
   .media .columns[data-v-27cc02d3] {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -971,6 +971,7 @@ video[data-v-27cc02d3] {
 .header.stuck .menu .link[data-v-27cc02d3] {
     padding: 0 8px;
     font-size: 14px;
+    letter-spacing: 0;
 }
 .header.stuck .contacts[data-v-27cc02d3] {
     gap: 16px;
@@ -979,7 +980,7 @@ video[data-v-27cc02d3] {
     font-size: 16px;
 }
 }
-@media (max-width: 1260px) {
+@media (max-width: 1280px) {
 .aside .lang[data-v-27cc02d3] {
     display: none;
 }
@@ -995,6 +996,10 @@ video[data-v-27cc02d3] {
 }
 .header.stuck .contacts[data-v-27cc02d3] {
     gap: 0;
+}
+.header.stuck .menu .link[data-v-27cc02d3] {
+    padding: 0 5px;
+    letter-spacing: 0;
 }
 }
 @media (max-width: 1080px) {
@@ -1015,8 +1020,9 @@ video[data-v-27cc02d3] {
     height: 37px;
 }
 .header.stuck .menu .link[data-v-27cc02d3] {
-    padding: 0 6px;
-    font-size: 12px;
+    padding: 0 3px;
+    font-size: 11px;
+    letter-spacing: 0;
 }
 }
 @media (max-width: 1000px) {

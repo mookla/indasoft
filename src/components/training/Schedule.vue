@@ -358,7 +358,7 @@
 		.schedule
 			padding: 48px 0
 		.schedule .heading
-			font-size: 32px
+			font-size: 26px
 		.schedule .group
 			margin-top: 32px
 		.grouphead
